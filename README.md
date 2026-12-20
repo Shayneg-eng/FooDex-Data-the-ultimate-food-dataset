@@ -73,7 +73,7 @@ Active foods by category:
 
 ## The flavor profiles and scores
 - Each profiled variant has 17 features from 0 to 1 (`f_sweet`, `f_bitter`, `f_sour`, `f_salty`, `f_umami`, `f_heat`, `f_fat_rich`, `f_pungency_bite`, `f_intensity`, `f_earthy_woody`, `f_smoky_roasted`, `f_bright_citrus`, `f_floral_herbal`, `f_fruity_berry`, `f_creamy_dairy`, `f_marine_briny`, `f_sweet_spice_cocoa`), a `role`, a `culinary_domain` and a `savory_sweet` axis from -1 to 1. Cooking changes the numbers (roasted onion is sweeter and less pungent than raw).
-- `final_score` in `pair_scores`: pairs with a label keep that label (24,761 pairs, including 19,465 model-made labels and 4,012 hand-made ones). Every other pair is 0.7 x a model trained on the labels + 0.3 x a culinary-physics formula, plus a small recipe nudge. `physics_score` is the formula alone; `is_labeled` is 1 for labeled pairs.
+- `final_score` in `pair_scores`: pairs with a label keep that label (24,761 pairs, including 19,465 model-made labels and 4,012 hand-made ones). Every other pair is 0.7 x an XGBoost model trained on the labels (larger model, richer features, DeepSeek labels weighted by confidence) + 0.3 x a culinary-physics formula, plus a small recipe nudge. `physics_score` is the formula alone; `is_labeled` is 1 for labeled pairs.
 - Higher means they go better together. Treat scores as a good guide, not as a taste test.
 
 ## Read this before you trust it
