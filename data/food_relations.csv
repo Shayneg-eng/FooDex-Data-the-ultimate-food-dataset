@@ -1,0 +1,979 @@
+food_1,food_2,name_1,name_2,relation,parent,confidence
+apple,red_apple,Apple,Red Apple,a_kind_of_b,apple,0.9
+apple,red_delicious_apple,Apple,Red Delicious Apple,a_kind_of_b,apple,0.9
+apple,rome_apple,Apple,Rome Apple,a_kind_of_b,apple,0.9
+apple,tart_apple,Apple,Tart Apple,a_kind_of_b,apple,0.85
+apple_brandy,brandy,Apple Brandy,Brandy,a_kind_of_b,brandy,0.9
+apple_jelly,jelly,Apple Jelly,Jelly,a_kind_of_b,jelly,0.9
+apple_juice,apple_juice_concentrate,Apple Juice,Apple Juice Concentrate,sibling_types,apple juice,0.85
+apricot_jam,jam,Apricot Jam,Jam,a_kind_of_b,jam,0.9
+atlantic_pollock,pollock,Atlantic Pollock,Pollock,a_kind_of_b,pollock,0.9
+avocado,california_avocado,Avocado,California Avocado,b_kind_of_a,avocado,0.85
+avocado,hass_avocado,Avocado,Hass Avocado,b_kind_of_a,avocado,0.9
+back_bacon,bacon,Back Bacon,Bacon,a_kind_of_b,bacon,0.85
+bacon,bacon_bit,Bacon,Bacon Bit,b_kind_of_a,bacon,0.8
+bacon,bacon_piece,Bacon,Bacon Piece,b_kind_of_a,bacon,0.8
+bacon,bacon_slice,Bacon,Bacon Slice,b_kind_of_a,bacon,0.8
+bacon,canadian_bacon,Bacon,Canadian Bacon,sibling_types,bacon,0.85
+bacon,center_cut_bacon,Bacon,Center Cut Bacon,b_kind_of_a,bacon,0.8
+bacon,streaky_bacon,Bacon,Streaky Bacon,b_kind_of_a,bacon,0.85
+bacon,thick_cut_bacon,Bacon,Thick-Cut Bacon,b_kind_of_a,bacon,0.8
+baguette,sourdough_baguette,Baguette,Sourdough Baguette,b_kind_of_a,baguette,0.85
+tomatillo_salsa,tomato_salsa,Tomatillo Salsa,Tomato Salsa,sibling_types,salsa,0.85
+vanilla_pod,vanilla_powder,Vanilla Pod,Vanilla Powder,sibling_types,vanilla,0.8
+wheaten_bread,wholewheat_bread,Wheaten Bread,Whole Wheat Bread,sibling_types,bread,0.8
+white_vinegar,wine_vinegar,White Vinegar,Wine Vinegar,sibling_types,vinegar,0.85
+1_low_fat_milk,milk,1% Low-Fat Milk,Milk,a_kind_of_b,milk,0.95
+2_reduced_fat_milk,milk,2% Reduced-Fat Milk,Milk,a_kind_of_b,milk,0.95
+acorn_squash,squash,Acorn Squash,Squash,a_kind_of_b,squash,0.95
+arborio_rice,rice,Arborio Rice,Rice,a_kind_of_b,rice,0.95
+arctic_blackberry,blackberry,Arctic Blackberry,Blackberry,a_kind_of_b,blackberry,0.9
+asian_chili_sauce,chili_sauce,Asian Chili Sauce,Chili Sauce,a_kind_of_b,chili sauce,0.85
+asian_pear,pear,Asian Pear,Pear,a_kind_of_b,pear,0.95
+asparagus,white_asparagus,Asparagus,White Asparagus,sibling_types,asparagus,0.85
+atlantic_cod,cod,Atlantic Cod,Cod,a_kind_of_b,cod,0.95
+atlantic_halibut,halibut,Atlantic Halibut,Halibut,a_kind_of_b,halibut,0.95
+atlantic_mackerel,mackerel,Atlantic Mackerel,Mackerel,a_kind_of_b,mackerel,0.95
+bean_paste,chili_bean_paste,Bean Paste,Chili Bean Paste,b_kind_of_a,bean paste,0.9
+caraway,ground_caraway,Caraway,Ground Caraway,sibling_types,caraway,0.85
+cashew,salted_cashew,Cashew,Salted Cashew,sibling_types,cashew,0.9
+cashew,unsalted_cashew,Cashew,Unsalted Cashew,sibling_types,cashew,0.9
+chicken_stock,unsalted_chicken_stock,Chicken Stock,Unsalted Chicken Stock,sibling_types,chicken stock,0.9
+coconut,dry_coconut,Coconut,Dry Coconut,sibling_types,coconut,0.85
+cod,salted_codfish,Cod,Salted Cod,sibling_types,cod,0.85
+dry_pasta,pasta,Dry Pasta,Pasta,sibling_types,pasta,0.85
+dry_peanut,peanut,Dry Peanut,Peanut,sibling_types,peanut,0.85
+baking_chocolate,chocolate,Baking Chocolate,Chocolate,a_kind_of_b,chocolate,0.9
+balsamic_vinaigrette,vinaigrette,Balsamic Vinaigrette,Vinaigrette,a_kind_of_b,vinaigrette,0.9
+bantu_beer,beer,Bantu Beer,Beer,a_kind_of_b,beer,0.85
+barbecued_pork,pork,Barbecued Pork,Pork,a_kind_of_b,pork,0.9
+bartlett_pear,pear,Bartlett Pear,Pear,a_kind_of_b,pear,0.95
+basil,holy_basil,Basil,Holy Basil,sibling_types,basil,0.8
+basil,thai_basil,Basil,Thai Basil,sibling_types,basil,0.8
+basmati_rice,brown_basmati_rice,Basmati Rice,Brown Basmati Rice,sibling_types,basmati rice,0.85
+basmati_rice,rice,Basmati Rice,Rice,a_kind_of_b,rice,0.95
+bass_fillet,sea_bass_fillet,Bass Fillet,Sea Bass Fillet,sibling_types,bass fillet,0.8
+bay_leaf,california_bay_leaf,Bay Leaf,California Bay Leaf,sibling_types,bay leaf,0.85
+bay_scallop,scallop,Bay Scallop,Scallop,a_kind_of_b,scallop,0.95
+bayberry,chinese_bayberry,Bayberry,Chinese Bayberry,sibling_types,bayberry,0.8
+beef_gravy,gravy,Beef Gravy,Gravy,a_kind_of_b,gravy,0.9
+beef_kidney,kidney,Beef Kidney,Kidney,a_kind_of_b,kidney,0.9
+beef_liver,liver,Beef Liver,Liver,a_kind_of_b,liver,0.9
+beef_rib,rib,Beef Rib,Rib,a_kind_of_b,rib,0.85
+beef_sausage,sausage,Beef Sausage,Sausage,a_kind_of_b,sausage,0.9
+beef_shank,shank,Beef Shank,Shank,a_kind_of_b,shank,0.9
+dill_seed,dill_weed,Dill Seed,Dill Weed,sibling_types,dill,0.85
+german_camomile,roman_camomile,German Camomile,Roman Camomile,sibling_types,camomile,0.8
+green_leaf_lettuce,red_leaf_lettuce,Green Leaf Lettuce,Red Leaf Lettuce,sibling_types,leaf lettuce,0.85
+low_fat_cottage_cheese,nonfat_cottage_cheese,Low-Fat Cottage Cheese,Nonfat Cottage Cheese,sibling_types,cottage cheese,0.9
+low_fat_sour_cream,non_fat_sour_cream,Low-Fat Sour Cream,Non-Fat Sour Cream,sibling_types,sour cream,0.9
+milk_yoghurt,whole_milk_yogurt,Milk Yoghurt,Whole-Milk Yogurt,b_kind_of_a,yogurt,0.8
+seedless_green_grape,seedless_red_grape,Seedless Green Grape,Seedless Red Grape,sibling_types,seedless grape,0.85
+aged_cheddar_cheese,cheddar_cheese,Aged Cheddar Cheese,Cheddar Cheese,a_kind_of_b,cheddar cheese,0.95
+alaska_blueberry,blueberry,Alaska Blueberry,Blueberry,a_kind_of_b,blueberry,0.9
+alaska_pollock,pollock,Alaska Pollock,Pollock,a_kind_of_b,pollock,0.85
+alaska_wild_rhubarb,rhubarb,Alaska Wild Rhubarb,Rhubarb,a_kind_of_b,rhubarb,0.85
+albacore_tuna,tuna,Albacore Tuna,Tuna,a_kind_of_b,tuna,0.95
+ale,brown_ale,Ale,Brown Ale,b_kind_of_a,ale,0.9
+alfalfa_sprout,sprout,Alfalfa Sprout,Sprouts,a_kind_of_b,sprout,0.95
+beef,beef_liver,Beef,Beef Liver,b_kind_of_a,beef,0.95
+beef,beef_processed,Beef,Beef Processed,b_kind_of_a,beef,0.9
+beef,beef_rib,Beef,Beef Rib,b_kind_of_a,beef,0.95
+beef,beef_rib_roast,Beef,Beef Rib Roast,b_kind_of_a,beef,0.95
+beef,beef_shank,Beef,Beef Shank,b_kind_of_a,beef,0.95
+beef,beef_short_rib,Beef,Beef Short Rib,b_kind_of_a,beef,0.95
+beef,beef_shoulder,Beef,Beef Shoulder,b_kind_of_a,beef,0.95
+beef,beef_tenderloin,Beef,Beef Tenderloin,b_kind_of_a,beef,0.95
+beef,beef_tenderloin_steak,Beef,Beef Tenderloin Steak,b_kind_of_a,beef,0.95
+beef,beef_tongue,Beef,Beef Tongue,b_kind_of_a,beef,0.95
+beef,roast_beef,Beef,Roast Beef,b_kind_of_a,beef,0.9
+beef,round,Beef,Beef Round,b_kind_of_a,beef,0.95
+beef,stewing_beef,Beef,Stewing Beef,b_kind_of_a,beef,0.85
+annual_wild_rice,wild_rice,Annual Wild Rice,Wild Rice,a_kind_of_b,wild_rice,0.95
+apple,baking_apple,Apple,Baking Apple,b_kind_of_a,apple,0.95
+apple,braeburn_apple,Apple,Braeburn Apple,b_kind_of_a,apple,0.95
+apple,cooking_apple,Apple,Cooking Apple,b_kind_of_a,apple,0.95
+apple,fuji_apple,Apple,Fuji Apple,b_kind_of_a,apple,0.95
+apple,gala_apple,Apple,Gala Apple,b_kind_of_a,apple,0.95
+apple,golden_delicious_apple,Apple,Golden Delicious Apple,b_kind_of_a,apple,0.95
+apple,granny_smith_apple,Apple,Granny Smith Apple,b_kind_of_a,apple,0.95
+apple,green_apple,Apple,Green Apple,b_kind_of_a,apple,0.9
+bean_sprout,sprout,Bean Sprout,Sprouts,a_kind_of_b,sprout,0.85
+beech_nut,nut,Beech Nut,Nut,a_kind_of_b,nut,0.9
+beef,beef_chuck_roast,Beef,Beef Chuck Roast,b_kind_of_a,beef,0.9
+beef,beef_heart,Beef,Beef Heart,b_kind_of_a,beef,0.85
+beef,beef_kidney,Beef,Beef Kidney,b_kind_of_a,beef,0.85
+belgian_endive,endive,Belgian Endive,Endive,a_kind_of_b,endive,0.85
+bell_pepper,green_bell_pepper,Bell Pepper,Green Bell Pepper,b_kind_of_a,bell pepper,0.95
+bell_pepper,orange_bell_pepper,Bell Pepper,Orange Bell Pepper,b_kind_of_a,bell pepper,0.95
+bell_pepper,red_bell_pepper,Bell Pepper,Red Bell Pepper,b_kind_of_a,bell pepper,0.95
+bell_pepper,yellow_bell_pepper,Bell Pepper,Yellow Bell Pepper,b_kind_of_a,bell pepper,0.95
+bibb_lettuce,lettuce,Bibb Lettuce,Lettuce,a_kind_of_b,lettuce,0.9
+bing_cherry,cherry,Bing Cherry,Cherry,a_kind_of_b,cherry,0.9
+american_cranberry,cranberry,American Cranberry,Cranberry,a_kind_of_b,cranberry,0.9
+american_lobster,lobster,American Lobster,Lobster,a_kind_of_b,lobster,0.9
+anchovy,european_anchovy,Anchovy,European Anchovy,b_kind_of_a,anchovy,0.9
+andean_blackberry,blackberry,Andean Blackberry,Blackberry,a_kind_of_b,blackberry,0.85
+andouille_sausage,ground_sausage,Andouille Sausage,Ground Sausage,sibling_types,sausage,0.8
+andouille_sausage,sausage,Andouille Sausage,Sausage,a_kind_of_b,sausage,0.95
+anguilliforme,fish,Anguilliform Fish,Fish,a_kind_of_b,fish,0.9
+anise,anise_seed,Anise,Anise Seed,a_kind_of_b,anise,0.8
+anise_brandy,brandy,Anise Brandy,Brandy,a_kind_of_b,brandy,0.85
+peanut,unsalted_peanut,Peanut,Unsalted Peanut,sibling_types,peanut,0.9
+pistachio,unsalted_pistachio,Pistachio,Unsalted Pistachio,sibling_types,pistachio,0.9
+salted_cashew,unsalted_cashew,Salted Cashew,Unsalted Cashew,sibling_types,cashew,0.95
+salted_peanut,unsalted_peanut,Salted Peanut,Unsalted Peanut,sibling_types,peanut,0.95
+shelled_pistachio,unsalted_shelled_pistachio,Shelled Pistachio,Unsalted Shelled Pistachio,sibling_types,pistachio,0.9
+wheat_bread,wholewheat_bread,Wheat Bread,Whole Wheat Bread,sibling_types,bread,0.85
+almond_extract,lemon_extract,Almond Extract,Lemon Extract,sibling_types,extract,0.85
+american_cheese,mexican_cheese,American Cheese,Mexican Cheese,sibling_types,cheese,0.8
+bean_sprout,soybean_sprout,Bean Sprout,Soybean Sprout,sibling_types,sprout,0.85
+catfish_fillet,fish_fillet,Catfish Fillet,Fish Fillet,a_kind_of_b,fish fillet,0.9
+dry_peanut,salted_peanut,Dry Peanut,Salted Peanut,sibling_types,peanut,0.9
+dry_peanut,unsalted_peanut,Dry Peanut,Unsalted Peanut,sibling_types,peanut,0.85
+dry_sherry,sherry,Dry Sherry,Sherry,a_kind_of_b,sherry,0.9
+dry_vermouth,vermouth,Dry Vermouth,Vermouth,a_kind_of_b,vermouth,0.9
+fennel,ground_fennel,Fennel,Ground Fennel,b_kind_of_a,fennel,0.85
+ground_oregano,oregano,Ground Oregano,Oregano,b_kind_of_a,oregano,0.85
+ground_pecan,pecan,Ground Pecan,Pecan,b_kind_of_a,pecan,0.85
+ground_rosemary,rosemary,Ground Rosemary,Rosemary,b_kind_of_a,rosemary,0.85
+ground_sage,sage,Ground Sage,Sage,b_kind_of_a,sage,0.85
+ground_sausage,sausage,Ground Sausage,Sausage,b_kind_of_a,sausage,0.8
+ground_walnut,walnut,Ground Walnut,Walnut,b_kind_of_a,walnut,0.85
+peanut,salted_peanut,Peanut,Salted Peanut,b_kind_of_a,peanut,0.85
+beef_short_rib,rib,Beef Short Rib,Rib,a_kind_of_b,rib,0.9
+beef_stock,stock,Beef Stock,Stock,a_kind_of_b,stock,0.9
+beef_tenderloin,beef_tenderloin_steak,Beef Tenderloin,Beef Tenderloin Steak,a_kind_of_b,beef_tenderloin,0.85
+beef_tenderloin,tenderloin,Beef Tenderloin,Tenderloin,a_kind_of_b,tenderloin,0.9
+beef_tenderloin_steak,steak,Beef Tenderloin Steak,Steak,a_kind_of_b,steak,0.9
+beef_tenderloin_steak,tenderloin,Beef Tenderloin Steak,Tenderloin,a_kind_of_b,tenderloin,0.9
+beefsteak_tomato,tomato,Beefsteak Tomato,Tomato,a_kind_of_b,tomato,0.95
+beer,dark_beer,Beer,Dark Beer,a_kind_of_b,beer,0.9
+beer,guinness_beer,Beer,Guinness Beer,a_kind_of_b,beer,0.9
+beer,lager_beer,Beer,Lager Beer,a_kind_of_b,beer,0.9
+beer,light_beer,Beer,Light Beer,a_kind_of_b,beer,0.9
+beer,mexican_beer,Beer,Mexican Beer,a_kind_of_b,beer,0.9
+beet,golden_beet,Beet,Golden Beet,a_kind_of_b,beet,0.9
+black_tea,tea,Black Tea,Tea,a_kind_of_b,tea,0.95
+black_truffle,truffle,Black Truffle,Truffle,a_kind_of_b,truffle,0.95
+black_trumpet_mushroom,mushroom,Black Trumpet Mushroom,Mushroom,a_kind_of_b,mushroom,0.95
+black_walnut,walnut,Black Walnut,Walnut,a_kind_of_b,walnut,0.95
+blackberry,evergreen_blackberry,Blackberry,Evergreen Blackberry,a_kind_of_b,blackberry,0.9
+blackberry,thornless_blackberry,Blackberry,Thornless Blackberry,a_kind_of_b,blackberry,0.9
+blackberry,tropical_highland_blackberry,Blackberry,Tropical Highland Blackberry,a_kind_of_b,blackberry,0.9
+blackberry_brandy,brandy,Blackberry Brandy,Brandy,a_kind_of_b,brandy,0.95
+blackberry_jam,jam,Blackberry Jam,Jam,a_kind_of_b,jam,0.95
+blood_orange,orange,Blood Orange,Orange,a_kind_of_b,orange,0.95
+blue_cheese,crumbled_blue_cheese,Blue Cheese,Crumbled Blue Cheese,sibling_types,blue cheese,0.85
+blue_crab,crab,Blue Crab,Crab,a_kind_of_b,crab,0.9
+blue_mussel,mussel,Blue Mussel,Mussel,a_kind_of_b,mussel,0.95
+blue_whiting,whiting,Blue Whiting,Whiting,a_kind_of_b,whiting,0.9
+blueberry,canada_blueberry,Blueberry,Canada Blueberry,a_kind_of_b,blueberry,0.95
+blueberry,elliott_s_blueberry,Blueberry,Elliott S Blueberry,a_kind_of_b,blueberry,0.95
+blueberry,half_highbush_blueberry,Blueberry,Half-Highbush Blueberry,a_kind_of_b,blueberry,0.95
+blueberry,highbush_blueberry,Blueberry,Highbush Blueberry,a_kind_of_b,blueberry,0.95
+blueberry,lowbush_blueberry,Blueberry,Lowbush Blueberry,a_kind_of_b,blueberry,0.95
+blueberry,rabbiteye_blueberry,Blueberry,Rabbiteye Blueberry,a_kind_of_b,blueberry,0.95
+bone_in_ham,ham,Bone in Ham,Ham,a_kind_of_b,ham,0.9
+boston_lettuce,lettuce,Boston Lettuce,Lettuce,a_kind_of_b,lettuce,0.95
+bouillon,meat_bouillon,Bouillon,Meat Bouillon,b_kind_of_a,bouillon,0.85
+bouillon,vegetable_bouillon,Bouillon,Vegetable Bouillon,b_kind_of_a,bouillon,0.85
+bourbon_whiskey,whiskey,Bourbon Whiskey,Whiskey,a_kind_of_b,whiskey,0.95
+bow_tie_pasta,dry_pasta,Bow-Tie Pasta,Dry Pasta,a_kind_of_b,pasta,0.8
+bow_tie_pasta,pasta,Bow-Tie Pasta,Pasta,a_kind_of_b,pasta,0.95
+brandy,cherry_brandy,Brandy,Cherry Brandy,b_kind_of_a,brandy,0.85
+brandy,papaya_brandy,Brandy,Papaya Brandy,b_kind_of_a,brandy,0.85
+brandy,pear_brandy,Brandy,Pear Brandy,b_kind_of_a,brandy,0.85
+brandy,plum_brandy,Brandy,Plum Brandy,b_kind_of_a,brandy,0.85
+brandy,raspberry_brandy,Brandy,Raspberry Brandy,b_kind_of_a,brandy,0.85
+brazil_nut,nut,Brazil Nut,Nut,a_kind_of_b,nut,0.95
+bread,bread_slice,Bread,Bread Slice,b_kind_of_a,bread,0.85
+biscuit_dough,dough,Biscuit Dough,Dough,a_kind_of_b,dough,0.9
+bitter_cherry,cherry,Bitter Cherry,Cherry,a_kind_of_b,cherry,0.9
+bittersweet_chocolate,chocolate,Bittersweet Chocolate,Chocolate,a_kind_of_b,chocolate,0.9
+bittersweet_chocolate_chip,chocolate,Bittersweet Chocolate Chip,Chocolate,a_kind_of_b,chocolate,0.8
+bittersweet_chocolate_chip,chocolate_chip,Bittersweet Chocolate Chip,Chocolate Chip,a_kind_of_b,chocolate chip,0.9
+black_cardamom_pod,cardamom,Black Cardamom Pod,Cardamom,a_kind_of_b,cardamom,0.85
+buckwheat_noodle,noodle,Buckwheat Noodle,Noodle,a_kind_of_b,noodle,0.95
+bulk_italian_sausag,ground_sausage,Bulk Italian Sausage,Ground Sausage,a_kind_of_b,ground sausage,0.85
+bulk_italian_sausag,sausage,Bulk Italian Sausage,Sausage,a_kind_of_b,sausage,0.9
+black_elderberry,elderberry,Black Elderberry,Elderberry,a_kind_of_b,elderberry,0.9
+black_forest_ham,ham,Black Forest Ham,Ham,a_kind_of_b,ham,0.9
+black_lentil,lentil,Black Lentil,Lentil,a_kind_of_b,lentil,0.9
+black_mission_fig,fig,Black Mission Fig,Fig,a_kind_of_b,fig,0.9
+black_mulberry,mulberry,Black Mulberry,Mulberry,a_kind_of_b,mulberry,0.9
+black_mushroom,mushroom,Black Mushroom,Mushroom,a_kind_of_b,mushroom,0.8
+black_mustard_seed,mustard_seed,Black Mustard Seed,Mustard Seed,a_kind_of_b,mustard seed,0.9
+black_olive,brine_black_olive,Black Olive,Brine Black Olive,a_kind_of_b,black olive,0.8
+black_olive,olive,Black Olive,Olive,a_kind_of_b,olive,0.9
+black_radish,radish,Black Radish,Radish,a_kind_of_b,radish,0.9
+black_raspberry,raspberry,Black Raspberry,Raspberry,a_kind_of_b,raspberry,0.9
+black_rice,rice,Black Rice,Rice,a_kind_of_b,rice,0.9
+brine_black_olive,brine_olive,Brine Black Olive,Brine Olive,sibling_types,olive,0.8
+brine_black_olive,olive,Brine Black Olive,Olive,a_kind_of_b,olive,0.9
+brine_olive,olive,Brine Olive,Olive,a_kind_of_b,olive,0.9
+broad_whitefish,whitefish,Broad Whitefish,Whitefish,a_kind_of_b,whitefish,0.85
+broccoli,broccoli_stem,Broccoli,Broccoli Stem,b_kind_of_a,broccoli,0.9
+broth,condensed_chicken_broth,Broth,Condensed Chicken Broth,a_kind_of_b,broth,0.8
+broth,fat_free_chicken_broth,Broth,Fat-Free Chicken Broth,a_kind_of_b,broth,0.8
+broth,fish_broth,Broth,Fish Broth,a_kind_of_b,broth,0.85
+broth,homemade_chicken_broth,Broth,Homemade Chicken Broth,a_kind_of_b,broth,0.8
+broth,nonfat_chicken_broth,Broth,Nonfat Chicken Broth,a_kind_of_b,broth,0.8
+broth,swanson_chicken_broth,Broth,Swanson Chicken Broth,a_kind_of_b,broth,0.8
+broth,turkey_broth,Broth,Turkey Broth,a_kind_of_b,broth,0.85
+brown_basmati_rice,brown_rice,Brown Basmati Rice,Brown Rice,a_kind_of_b,brown rice,0.9
+brown_basmati_rice,rice,Brown Basmati Rice,Rice,a_kind_of_b,rice,0.9
+bread,wheat_bread,Bread,Wheat Bread,a_kind_of_b,bread,0.9
+bread,wheaten_bread,Bread,Wheaten Bread,a_kind_of_b,bread,0.9
+bread,white_bread,Bread,White Bread,a_kind_of_b,bread,0.9
+bread,wholewheat_bread,Bread,Whole Wheat Bread,a_kind_of_b,bread,0.9
+bread_crumb,seasoned_bread_crumb,Bread Crumb,Seasoned Bread Crumb,a_kind_of_b,bread_crumb,0.9
+bread_dough,dough,Bread Dough,Dough,a_kind_of_b,dough,0.9
+breakfast_sausage,ground_sausage,Breakfast Sausage,Ground Sausage,sibling_types,sausage,0.8
+breakfast_sausage,sausage,Breakfast Sausage,Sausage,a_kind_of_b,sausage,0.9
+candied_orange_peel,orange_peel,Candied Orange Peel,Orange Peel,a_kind_of_b,orange peel,0.9
+cardamom,green_cardamom,Cardamom,Green Cardamom,a_kind_of_b,cardamom,0.9
+carnaroli_rice,rice,Carnaroli Rice,Rice,a_kind_of_b,rice,0.95
+cabbage,tronchuda_cabbage,Cabbage,Tronchuda Cabbage,a_kind_of_b,cabbage,0.9
+cabbage,white_cabbage,Cabbage,White Cabbage,a_kind_of_b,cabbage,0.9
+cajun_style_tomato,tomato,Cajun Style Tomato,Tomato,a_kind_of_b,tomato,0.85
+calf_liver,liver,Calf Liver,Liver,a_kind_of_b,liver,0.9
+calimyrna_fig,fig,Calimyrna Fig,Fig,a_kind_of_b,fig,0.9
+canadian_whisky,whisky,Canadian Whisky,Whisky,a_kind_of_b,whisky,0.9
+candied_cherry,cherry,Candied Cherry,Cherry,a_kind_of_b,cherry,0.85
+candied_ginger,ginger,Candied Ginger,Ginger,a_kind_of_b,ginger,0.85
+candied_lemon_peel,candied_peel,Candied Lemon Peel,Candied Peel,a_kind_of_b,candied peel,0.9
+candied_lemon_peel,lemon_peel,Candied Lemon Peel,Lemon Peel,a_kind_of_b,lemon peel,0.9
+candied_orange_peel,candied_peel,Candied Orange Peel,Candied Peel,a_kind_of_b,candied peel,0.9
+brown_cardamom,cardamom,Brown Cardamom,Cardamom,a_kind_of_b,cardamom,0.9
+brown_lentil,lentil,Brown Lentil,Lentil,a_kind_of_b,lentil,0.95
+brown_mustard,dry_mustard,Brown Mustard,Dry Mustard,sibling_types,mustard,0.8
+brown_mustard,mustard,Brown Mustard,Mustard,a_kind_of_b,mustard,0.9
+brown_mustard,spicy_brown_mustard,Brown Mustard,Spicy Brown Mustard,b_kind_of_a,brown mustard,0.85
+brown_mustard_seed,mustard_seed,Brown Mustard Seed,Mustard Seed,a_kind_of_b,mustard seed,0.95
+brown_rice,rice,Brown Rice,Rice,a_kind_of_b,rice,0.95
+brown_rice_flour,rice_flour,Brown Rice Flour,Rice Flour,a_kind_of_b,rice flour,0.9
+brown_rice_vinegar,rice_vinegar,Brown Rice Vinegar,Rice Vinegar,a_kind_of_b,rice vinegar,0.95
+brown_sugar,sugar,Brown Sugar,Sugar,a_kind_of_b,sugar,0.95
+caster_sugar,golden_caster_sugar,Caster Sugar,Golden Caster Sugar,sibling_types,caster sugar,0.8
+caster_sugar,sugar,Caster Sugar,Sugar,a_kind_of_b,sugar,0.9
+catfish,channel_catfish,Catfish,Channel Catfish,b_kind_of_a,catfish,0.9
+chaat_masala,masala,Chaat Masala,Masala,a_kind_of_b,masala,0.9
+champagne,red_champagne,Champagne,Red Champagne,b_kind_of_a,champagne,0.9
+champagne,white_champagne,Champagne,White Champagne,b_kind_of_a,champagne,0.9
+chanterelle_mushroom,mushroom,Chanterelle Mushroom,Mushroom,a_kind_of_b,mushroom,0.95
+chard,red_swiss_chard,Chard,Red Swiss Chard,b_kind_of_a,chard,0.85
+cheddar_cheese,mild_cheddar_cheese,Cheddar Cheese,Mild Cheddar Cheese,b_kind_of_a,cheddar cheese,0.85
+cheddar_cheese,white_cheddar_cheese,Cheddar Cheese,White Cheddar Cheese,b_kind_of_a,cheddar cheese,0.85
+bread,country_bread,Bread,Country Bread,a_kind_of_b,bread,0.95
+bread,country_white_bread,Bread,Country White Bread,a_kind_of_b,bread,0.95
+bread,crisp_bread,Bread,Crisp Bread,a_kind_of_b,bread,0.95
+bread,crusty_bread,Bread,Crusty Bread,a_kind_of_b,bread,0.95
+bread,french_bread,Bread,French Bread,a_kind_of_b,bread,0.95
+bread,grain_bread,Bread,Grain Bread,a_kind_of_b,bread,0.95
+bread,italian_bread,Bread,Italian Bread,a_kind_of_b,bread,0.95
+bread,multigrain_bread,Bread,Multigrain Bread,a_kind_of_b,bread,0.95
+bread,oat_bread,Bread,Oat Bread,a_kind_of_b,bread,0.95
+bread,piki_bread,Bread,Piki Bread,a_kind_of_b,bread,0.95
+bread,pita_bread,Bread,Pita Bread,a_kind_of_b,bread,0.95
+bread,potato_bread,Bread,Potato Bread,a_kind_of_b,bread,0.95
+bread,pumpernickel_bread,Bread,Pumpernickel Bread,a_kind_of_b,bread,0.95
+bread,raisin_bread,Bread,Raisin Bread,a_kind_of_b,bread,0.95
+bread,rice_bread,Bread,Rice Bread,a_kind_of_b,bread,0.95
+bread,rye_bread,Bread,Rye Bread,a_kind_of_b,bread,0.95
+bread,sourdough_bread,Bread,Sourdough Bread,a_kind_of_b,bread,0.95
+butter,light_butter,Butter,Light Butter,sibling_types,butter,0.9
+buttercream_frosting,frosting,Buttercream Frosting,Frosting,a_kind_of_b,frosting,0.9
+buttermilk,low_fat_buttermilk,Buttermilk,Low-Fat Buttermilk,sibling_types,buttermilk,0.9
+buttermilk_biscuit,refrigerated_buttermilk_biscuit,Buttermilk Biscuit,Refrigerated Buttermilk Biscuit,sibling_types,buttermilk biscuit,0.85
+button_mushroom,mushroom,Button Mushroom,Mushroom,a_kind_of_b,mushroom,0.95
+cabbage,chinese_cabbage,Cabbage,Chinese Cabbage,sibling_types,cabbage,0.8
+cabbage,green_cabbage,Cabbage,Green Cabbage,a_kind_of_b,cabbage,0.9
+cabbage,napa_cabbage,Cabbage,Napa Cabbage,sibling_types,cabbage,0.8
+cabbage,oxheart_cabbage,Cabbage,Oxheart Cabbage,a_kind_of_b,cabbage,0.9
+cabbage,red_cabbage,Cabbage,Red Cabbage,a_kind_of_b,cabbage,0.9
+cabbage,savoy_cabbage,Cabbage,Savoy Cabbage,a_kind_of_b,cabbage,0.9
+cheese_tortellini,tortellini,Cheese Tortellini,Tortellini,a_kind_of_b,tortellini,0.85
+cherry,nanking_cherry,Cherry,Nanking Cherry,a_kind_of_b,cherry,0.85
+cherry,sour_cherry,Cherry,Sour Cherry,a_kind_of_b,cherry,0.85
+cherry,sweet_cherry,Cherry,Sweet Cherry,a_kind_of_b,cherry,0.85
+cherry,tart_cherry,Cherry,Tart Cherry,a_kind_of_b,cherry,0.85
+cherry,wild_cherry,Cherry,Wild Cherry,a_kind_of_b,cherry,0.85
+cherry_tomato,tomato,Cherry Tomato,Tomato,a_kind_of_b,tomato,0.9
+chestnut,chinese_chestnut,Chestnut,Chinese Chestnut,a_kind_of_b,chestnut,0.85
+chestnut,european_chestnut,Chestnut,European Chestnut,a_kind_of_b,chestnut,0.85
+chestnut,japanese_chestnut,Chestnut,Japanese Chestnut,a_kind_of_b,chestnut,0.85
+chestnut_mushroom,mushroom,Chestnut Mushroom,Mushroom,a_kind_of_b,mushroom,0.9
+chicken,chicken_breast_tender,Chicken,Chicken Breast Tender,a_kind_of_b,chicken,0.9
+chicken,chicken_cutlet,Chicken,Chicken Cutlet,a_kind_of_b,chicken,0.9
+chicken,chicken_drumstick,Chicken,Chicken Drumstick,a_kind_of_b,chicken,0.9
+chicken,chicken_fillet,Chicken,Chicken Fillet,a_kind_of_b,chicken,0.9
+chicken,chicken_finger,Chicken,Chicken Finger,a_kind_of_b,chicken,0.9
+chicken,chicken_leg,Chicken,Chicken Leg,a_kind_of_b,chicken,0.9
+chicken,chicken_leg_quarter,Chicken,Chicken Leg Quarter,a_kind_of_b,chicken,0.9
+chicken,chicken_part,Chicken,Chicken Part,a_kind_of_b,chicken,0.9
+chicken,chicken_piece,Chicken,Chicken Piece,a_kind_of_b,chicken,0.9
+chicken,chicken_strip,Chicken,Chicken Strip,a_kind_of_b,chicken,0.9
+chicken,chicken_tenderloin,Chicken,Chicken Tenderloin,a_kind_of_b,chicken,0.9
+chicken,chicken_thigh_fillet,Chicken,Chicken Thigh Fillet,a_kind_of_b,chicken,0.9
+chili_paste,thai_chili_paste,Chili Paste,Thai Chili Paste,b_kind_of_a,chili paste,0.85
+chili_sauce,heinz_chili_sauce,Chili Sauce,Heinz Chili Sauce,b_kind_of_a,chili sauce,0.9
+chili_sauce,sweet_chili_sauce,Chili Sauce,Sweet Chili Sauce,sibling_types,chili sauce,0.8
+chicory,chicory_root,Chicory,Chicory Root,b_kind_of_a,chicory,0.8
+chunky_peanut_butter,peanut_butter,Chunky Peanut Butter,Peanut Butter,a_kind_of_b,peanut butter,0.9
+chunky_salsa,salsa,Chunky Salsa,Salsa,a_kind_of_b,salsa,0.9
+ciabatta,ciabatta_roll,Ciabatta,Ciabatta Roll,b_kind_of_a,ciabatta,0.85
+cinnamon,saigon_cinnamon,Cinnamon,Saigon Cinnamon,b_kind_of_a,cinnamon,0.9
+clam,hard_shelled_clam,Clam,Hard Shelled Clam,b_kind_of_a,clam,0.9
+clam,littleneck_clam,Clam,Littleneck Clam,b_kind_of_a,clam,0.9
+clear_honey,honey,Clear Honey,Honey,a_kind_of_b,honey,0.9
+clotted_cream,cream,Clotted Cream,Cream,a_kind_of_b,cream,0.9
+chineese_plum,plum,Chinese Plum,Plum,a_kind_of_b,plum,0.85
+chinese_black_mushroom,mushroom,Chinese Black Mushroom,Mushroom,a_kind_of_b,mushroom,0.85
+chinese_egg_noodle,egg_noodle,Chinese Egg Noodle,Egg Noodle,a_kind_of_b,egg noodle,0.85
+chocolate_chip,dark_chocolate_chip,Chocolate Chip,Dark Chocolate Chip,a_kind_of_b,chocolate chip,0.85
+chocolate_chip,white_chocolate_chip,Chocolate Chip,White Chocolate Chip,sibling_types,chocolate chip,0.8
+chocolate_morsel,semi_sweet_chocolate_morsel,Chocolate Morsel,Semi-sweet Chocolate Morsel,a_kind_of_b,chocolate morsel,0.85
+chocolate_sprinkle,sprinkle,Chocolate Sprinkle,Sprinkle,a_kind_of_b,sprinkle,0.85
+chocolate_wafer_cooky,wafer,Chocolate Wafer Cookie,Wafer,a_kind_of_b,wafer,0.85
+chop_fine_pecan,ground_pecan,Chopped Fine Pecan,Ground Pecan,sibling_types,pecan,0.8
+chop_fine_pecan,pecan,Chopped Fine Pecan,Pecan,a_kind_of_b,pecan,0.9
+chop_pork,pork,Pork Chop,Pork,a_kind_of_b,pork,0.9
+chorizo,mexican_chorizo,Chorizo,Mexican Chorizo,a_kind_of_b,chorizo,0.85
+chorizo,spanish_chorizo,Chorizo,Spanish Chorizo,a_kind_of_b,chorizo,0.85
+chorizo_sausage,sausage,Chorizo Sausage,Sausage,a_kind_of_b,sausage,0.9
+chow_mein_noodle,noodle,Chow Mein Noodle,Noodle,a_kind_of_b,noodle,0.9
+chuck_steak,steak,Chuck Steak,Steak,a_kind_of_b,steak,0.9
+chum_salmon,salmon,Chum Salmon,Salmon,a_kind_of_b,salmon,0.9
+chipotle_salsa,salsa,Chipotle Salsa,Salsa,a_kind_of_b,salsa,0.9
+chocolate,chocolate_bar,Chocolate,Chocolate Bar,b_kind_of_a,chocolate,0.85
+chocolate,chocolate_chip,Chocolate,Chocolate Chip,b_kind_of_a,chocolate,0.85
+chocolate,chocolate_morsel,Chocolate,Chocolate Morsel,b_kind_of_a,chocolate,0.85
+chocolate,chocolate_shaving,Chocolate,Chocolate Shaving,b_kind_of_a,chocolate,0.85
+chocolate,dark_chocolate,Chocolate,Dark Chocolate,b_kind_of_a,chocolate,0.9
+chocolate,dark_chocolate_chip,Chocolate,Dark Chocolate Chip,b_kind_of_a,chocolate,0.85
+chocolate,mexican_chocolate,Chocolate,Mexican Chocolate,b_kind_of_a,chocolate,0.85
+chocolate,semi_sweet_chocolate_morsel,Chocolate,Semi-sweet Chocolate Morsel,b_kind_of_a,chocolate,0.85
+chocolate,semisweet_chocolate,Chocolate,Semisweet Chocolate,b_kind_of_a,chocolate,0.9
+chocolate,sweet_chocolate,Chocolate,Sweet Chocolate,b_kind_of_a,chocolate,0.85
+chocolate,white_chocolate,Chocolate,White Chocolate,b_kind_of_a,chocolate,0.85
+chocolate,white_chocolate_chip,Chocolate,White Chocolate Chip,b_kind_of_a,chocolate,0.85
+chicken,chicken_wing,Chicken,Chicken Wing,b_kind_of_a,chicken,0.95
+chicken,fryer_chicken,Chicken,Fryer Chicken,b_kind_of_a,chicken,0.9
+chicken,ground_chicken_breast,Chicken,Ground Chicken Breast,b_kind_of_a,chicken,0.9
+chicken,roasting_chicken,Chicken,Roasting Chicken,b_kind_of_a,chicken,0.9
+chicken,rotisserie_chicken,Chicken,Rotisserie Chicken,b_kind_of_a,chicken,0.85
+chicken_bouillon,chicken_bouillon_granule,Chicken Bouillon,Chicken Bouillon Granule,sibling_types,chicken bouillon,0.8
+chicken_breast_tender,ground_chicken_breast,Chicken Breast Tender,Ground Chicken Breast,sibling_types,chicken breast,0.8
+chicken_fillet,chicken_thigh_fillet,Chicken Fillet,Chicken Thigh Fillet,sibling_types,chicken fillet,0.85
+chicken_leg,chicken_leg_quarter,Chicken Leg,Chicken Leg Quarter,sibling_types,chicken leg,0.8
+chicken_liver,liver,Chicken Liver,Liver,a_kind_of_b,liver,0.95
+chicken_sausage,ground_sausage,Chicken Sausage,Ground Sausage,sibling_types,sausage,0.8
+chicken_sausage,italian_chicken_sausage,Chicken Sausage,Italian Chicken Sausage,b_kind_of_a,chicken sausage,0.9
+chicken_sausage,sausage,Chicken Sausage,Sausage,a_kind_of_b,sausage,0.95
+chicken_stock,chicken_stock_cube,Chicken Stock,Chicken Stock Cube,sibling_types,chicken stock,0.8
+chicken_stock,stock,Chicken Stock,Stock,a_kind_of_b,stock,0.95
+common_persimmon,persimmon,Common Persimmon,Persimmon,a_kind_of_b,persimmon,0.85
+condensed_milk,milk,Condensed Milk,Milk,a_kind_of_b,milk,0.9
+confectioners_sugar,sugar,Confectioners Sugar,Sugar,a_kind_of_b,sugar,0.9
+converted_rice,rice,Converted Rice,Rice,a_kind_of_b,rice,0.9
+cooking_sherry,dry_sherry,Cooking Sherry,Dry Sherry,sibling_types,sherry,0.8
+cooking_sherry,sherry,Cooking Sherry,Sherry,a_kind_of_b,sherry,0.85
+coconut_sugar,sugar,Coconut Sugar,Sugar,a_kind_of_b,sugar,0.95
+cod,pacific_cod,Cod,Pacific Cod,b_kind_of_a,cod,0.9
+coffee_granule,ground_coffee,Coffee granule (instant coffee),Ground Coffee,sibling_types,coffee,0.85
+coho_salmon,salmon,Coho Salmon,Salmon,a_kind_of_b,salmon,0.95
+coarse_sugar,sugar,Coarse Sugar,Sugar,a_kind_of_b,sugar,0.9
+coca_cola,cola,Coca-Cola,Cola,a_kind_of_b,cola,0.9
+cockle,nuttall_cockle,Cockle,Nuttall Cockle,b_kind_of_a,cockle,0.8
+cocoa_powder,dutch_processed_cocoa_powder,Cocoa Powder,Dutch-processed Cocoa Powder,b_kind_of_a,cocoa powder,0.85
+corn_syrup,dark_corn_syrup,Corn Syrup,Dark Corn Syrup,a_kind_of_b,corn syrup,0.9
+corn_syrup,light_corn_syrup,Corn Syrup,Light Corn Syrup,a_kind_of_b,corn syrup,0.9
+corn_tortilla,white_corn_tortilla,Corn Tortilla,White Corn Tortilla,a_kind_of_b,corn tortilla,0.85
+cornmeal,self_rising_cornmeal,Cornmeal,Self-Rising Cornmeal,a_kind_of_b,cornmeal,0.9
+cornmeal,stone_ground_cornmeal,Cornmeal,Stone-Ground Cornmeal,a_kind_of_b,cornmeal,0.9
+cornmeal,white_cornmeal,Cornmeal,White Cornmeal,a_kind_of_b,cornmeal,0.9
+cottage_cheese,fat_free_cottage_cheese,Cottage Cheese,Fat-Free Cottage Cheese,a_kind_of_b,cottage cheese,0.9
+cottage_cheese,low_fat_cottage_cheese,Cottage Cheese,Low-Fat Cottage Cheese,a_kind_of_b,cottage cheese,0.9
+cottage_cheese,nonfat_cottage_cheese,Cottage Cheese,Nonfat Cottage Cheese,a_kind_of_b,cottage cheese,0.9
+country_ham,ham,Country Ham,Ham,a_kind_of_b,ham,0.95
+country_white_bread,white_bread,Country White Bread,White Bread,a_kind_of_b,white bread,0.9
+crab,dungeness_crab,Crab,Dungeness Crab,a_kind_of_b,crab,0.9
+cream,double_cream,Cream,Double Cream,a_kind_of_b,cream,0.9
+cream,light_cream,Cream,Light Cream,a_kind_of_b,cream,0.9
+cream,table_cream,Cream,Table Cream,a_kind_of_b,cream,0.9
+cream_cheese,light_cream_cheese,Cream Cheese,Light Cream Cheese,sibling_types,cream cheese,0.85
+chinese_mustard,mustard,Chinese Mustard,Mustard,a_kind_of_b,mustard,0.9
+chinese_noodle,chinese_wheat_noodle,Chinese Noodle,Chinese Wheat Noodle,b_kind_of_a,chinese noodle,0.85
+chinese_noodle,noodle,Chinese Noodle,Noodle,a_kind_of_b,noodle,0.9
+chinese_rice_wine,rice_wine,Chinese Rice Wine,Rice Wine,a_kind_of_b,rice wine,0.9
+chinese_sausage,sausage,Chinese Sausage,Sausage,a_kind_of_b,sausage,0.9
+chinese_wheat_noodle,noodle,Chinese Wheat Noodle,Noodle,a_kind_of_b,noodle,0.9
+dark_molasses,molasses,Dark Molasses,Molasses,a_kind_of_b,molasses,0.85
+dark_muscovado_sugar,muscovado_sugar,Dark Muscovado Sugar,Muscovado Sugar,a_kind_of_b,muscovado sugar,0.85
+dark_muscovado_sugar,sugar,Dark Muscovado Sugar,Sugar,a_kind_of_b,sugar,0.9
+dark_rum,rum,Dark Rum,Rum,a_kind_of_b,rum,0.85
+dark_sesame_oil,sesame_oil,Dark Sesame Oil,Sesame Oil,a_kind_of_b,sesame oil,0.85
+date,medjool_date,Date,Medjool Date,b_kind_of_a,date,0.85
+deer,mule_deer,Deer,Mule Deer,b_kind_of_a,deer,0.8
+deli_ham,ham,Deli Ham,Ham,a_kind_of_b,ham,0.85
+demerara_sugar,sugar,Demerara Sugar,Sugar,a_kind_of_b,sugar,0.9
+deveined_shrimp,shrimp,Deveined Shrimp,Shrimp,a_kind_of_b,shrimp,0.8
+dijon_mustard,grain_dijon_mustard,Dijon Mustard,Grain Dijon Mustard,b_kind_of_a,dijon mustard,0.8
+dijon_mustard,mustard,Dijon Mustard,Mustard,a_kind_of_b,mustard,0.95
+dijon_style_mustard,mustard,Dijon Style Mustard,Mustard,a_kind_of_b,mustard,0.95
+dill,dill_seed,Dill,Dill Seed,b_kind_of_a,dill,0.9
+dill,dill_tip,Dill,Dill Tip,b_kind_of_a,dill,0.9
+dill,dill_weed,Dill,Dill Weed,b_kind_of_a,dill,0.9
+ditalini_pasta,dry_pasta,Ditalini Pasta,Dry Pasta,a_kind_of_b,dry pasta,0.9
+ditalini_pasta,pasta,Ditalini Pasta,Pasta,a_kind_of_b,pasta,0.95
+dough,pastry_dough,Dough,Pastry Dough,b_kind_of_a,dough,0.9
+dry_pasta,jumbo_pasta_shell,Dry Pasta,Jumbo Pasta Shell,b_kind_of_a,pasta,0.8
+dry_pasta,orzo_pasta,Dry Pasta,Orzo Pasta,b_kind_of_a,pasta,0.8
+dry_pasta,penne_pasta,Dry Pasta,Penne Pasta,a_kind_of_b,pasta,0.9
+dry_pasta,shell_pasta,Dry Pasta,Shell Pasta,a_kind_of_b,pasta,0.9
+dry_pasta,wheat_pasta,Dry Pasta,Wheat Pasta,a_kind_of_b,pasta,0.85
+dry_sherry,sweet_sherry,Dry Sherry,Sweet Sherry,sibling_types,sherry,0.9
+dry_vermouth,sweet_vermouth,Dry Vermouth,Sweet Vermouth,sibling_types,vermouth,0.9
+dry_vermouth,white_vermouth,Dry Vermouth,White Vermouth,sibling_types,vermouth,0.85
+dry_yeast,rapid_rise_yeast,Dry Yeast,Rapid Rise Yeast,a_kind_of_b,yeast,0.9
+duck,duck_breast,Duck,Duck Breast,a_kind_of_b,duck,0.9
+duck,duck_drumstick,Duck,Duck Drumstick,a_kind_of_b,duck,0.9
+fat_free_mayonnaise,mayonnaise,Fat-Free Mayonnaise,Mayonnaise,sibling_types,mayonnaise,0.9
+fatty_fish,fish,Fatty Fish,Fish,a_kind_of_b,fish,0.95
+fennel,fennel_bulb,Fennel,Fennel Bulb,b_kind_of_a,fennel,0.85
+fennel,fennel_seed,Fennel,Fennel Seed,b_kind_of_a,fennel,0.85
+crab,king_crab_leg,Crab,King Crab Leg,a_kind_of_b,crab,0.9
+crab,red_king_crab,Crab,Red King Crab,a_kind_of_b,crab,0.9
+crab,snow_crab,Crab,Snow Crab,a_kind_of_b,crab,0.9
+crab,soft_shelled_crab,Crab,Soft Shelled Crab,a_kind_of_b,crab,0.9
+crab_meat,lump_crab_meat,Crab Meat,Lump Crab Meat,a_kind_of_b,crab meat,0.85
+crab_meat,meat,Crab Meat,Meat,a_kind_of_b,meat,0.9
+cranberry,european_cranberry,Cranberry,European Cranberry,a_kind_of_b,cranberry,0.9
+fillet_red_snapper,red_snapper,Red Snapper Fillet,Red Snapper,a_kind_of_b,red snapper,0.85
+fillet_red_snapper,snapper,Red Snapper Fillet,Snapper,a_kind_of_b,snapper,0.85
+fingerling_potato,potato,Fingerling Potato,Potato,a_kind_of_b,potato,0.9
+finnish_whisky,whisky,Finnish Whisky,Whisky,a_kind_of_b,whisky,0.9
+firm_silken_tofu,firm_tofu,Firm Silken Tofu,Firm Tofu,sibling_types,tofu,0.9
+firm_silken_tofu,silken_tofu,Firm Silken Tofu,Silken Tofu,a_kind_of_b,tofu,0.85
+firm_silken_tofu,tofu,Firm Silken Tofu,Tofu,a_kind_of_b,tofu,0.95
+firm_tofu,tofu,Firm Tofu,Tofu,a_kind_of_b,tofu,0.95
+fish,fish_fillet,Fish,Fish Fillet,b_kind_of_a,fish,0.9
+fish,gadiforme,Fish,Gadiform Fish,b_kind_of_a,fish,0.9
+fish_sauce,thai_fish_sauce,Fish Sauce,Thai Fish Sauce,b_kind_of_a,fish sauce,0.9
+fish_sauce,vietnamese_fish_sauce,Fish Sauce,Vietnamese Fish Sauce,b_kind_of_a,fish sauce,0.9
+fish_steak,steak,Fish Steak,Steak,a_kind_of_b,steak,0.85
+fish_stock,stock,Fish Stock,Stock,a_kind_of_b,stock,0.9
+flank_steak,steak,Flank Steak,Steak,a_kind_of_b,steak,0.9
+flat_iron_steak,steak,Flat Iron Steak,Steak,a_kind_of_b,steak,0.9
+flounder,flounder_fillet,Flounder,Flounder Fillet,b_kind_of_a,flounder,0.9
+cucumber,hothouse_cucumber,Cucumber,Hothouse Cucumber,a_kind_of_b,cucumber,0.9
+cucumber,japanese_cucumber,Cucumber,Japanese Cucumber,a_kind_of_b,cucumber,0.9
+cucumber,kirby_cucumber,Cucumber,Kirby Cucumber,a_kind_of_b,cucumber,0.9
+cucumber,persian_cucumber,Cucumber,Persian Cucumber,a_kind_of_b,cucumber,0.9
+cucumber,pickling_cucumber,Cucumber,Pickling Cucumber,a_kind_of_b,cucumber,0.9
+cucumber,seedless_cucumber,Cucumber,Seedless Cucumber,a_kind_of_b,cucumber,0.9
+flour_tortilla,tortilla,Flour Tortilla,Tortilla,a_kind_of_b,tortilla,0.9
+fox_grape,grape,Fox Grape,Grape,a_kind_of_b,grape,0.85
+french_lentil,lentil,French Lentil,Lentil,a_kind_of_b,lentil,0.9
+french_mustard,mustard,French Mustard,Mustard,a_kind_of_b,mustard,0.9
+french_plantain,plantain,French Plantain,Plantain,a_kind_of_b,plantain,0.85
+frosting,white_frosting,Frosting,White Frosting,a_kind_of_b,frosting,0.85
+fuyu_persimmon,persimmon,Fuyu Persimmon,Persimmon,a_kind_of_b,persimmon,0.9
+garam_masala,masala,Garam Masala,Masala,a_kind_of_b,masala,0.85
+garlic,soft_necked_garlic,Garlic,Soft-Necked Garlic,b_kind_of_a,garlic,0.85
+gem_lettuce,lettuce,Gem Lettuce,Lettuce,a_kind_of_b,lettuce,0.85
+genoa_salami,salami,Genoa Salami,Salami,a_kind_of_b,salami,0.9
+cream_cheese,whipped_cream_cheese,Cream Cheese,Whipped Cream Cheese,sibling_types,cream cheese,0.9
+cream_cheese_frosting,frosting,Cream Cheese Frosting,Frosting,a_kind_of_b,frosting,0.95
+cremini_mushroom,mushroom,Cremini Mushroom,Mushroom,a_kind_of_b,mushroom,0.95
+creole_mustard,dry_mustard,Creole Mustard,Dry Mustard,sibling_types,mustard,0.85
+creole_mustard,mustard,Creole Mustard,Mustard,a_kind_of_b,mustard,0.95
+crescent_roll,refrigerated_crescent_roll,Crescent Roll,Refrigerated Crescent Roll,a_kind_of_b,crescent roll,0.85
+cress,garden_cress,Cress,Garden Cress,a_kind_of_b,cress,0.85
+crumbled_gorgonzola,gorgonzola,Crumbled Gorgonzola,Gorgonzola,sibling_types,gorgonzola,0.85
+crystallized_ginger,ginger,Crystallized Ginger,Ginger,a_kind_of_b,ginger,0.9
+cube_steak,steak,Cube Steak,Steak,a_kind_of_b,steak,0.95
+cucumber,english_cucumber,Cucumber,English Cucumber,b_kind_of_a,cucumber,0.9
+curry_paste,green_curry_paste,Curry Paste,Green Curry Paste,a_kind_of_b,curry paste,0.9
+curry_paste,mild_curry_paste,Curry Paste,Mild Curry Paste,a_kind_of_b,curry paste,0.8
+curry_paste,panang_curry_paste,Curry Paste,Panang Curry Paste,a_kind_of_b,curry paste,0.9
+curry_paste,red_curry_paste,Curry Paste,Red Curry Paste,a_kind_of_b,curry paste,0.9
+curry_paste,yellow_curry_paste,Curry Paste,Yellow Curry Paste,a_kind_of_b,curry paste,0.9
+curry_powder,mild_curry_powder,Curry Powder,Mild Curry Powder,a_kind_of_b,curry powder,0.85
+daikon_radish,radish,Daikon Radish,Radish,a_kind_of_b,radish,0.9
+dandelion,dandelion_green,Dandelion,Dandelion Greens,b_kind_of_a,dandelion,0.85
+eastern_oyster,oyster,Eastern Oyster,Oyster,a_kind_of_b,oyster,0.9
+eel,freshwater_eel,Eel,Freshwater Eel,b_kind_of_a,eel,0.85
+egg,egg_white,Egg,Egg White,b_kind_of_a,egg,0.9
+egg,egg_yolk,Egg,Egg Yolk,b_kind_of_a,egg,0.9
+egg,extra_large_egg,Egg,Extra Large Egg,b_kind_of_a,egg,0.85
+egg,free_range_egg,Egg,Free Range Egg,b_kind_of_a,egg,0.85
+egg,hard_egg,Egg,Hard-Boiled Egg,b_kind_of_a,egg,0.85
+egg,quail_egg,Egg,Quail Egg,b_kind_of_a,egg,0.9
+egg,soft_egg,Egg,Soft-Boiled Egg,b_kind_of_a,egg,0.85
+egg_noodle,wide_egg_noodle,Egg Noodle,Wide Egg Noodle,b_kind_of_a,egg noodle,0.9
+eggplant,globe_eggplant,Eggplant,Globe Eggplant,b_kind_of_a,eggplant,0.9
+eggplant,japanese_eggplant,Eggplant,Japanese Eggplant,b_kind_of_a,eggplant,0.9
+elbow_macaroni,macaroni,Elbow Macaroni,Macaroni,b_kind_of_a,macaroni,0.9
+green_tea,tea,Green Tea,Tea,a_kind_of_b,tea,0.9
+green_tea_bag,tea_bag,Green Tea Bag,Tea Bag,a_kind_of_b,tea bag,0.9
+green_tomato,tomato,Green Tomato,Tomato,a_kind_of_b,tomato,0.85
+greenland_halibut,halibut,Greenland Halibut,Halibut,a_kind_of_b,halibut,0.9
+grits,quickcooking_grits,Grits,Quick-Cooking Grits,a_kind_of_b,grits,0.85
+english_mustard,mustard,English Mustard,Mustard,a_kind_of_b,mustard,0.95
+enoki_mushroom,mushroom,Enoki Mushroom,Mushroom,a_kind_of_b,mushroom,0.9
+european_plum,plum,European Plum,Plum,a_kind_of_b,plum,0.9
+european_rabbit,rabbit,European Rabbit,Rabbit,a_kind_of_b,rabbit,0.9
+evaporated_milk,evaporated_skim_milk,Evaporated Milk,Evaporated Skim Milk,sibling_types,evaporated milk,0.9
+evaporated_milk,milk,Evaporated Milk,Milk,a_kind_of_b,milk,0.9
+evaporated_milk,nonfat_evaporated_milk,Evaporated Milk,Nonfat Evaporated Milk,sibling_types,evaporated milk,0.9
+evaporated_skim_milk,milk,Evaporated Skim Milk,Milk,a_kind_of_b,milk,0.9
+evaporated_skim_milk,skim_milk,Evaporated Skim Milk,Skim Milk,a_kind_of_b,skim milk,0.9
+extra_firm_tofu,firm_tofu,Extra Firm Tofu,Firm Tofu,sibling_types,tofu,0.9
+extra_firm_tofu,tofu,Extra Firm Tofu,Tofu,a_kind_of_b,tofu,0.95
+extra_large_shrimp,shrimp,Extra Large Shrimp,Shrimp,a_kind_of_b,shrimp,0.9
+ground_walnut,walnut_piece,Ground Walnut,Walnut Piece,sibling_types,walnut,0.8
+ham,smithfield_ham,Ham,Smithfield Ham,b_kind_of_a,ham,0.95
+ham_steak,steak,Ham Steak,Steak,a_kind_of_b,steak,0.9
+hanger_steak,steak,Hanger Steak,Steak,a_kind_of_b,steak,0.95
+hard_salami,salami,Hard Salami,Salami,a_kind_of_b,salami,0.95
+hard_wheat,wheat,Hard Wheat,Wheat,a_kind_of_b,wheat,0.95
+heirloom_tomato,tomato,Heirloom Tomato,Tomato,a_kind_of_b,tomato,0.95
+hickory_nut,nut,Hickory Nut,Nut,a_kind_of_b,nut,0.95
+homemade_beef_stock,stock,Homemade Beef Stock,Stock,a_kind_of_b,stock,0.95
+fenugreek,fenugreek_leaf,Fenugreek,Fenugreek Leaf,b_kind_of_a,fenugreek,0.8
+fenugreek,fenugreek_seed,Fenugreek,Fenugreek Seed,b_kind_of_a,fenugreek,0.8
+fettuccine_pasta,pasta,Fettuccine Pasta,Pasta,a_kind_of_b,pasta,0.95
+fig_jam,jam,Fig Jam,Jam,a_kind_of_b,jam,0.95
+filet_mignon_steak,steak,Filet Mignon Steak,Steak,a_kind_of_b,steak,0.95
+homemade_chicken_stock,stock,Homemade Chicken Stock,Stock,a_kind_of_b,stock,0.95
+homemade_chicken_stock,unsalted_chicken_stock,Homemade Chicken Stock,Unsalted Chicken Stock,sibling_types,chicken stock,0.85
+hominy,white_hominy,Hominy,White Hominy,b_kind_of_a,hominy,0.95
+hominy,yellow_hominy,Hominy,Yellow Hominy,b_kind_of_a,hominy,0.95
+honey,honeydew,Honey,Honeydew Honey,b_kind_of_a,honey,0.9
+honey,liquid_honey,Honey,Liquid Honey,b_kind_of_a,honey,0.9
+honey,orange_blossom_honey,Honey,Orange Blossom Honey,b_kind_of_a,honey,0.95
+honey,wildflower_honey,Honey,Wildflower Honey,b_kind_of_a,honey,0.95
+honey_mustard,mustard,Honey Mustard,Mustard,a_kind_of_b,mustard,0.95
+hungarian_sweet_paprika,paprika,Hungarian Sweet Paprika,Paprika,a_kind_of_b,paprika,0.95
+iceberg_lettuce,lettuce,Iceberg Lettuce,Lettuce,a_kind_of_b,lettuce,0.95
+iced_tea,tea,Iced Tea,Tea,a_kind_of_b,tea,0.9
+idaho_potato,potato,Idaho Potato,Potato,a_kind_of_b,potato,0.95
+irish_whiskey,whiskey,Irish Whiskey,Whiskey,a_kind_of_b,whiskey,0.95
+italian_chicken_sausage,italian_sausage,Italian Chicken Sausage,Italian Sausage,a_kind_of_b,italian sausage,0.9
+italian_chicken_sausage,sausage,Italian Chicken Sausage,Sausage,a_kind_of_b,sausage,0.95
+italian_parsley_leaf,parsley,Italian Parsley Leaf,Parsley,a_kind_of_b,parsley,0.9
+italian_plum_tomato,tomato,Italian Plum Tomato,Tomato,a_kind_of_b,tomato,0.95
+italian_sausage,italian_turkey_sausage,Italian Sausage,Italian Turkey Sausage,sibling_types,italian sausage,0.85
+italian_sausage,mild_italian_sausage,Italian Sausage,Mild Italian Sausage,b_kind_of_a,italian sausage,0.9
+italian_sausage,sausage,Italian Sausage,Sausage,a_kind_of_b,sausage,0.95
+italian_sausage,sweet_italian_sausage,Italian Sausage,Sweet Italian Sausage,b_kind_of_a,italian sausage,0.9
+italian_style_tomato,tomato,Italian Style Tomato,Tomato,a_kind_of_b,tomato,0.85
+italian_turkey_sausage,sausage,Italian Turkey Sausage,Sausage,a_kind_of_b,sausage,0.95
+italian_turkey_sausage,turkey_sausage,Italian Turkey Sausage,Turkey Sausage,a_kind_of_b,turkey sausage,0.95
+key_lime,lime,Key Lime,Lime,a_kind_of_b,lime,0.9
+kidney_bean,white_kidney_bean,Kidney Bean,White Kidney Bean,sibling_types,kidney bean,0.85
+kielbasa,turkey_kielbasa,Kielbasa,Turkey Kielbasa,a_kind_of_b,kielbasa,0.9
+kikkoman_soy_sauce,soy_sauce,Kikkoman Soy Sauce,Soy Sauce,a_kind_of_b,soy sauce,0.9
+king_mackerel,mackerel,King Mackerel,Mackerel,a_kind_of_b,mackerel,0.9
+king_oyster_mushroom,mushroom,King Oyster Mushroom,Mushroom,a_kind_of_b,mushroom,0.9
+king_oyster_mushroom,oyster_mushroom,King Oyster Mushroom,Oyster Mushroom,sibling_types,oyster mushroom,0.85
+lake_trout,trout,Lake Trout,Trout,a_kind_of_b,trout,0.9
+jam,raspberry_jam,Jam,Raspberry Jam,b_kind_of_a,jam,0.95
+jam,seedless_raspberry_jam,Jam,Seedless Raspberry Jam,b_kind_of_a,jam,0.95
+jam,strawberry_jam,Jam,Strawberry Jam,b_kind_of_a,jam,0.95
+japanese_persimmon,persimmon,Japanese Persimmon,Persimmon,a_kind_of_b,persimmon,0.9
+japanese_rice,rice,Japanese Rice,Rice,a_kind_of_b,rice,0.9
+japanese_soy_sauce,soy_sauce,Japanese Soy Sauce,Soy Sauce,a_kind_of_b,soy sauce,0.9
+japanese_walnut,walnut,Japanese Walnut,Walnut,a_kind_of_b,walnut,0.9
+japanese_whisky,whisky,Japanese Whisky,Whisky,a_kind_of_b,whisky,0.9
+jasmine_rice,rice,Jasmine Rice,Rice,a_kind_of_b,rice,0.95
+jelly,red_currant_jelly,Jelly,Red Currant Jelly,b_kind_of_a,jelly,0.95
+lamb,lamb_chop,Lamb,Lamb Chop,a_kind_of_b,lamb,0.95
+lamb,lamb_fillet,Lamb,Lamb Fillet,a_kind_of_b,lamb,0.95
+lamb,lamb_loin_chop,Lamb,Lamb Loin Chop,a_kind_of_b,lamb,0.95
+lamb,lamb_neck,Lamb,Lamb Neck,a_kind_of_b,lamb,0.95
+lamb,lamb_rib_chop,Lamb,Lamb Rib Chop,a_kind_of_b,lamb,0.95
+lamb,lamb_shank,Lamb,Lamb Shank,a_kind_of_b,lamb,0.95
+lamb,lamb_shoulder,Lamb,Lamb Shoulder,a_kind_of_b,lamb,0.95
+lamb,leg_of_lamb,Lamb,Leg of Lamb,a_kind_of_b,lamb,0.95
+lamb,rack_of_lamb,Lamb,Rack of Lamb,a_kind_of_b,lamb,0.95
+lamb_chop,lamb_loin_chop,Lamb Chop,Lamb Loin Chop,b_kind_of_a,lamb chop,0.9
+lamb_chop,lamb_rib_chop,Lamb Chop,Lamb Rib Chop,b_kind_of_a,lamb chop,0.9
+lamb_rib_chop,rib,Lamb Rib Chop,Rib,a_kind_of_b,rib,0.85
+lamb_shank,shank,Lamb Shank,Shank,a_kind_of_b,shank,0.9
+lamb_stock,stock,Lamb Stock,Stock,a_kind_of_b,stock,0.9
+lavender,lavender_blossom,Lavender,Lavender Blossoms,a_kind_of_b,lavender,0.85
+grape,green_grape,Grape,Green Grape,a_kind_of_b,grape,0.9
+grape,muscadine_grape,Grape,Muscadine Grape,a_kind_of_b,grape,0.9
+grape,red_grape,Grape,Red Grape,a_kind_of_b,grape,0.9
+grape,seedless_green_grape,Grape,Seedless Green Grape,a_kind_of_b,grape,0.9
+grape,seedless_red_grape,Grape,Seedless Red Grape,a_kind_of_b,grape,0.9
+grape,summer_grape,Grape,Summer Grape,a_kind_of_b,grape,0.9
+grape_tomato,tomato,Grape Tomato,Tomato,a_kind_of_b,tomato,0.95
+grapefruit,pink_grapefruit,Grapefruit,Pink Grapefruit,a_kind_of_b,grapefruit,0.9
+grapefruit,red_grapefruit,Grapefruit,Red Grapefruit,a_kind_of_b,grapefruit,0.9
+grapefruit_juice,pink_grapefruit_juice,Grapefruit Juice,Pink Grapefruit Juice,sibling_types,grapefruit juice,0.85
+glass_noodle,noodle,Glass Noodle,Noodle,a_kind_of_b,noodle,0.95
+glutinous_rice,rice,Glutinous Rice,Rice,a_kind_of_b,rice,0.95
+glutinous_rice_flour,rice_flour,Glutinous Rice Flour,Rice Flour,a_kind_of_b,rice flour,0.95
+gnocchi,potato_gnocchi,Gnocchi,Potato Gnocchi,b_kind_of_a,gnocchi,0.9
+goat_cheese,soft_goat_cheese,Goat Cheese,Soft Goat Cheese,b_kind_of_a,goat cheese,0.95
+goat_milk,milk,Goat Milk,Milk,a_kind_of_b,milk,0.95
+gold_tequila,tequila,Gold Tequila,Tequila,a_kind_of_b,tequila,0.95
+golden_caster_sugar,sugar,Golden Caster Sugar,Sugar,a_kind_of_b,sugar,0.95
+golden_raisin,raisin,Golden Raisin,Raisin,a_kind_of_b,raisin,0.95
+grain_dijon_mustard,grain_mustard,Grain Dijon Mustard,Grain Mustard,a_kind_of_b,grain mustard,0.9
+grain_dijon_mustard,mustard,Grain Dijon Mustard,Mustard,a_kind_of_b,mustard,0.95
+grain_mustard,mustard,Grain Mustard,Mustard,a_kind_of_b,mustard,0.95
+granulated_white_sugar,sugar,Granulated White Sugar,Sugar,a_kind_of_b,sugar,0.95
+leaf_lettuce,lettuce,Leaf Lettuce,Lettuce,a_kind_of_b,lettuce,0.85
+leaf_lettuce,red_leaf_lettuce,Leaf Lettuce,Red Leaf Lettuce,b_kind_of_a,leaf lettuce,0.8
+lemon,meyer_lemon,Lemon,Meyer Lemon,a_kind_of_b,lemon,0.8
+lemon_sole,sole,Lemon Sole,Sole,a_kind_of_b,sole,0.85
+lemon_thyme,thyme,Lemon Thyme,Thyme,a_kind_of_b,thyme,0.85
+lentil,red_lentil,Lentil,Red Lentil,b_kind_of_a,lentil,0.9
+grass_pea,pea,Grass Pea,Pea,a_kind_of_b,pea,0.9
+greater_sturgeon,sturgeon,Greater Sturgeon,Sturgeon,a_kind_of_b,sturgeon,0.9
+greek_yogurt,nonfat_greek_yogurt,Greek Yogurt,Nonfat Greek Yogurt,b_kind_of_a,greek yogurt,0.9
+greek_yogurt,yogurt,Greek Yogurt,Yogurt,a_kind_of_b,yogurt,0.9
+green_grape,seedless_green_grape,Green Grape,Seedless Green Grape,b_kind_of_a,green grape,0.9
+green_leaf_lettuce,leaf_lettuce,Green Leaf Lettuce,Leaf Lettuce,a_kind_of_b,leaf lettuce,0.9
+green_leaf_lettuce,lettuce,Green Leaf Lettuce,Lettuce,a_kind_of_b,lettuce,0.9
+green_lentil,lentil,Green Lentil,Lentil,a_kind_of_b,lentil,0.9
+green_mango,mango,Green Mango,Mango,a_kind_of_b,mango,0.85
+green_olive,olive,Green Olive,Olive,a_kind_of_b,olive,0.9
+green_onion,onion,Green Onion,Onion,a_kind_of_b,onion,0.9
+green_papaya,papaya,Green Papaya,Papaya,a_kind_of_b,papaya,0.85
+green_pea,pea,Green Pea,Pea,a_kind_of_b,pea,0.9
+lentil,yellow_lentil,Lentil,Yellow Lentil,a_kind_of_b,lentil,0.9
+lettuce,red_leaf_lettuce,Lettuce,Red Leaf Lettuce,a_kind_of_b,lettuce,0.9
+lettuce,romaine_lettuce,Lettuce,Romaine Lettuce,a_kind_of_b,lettuce,0.9
+lettuce,romaine_lettuce_heart,Lettuce,Romaine Lettuce Heart,b_kind_of_a,lettuce,0.8
+light_cream,light_sour_cream,Light Cream,Light Sour Cream,sibling_types,cream,0.8
+light_mayonnaise,mayonnaise,Light Mayonnaise,Mayonnaise,sibling_types,mayonnaise,0.85
+light_molasses,molasses,Light Molasses,Molasses,sibling_types,molasses,0.85
+light_rum,rum,Light Rum,Rum,sibling_types,rum,0.85
+light_sour_cream,sour_cream,Light Sour Cream,Sour Cream,sibling_types,sour cream,0.85
+lime,lime_peel,Lime,Lime Peel,b_kind_of_a,lime,0.85
+lime,lime_rind,Lime,Lime Rind,b_kind_of_a,lime,0.85
+lime,lime_slice,Lime,Lime Slice,b_kind_of_a,lime,0.85
+lime,persian_lime,Lime,Persian Lime,a_kind_of_b,lime,0.9
+linden,small_leaf_linden,Linden,Small-Leaf Linden,a_kind_of_b,linden,0.95
+lion_s_mane_mushroom,mushroom,Lion's Mane Mushroom,Mushroom,a_kind_of_b,mushroom,0.95
+liver,pork_liver,Liver,Pork Liver,b_kind_of_a,liver,0.95
+liver_pate,pate,Liver Pate,Pate,a_kind_of_b,pate,0.9
+lo_mein_noodle,noodle,Lo Mein Noodle,Noodle,a_kind_of_b,noodle,0.95
+lobster,norway_lobster,Lobster,Norway Lobster,sibling_types,lobster,0.8
+lobster,spiny_lobster,Lobster,Spiny Lobster,sibling_types,lobster,0.8
+lobster_meat,meat,Lobster Meat,Meat,a_kind_of_b,meat,0.9
+loin_pork_roast,pork,Loin Pork Roast,Pork,a_kind_of_b,pork,0.9
+loin_pork_roast,pork_loin,Loin Pork Roast,Pork Loin,sibling_types,pork loin,0.8
+milk,nonfat_milk,Milk,Nonfat Milk,a_kind_of_b,milk,0.85
+milk,sheep_milk,Milk,Sheep Milk,b_kind_of_a,milk,0.85
+milk,skim_milk,Milk,Skim Milk,a_kind_of_b,milk,0.85
+milk,skimmed_milk,Milk,Skimmed Milk,a_kind_of_b,milk,0.85
+milk,sour_milk,Milk,Sour Milk,a_kind_of_b,milk,0.8
+milk_chocolate,milk_chocolate_chip,Milk Chocolate,Milk Chocolate Chip,a_kind_of_b,milk chocolate,0.8
+noodle,ramen_noodle,Noodle,Ramen Noodle,a_kind_of_b,noodle,0.95
+noodle,rice_noodle,Noodle,Rice Noodle,a_kind_of_b,noodle,0.95
+noodle,vermicelli_noodle,Noodle,Vermicelli Noodle,a_kind_of_b,noodle,0.95
+noodle,wide_rice_noodle,Noodle,Wide Rice Noodle,a_kind_of_b,noodle,0.95
+noodle,yakisoba_noodle,Noodle,Yakisoba Noodle,a_kind_of_b,noodle,0.95
+north_pacific_giant_octopus,octopus,North Pacific Giant Octopus,Octopus,a_kind_of_b,octopus,0.95
+northern_bluefin_tuna,tuna,Northern Bluefin Tuna,Tuna,a_kind_of_b,tuna,0.95
+nut,pili_nut,Nut,Pili Nut,a_kind_of_b,nut,0.95
+nut,pine_nut,Nut,Pine Nut,a_kind_of_b,nut,0.95
+oat,quick_cooking_oats,Oat,Quick-Cooking Oats,a_kind_of_b,oat,0.9
+oat,rolled_oats,Oat,Rolled Oats,a_kind_of_b,oat,0.9
+mahi_mahi,mahi_mahi_fillet,Mahi Mahi,Mahi Mahi Fillet,a_kind_of_b,mahi mahi,0.8
+maitake_mushroom,mushroom,Maitake Mushroom,Mushroom,a_kind_of_b,mushroom,0.95
+malt_whisky,whisky,Malt Whisky,Whisky,a_kind_of_b,whisky,0.95
+mandarin_orange,mandarin_orange_segment,Mandarin Orange,Mandarin Orange Segment,b_kind_of_a,mandarin orange,0.9
+mango_salsa,salsa,Mango Salsa,Salsa,a_kind_of_b,salsa,0.9
+maple_sugar,sugar,Maple Sugar,Sugar,a_kind_of_b,sugar,0.9
+marine_mussel,mussel,Marine Mussel,Mussel,a_kind_of_b,mussel,0.9
+marjoram,pot_marjoram,Marjoram,Pot Marjoram,sibling_types,marjoram,0.8
+marmalade,orange_marmalade,Marmalade,Orange Marmalade,b_kind_of_a,marmalade,0.9
+jumbo_pasta_shell,pasta,Jumbo Pasta Shell,Pasta,a_kind_of_b,pasta,0.95
+jumbo_shrimp,shrimp,Jumbo Shrimp,Shrimp,a_kind_of_b,shrimp,0.9
+kabocha_squash,squash,Kabocha Squash,Squash,a_kind_of_b,squash,0.95
+kalamata_olive,olive,Kalamata Olive,Olive,a_kind_of_b,olive,0.95
+mustard_seed,yellow_mustard_seed,Mustard Seed,Yellow Mustard Seed,b_kind_of_a,mustard seed,0.9
+navel_orange,orange,Navel Orange,Orange,a_kind_of_b,orange,0.95
+new_potato,potato,New Potato,Potato,a_kind_of_b,potato,0.85
+nicoise_olive,olive,Nicoise Olive,Olive,a_kind_of_b,olive,0.95
+non_fat_sour_cream,sour_cream,Non-Fat Sour Cream,Sour Cream,sibling_types,sour cream,0.85
+nonfat_evaporated_milk,nonfat_milk,Nonfat Evaporated Milk,Nonfat Milk,sibling_types,milk,0.8
+nonfat_greek_yogurt,nonfat_yogurt,Nonfat Greek Yogurt,Nonfat Yogurt,a_kind_of_b,nonfat yogurt,0.9
+nonfat_greek_yogurt,yogurt,Nonfat Greek Yogurt,Yogurt,a_kind_of_b,yogurt,0.9
+nonfat_ricotta_cheese,ricotta_cheese,Nonfat Ricotta Cheese,Ricotta Cheese,sibling_types,ricotta cheese,0.85
+nonfat_yogurt,yogurt,Nonfat Yogurt,Yogurt,a_kind_of_b,yogurt,0.9
+oil_black_olive,olive_oil,Oil- Black Olive,Olive Oil,a_kind_of_b,olive oil,0.8
+olive,pimento_stuffed_olive,Olive,Pimento-Stuffed Olive,a_kind_of_b,olive,0.85
+olive,ripe_olive,Olive,Ripe Olive,a_kind_of_b,olive,0.8
+olive,sicilian_olive,Olive,Sicilian Olive,a_kind_of_b,olive,0.85
+onion,pearl_onion,Onion,Pearl Onion,a_kind_of_b,onion,0.9
+onion,red_onion,Onion,Red Onion,a_kind_of_b,onion,0.9
+onion,redskin_onion,Onion,Redskin Onion,a_kind_of_b,onion,0.9
+onion,spanish_onion,Onion,Spanish Onion,a_kind_of_b,onion,0.9
+onion,sweet_onion,Onion,Sweet Onion,a_kind_of_b,onion,0.9
+onion,vidalia_onion,Onion,Vidalia Onion,a_kind_of_b,onion,0.95
+onion,white_onion,Onion,White Onion,a_kind_of_b,onion,0.95
+onion,yellow_onion,Onion,Yellow Onion,a_kind_of_b,onion,0.95
+orange,orange_bitter,Orange,Bitter Orange,sibling_types,orange,0.85
+orange,satsuma_orange,Orange,Satsuma Orange,sibling_types,orange,0.85
+orange,sour_orange,Orange,Sour Orange,sibling_types,orange,0.85
+oriental_wheat,wheat,Oriental Wheat,Wheat,a_kind_of_b,wheat,0.9
+orzo_pasta,pasta,Orzo Pasta,Pasta,a_kind_of_b,pasta,0.95
+oyster,pacific_oyster,Oyster,Pacific Oyster,a_kind_of_b,oyster,0.9
+pacific_salmon,salmon,Pacific Salmon,Salmon,a_kind_of_b,salmon,0.9
+pacific_sardine,sardine,Pacific Sardine,Sardine,a_kind_of_b,sardine,0.8
+palm_sugar,sugar,Palm Sugar,Sugar,a_kind_of_b,sugar,0.9
+paprika,spanish_paprika,Paprika,Spanish Paprika,a_kind_of_b,paprika,0.8
+part_skim_ricotta_cheese,ricotta_cheese,Part-Skim Ricotta Cheese,Ricotta Cheese,a_kind_of_b,ricotta cheese,0.85
+passionfruit,yellow_passionfruit,Passionfruit,Yellow Passionfruit,a_kind_of_b,passion fruit,0.85
+pasta,penne_pasta,Pasta,Penne Pasta,b_kind_of_a,pasta,0.95
+pasta,shell_pasta,Pasta,Shell Pasta,b_kind_of_a,pasta,0.95
+pattypan_squash,squash,Pattypan Squash,Squash,a_kind_of_b,squash,0.9
+loin_pork_roast,pork_roast,Loin Pork Roast,Pork Roast,a_kind_of_b,pork roast,0.9
+long_grain_rice,medium_grain_rice,Long-Grain Rice,Medium-Grain Rice,sibling_types,rice,0.95
+long_grain_rice,rice,Long-Grain Rice,Rice,a_kind_of_b,rice,0.98
+lotus,lotus_root,Lotus,Lotus Root,b_kind_of_a,lotus,0.85
+low_fat_mayonnaise,mayonnaise,Low-Fat Mayonnaise,Mayonnaise,sibling_types,mayonnaise,0.9
+low_fat_milk,milk,Low-Fat Milk,Milk,sibling_types,milk,0.9
+low_fat_plain_yogurt,low_fat_yogurt,Low-Fat Plain Yogurt,Low-Fat Yogurt,a_kind_of_b,low-fat yogurt,0.85
+low_fat_plain_yogurt,yogurt,Low-Fat Plain Yogurt,Yogurt,a_kind_of_b,yogurt,0.9
+low_fat_sour_cream,sour_cream,Low-Fat Sour Cream,Sour Cream,sibling_types,sour cream,0.9
+low_fat_yogurt,yogurt,Low-Fat Yogurt,Yogurt,sibling_types,yogurt,0.9
+lump_crab_meat,meat,Lump Crab Meat,Meat,a_kind_of_b,meat,0.95
+lupine,white_lupine,Lupine,White Lupine,b_kind_of_a,lupine,0.9
+macadamia_nut,nut,Macadamia Nut,Nut,a_kind_of_b,nut,0.98
+mackerel,pacific_jack_mackerel,Mackerel,Pacific Jack Mackerel,b_kind_of_a,mackerel,0.85
+mackerel,spanish_mackerel,Mackerel,Spanish Mackerel,b_kind_of_a,mackerel,0.85
+pork,pork_fillet,Pork,Pork Fillet,b_kind_of_a,pork,0.85
+pork,pork_hock,Pork,Pork Hock,b_kind_of_a,pork,0.9
+pork,pork_leg,Pork,Pork Leg,b_kind_of_a,pork,0.85
+pork,pork_loin,Pork,Pork Loin,b_kind_of_a,pork,0.9
+pork,pork_loin_chop,Pork,Pork Loin Chop,b_kind_of_a,pork,0.85
+pork,pork_rib,Pork,Pork Rib,b_kind_of_a,pork,0.9
+pork,pork_roast,Pork,Pork Roast,b_kind_of_a,pork,0.85
+pork,pork_shoulder,Pork,Pork Shoulder,b_kind_of_a,pork,0.9
+pork,pork_shoulder_butt,Pork,Pork Shoulder Butt,b_kind_of_a,pork,0.85
+pork,pork_shoulder_roast,Pork,Pork Shoulder Roast,b_kind_of_a,pork,0.85
+pork_back_rib,pork_rib,Pork Back Rib,Pork Rib,a_kind_of_b,pork rib,0.85
+pork_back_rib,rib,Pork Back Rib,Rib,a_kind_of_b,rib,0.8
+pork_bone,pork_neck_bone,Pork Bone,Pork Neck Bone,b_kind_of_a,pork bone,0.85
+pork_loin,pork_loin_chop,Pork Loin,Pork Loin Chop,a_kind_of_b,pork loin chop,0.8
+mint,orange_mint,Mint,Orange Mint,a_kind_of_b,mint,0.85
+minute_rice,rice,Minute Rice,Rice,a_kind_of_b,rice,0.9
+miso,red_miso,Miso,Red Miso,a_kind_of_b,miso,0.9
+miso,shiro_miso,Miso,Shiro Miso,a_kind_of_b,miso,0.9
+miso,white_miso,Miso,White Miso,a_kind_of_b,miso,0.9
+miso,yellow_miso,Miso,Yellow Miso,a_kind_of_b,miso,0.9
+mixed_mushroom,mushroom,Mixed Mushroom,Mushroom,a_kind_of_b,mushroom,0.85
+mixed_nut,nut,Mixed Nut,Nut,a_kind_of_b,nut,0.85
+morel_mushroom,mushroom,Morel Mushroom,Mushroom,a_kind_of_b,mushroom,0.9
+mountain_yam,yam,Mountain Yam,Yam,a_kind_of_b,yam,0.8
+mozzarella_cheese,part_skim_mozzarella_cheese,Mozzarella Cheese,Part-Skim Mozzarella Cheese,sibling_types,mozzarella cheese,0.85
+mullet,striped_mullet,Mullet,Striped Mullet,a_kind_of_b,mullet,0.85
+mung_bean_noodle,noodle,Mung Bean Noodle,Noodle,a_kind_of_b,noodle,0.9
+muscovado_sugar,sugar,Muscovado Sugar,Sugar,a_kind_of_b,sugar,0.95
+mushroom,oyster_mushroom,Mushroom,Oyster Mushroom,b_kind_of_a,mushroom,0.95
+mushroom,porcini_mushroom,Mushroom,Porcini Mushroom,b_kind_of_a,mushroom,0.95
+mushroom,portobello_mushroom,Mushroom,Portobello Mushroom,b_kind_of_a,mushroom,0.95
+mushroom,shimeji_mushroom,Mushroom,Shimeji Mushroom,b_kind_of_a,mushroom,0.95
+mushroom,straw_mushroom,Mushroom,Straw Mushroom,b_kind_of_a,mushroom,0.95
+mushroom,wild_mushroom,Mushroom,Wild Mushroom,b_kind_of_a,mushroom,0.9
+mushroom,wood_ear_mushroom,Mushroom,Wood Ear Mushroom,b_kind_of_a,mushroom,0.95
+mushroom_soy_sauce,soy_sauce,Mushroom Soy Sauce,Soy Sauce,a_kind_of_b,soy sauce,0.95
+mustard,spicy_brown_mustard,Mustard,Spicy Brown Mustard,b_kind_of_a,mustard,0.95
+mustard,stone_ground_mustard,Mustard,Stone Ground Mustard,b_kind_of_a,mustard,0.95
+mustard,yellow_mustard,Mustard,Yellow Mustard,b_kind_of_a,mustard,0.95
+matsutake_mushroom,mushroom,Matsutake Mushroom,Mushroom,a_kind_of_b,mushroom,0.95
+maui_onion,onion,Maui Onion,Onion,a_kind_of_b,onion,0.95
+mayonnaise,vegan_mayonnaise,Mayonnaise,Vegan Mayonnaise,sibling_types,mayonnaise,0.85
+meat,turkey_meat,Meat,Turkey Meat,b_kind_of_a,meat,0.9
+medium_grain_rice,rice,Medium-Grain Rice,Rice,a_kind_of_b,rice,0.95
+medium_grain_rice,short_grain_rice,Medium-Grain Rice,Short-grain Rice,sibling_types,rice,0.9
+melba_toast,toast,Melba Toast,Toast,a_kind_of_b,toast,0.85
+melon,musk_melon,Melon,Musk Melon,b_kind_of_a,melon,0.9
+mexican_oregano,oregano,Mexican Oregano,Oregano,sibling_types,oregano,0.8
+mild_italian_sausage,sausage,Mild Italian Sausage,Sausage,a_kind_of_b,sausage,0.95
+mild_olive_oil,olive_oil,Mild Olive Oil,Olive Oil,a_kind_of_b,olive oil,0.9
+mild_salsa,salsa,Mild Salsa,Salsa,a_kind_of_b,salsa,0.9
+rice,risotto_rice,Rice,Risotto Rice,a_kind_of_b,rice,0.9
+rice,short_grain_rice,Rice,Short-grain Rice,a_kind_of_b,rice,0.9
+rice,sticky_rice,Rice,Sticky Rice,a_kind_of_b,rice,0.9
+rice,sweet_rice,Rice,Sweet Rice,a_kind_of_b,rice,0.9
+rice,white_rice,Rice,White Rice,a_kind_of_b,rice,0.9
+rice_flour,sweet_rice_flour,Rice Flour,Sweet Rice Flour,sibling_types,rice flour,0.85
+rice_noodle,wide_rice_noodle,Rice Noodle,Wide Rice Noodle,b_kind_of_a,rice noodle,0.85
+raspberry,red_raspberry,Raspberry,Red Raspberry,a_kind_of_b,raspberry,0.9
+raspberry_jam,seedless_raspberry_jam,Raspberry Jam,Seedless Raspberry Jam,sibling_types,raspberry jam,0.85
+red_apple,red_delicious_apple,Red Apple,Red Delicious Apple,b_kind_of_a,red apple,0.9
+red_bliss_potato,red_potato,Red Bliss Potato,Red Potato,b_kind_of_a,red potato,0.85
+red_grape,seedless_red_grape,Red Grape,Seedless Red Grape,b_kind_of_a,red grape,0.9
+red_rice,rice,Red Rice,Rice,a_kind_of_b,rice,0.95
+red_snapper,snapper,Red Snapper,Snapper,a_kind_of_b,snapper,0.9
+red_wine_vinegar,wine_vinegar,Red Wine Vinegar,Wine Vinegar,a_kind_of_b,wine vinegar,0.95
+reduced_fat_sour_cream,sour_cream,Reduced-Fat Sour Cream,Sour Cream,sibling_types,sour cream,0.9
+refried_bean,refried_black_bean,Refried Bean,Refried Black Bean,b_kind_of_a,refried bean,0.85
+refried_bean,vegetarian_refried_bean,Refried Bean,Vegetarian Refried Bean,sibling_types,refried bean,0.8
+relish,sweet_relish,Relish,Sweet Relish,b_kind_of_a,relish,0.85
+rib_eye_steak,steak,Rib Eye Steak,Steak,a_kind_of_b,steak,0.9
+rock_shrimp,shrimp,Rock Shrimp,Shrimp,a_kind_of_b,shrimp,0.95
+rock_sugar,sugar,Rock Sugar,Sugar,a_kind_of_b,sugar,0.95
+roe,salmon_roe,Roe,Salmon Roe,b_kind_of_a,roe,0.95
+romaine_lettuce,romaine_lettuce_heart,Romaine Lettuce,Romaine Lettuce Heart,b_kind_of_a,romaine lettuce,0.9
+rose,rose_hip,Rose,Rose Hip,b_kind_of_a,rose,0.9
+rose,rose_petal,Rose,Rose Petal,b_kind_of_a,rose,0.9
+rotini,wheat_rotini,Rotini,Wheat Rotini,sibling_types,rotini,0.8
+pickle,sweet_pickle,Pickle,Sweet Pickle,sibling_types,pickle,0.8
+pickle_relish,sweet_pickle_relish,Pickle Relish,Sweet Pickle Relish,sibling_types,pickle relish,0.85
+pink_salmon,salmon,Pink Salmon,Salmon,a_kind_of_b,salmon,0.9
+pistachio,shelled_pistachio,Pistachio,Shelled Pistachio,sibling_types,pistachio,0.8
+round_steak,steak,Round Steak,Steak,a_kind_of_b,steak,0.95
+round_steak,top_round_steak,Round Steak,Top Round Steak,sibling_types,round steak,0.8
+rum,white_rum,Rum,White Rum,a_kind_of_b,rum,0.95
+rump_steak,steak,Rump Steak,Steak,a_kind_of_b,steak,0.95
+salmon,wild_salmon,Salmon,Wild Salmon,a_kind_of_b,salmon,0.9
+salsa,salsa_verde,Salsa,Salsa Verde,a_kind_of_b,salsa,0.9
+salsa,tomatillo_salsa,Salsa,Tomatillo Salsa,a_kind_of_b,salsa,0.9
+salsa,tomato_salsa,Salsa,Tomato Salsa,a_kind_of_b,salsa,0.9
+salted_peanut,salted_roast_peanut,Salted Peanut,Salted Roast Peanut,sibling_types,peanut,0.85
+salted_roast_peanut,unsalted_peanut,Salted Roast Peanut,Unsalted Peanut,sibling_types,peanut,0.9
+san_marzano_tomato,tomato,San Marzano Tomato,Tomato,a_kind_of_b,tomato,0.95
+plains_prickly_pear,prickly_pear,Plains Prickly Pear,Prickly Pear,a_kind_of_b,prickly pear,0.85
+polish_sausage,sausage,Polish Sausage,Sausage,a_kind_of_b,sausage,0.9
+pork,pork_back_rib,Pork,Pork Back Rib,b_kind_of_a,pork,0.9
+pork,pork_belly,Pork,Pork Belly,b_kind_of_a,pork,0.9
+pork,pork_bone,Pork,Pork Bone,b_kind_of_a,pork,0.85
+pork,pork_cutlet,Pork,Pork Cutlet,b_kind_of_a,pork,0.85
+pear,yali_pear,Pear,Yali Pear,b_kind_of_a,pear,0.9
+sesame_seed,white_sesame_seed,Sesame Seed,White Sesame Seed,a_kind_of_b,sesame seed,0.85
+shank,veal_shank,Shank,Veal Shank,b_kind_of_a,shank,0.9
+shell_on_shrimp,shrimp,Shell-On Shrimp,Shrimp,a_kind_of_b,shrimp,0.9
+sherry,sweet_sherry,Sherry,Sweet Sherry,a_kind_of_b,sherry,0.9
+pork_rib,rib,Pork Rib,Rib,a_kind_of_b,rib,0.9
+pork_roast,pork_shoulder_roast,Pork Roast,Pork Shoulder Roast,a_kind_of_b,pork roast,0.85
+pork_sausage,sausage,Pork Sausage,Sausage,a_kind_of_b,sausage,0.95
+pork_sausage,spicy_pork_sausage,Pork Sausage,Spicy Pork Sausage,a_kind_of_b,pork sausage,0.9
+pork_shoulder,pork_shoulder_butt,Pork Shoulder,Pork Shoulder Butt,a_kind_of_b,pork shoulder,0.85
+pork_shoulder,pork_shoulder_roast,Pork Shoulder,Pork Shoulder Roast,a_kind_of_b,pork shoulder,0.85
+pork_stock,stock,Pork Stock,Stock,a_kind_of_b,stock,0.95
+port,ruby_port,Port,Ruby Port,a_kind_of_b,port,0.9
+port,tawny_port,Port,Tawny Port,a_kind_of_b,port,0.9
+porterhouse_steak,steak,Porterhouse Steak,Steak,a_kind_of_b,steak,0.95
+shrimp_stock,stock,Shrimp Stock,Stock,a_kind_of_b,stock,0.9
+silken_tofu,tofu,Silken Tofu,Tofu,a_kind_of_b,tofu,0.95
+sirloin,top_sirloin,Sirloin,Top Sirloin,a_kind_of_b,sirloin,0.85
+sirloin,top_sirloin_steak,Sirloin,Top Sirloin Steak,a_kind_of_b,sirloin,0.8
+skipjack_tuna,tuna,Skipjack Tuna,Tuna,a_kind_of_b,tuna,0.95
+skirt_steak,steak,Skirt Steak,Steak,a_kind_of_b,steak,0.95
+soft_tofu,tofu,Soft Tofu,Tofu,a_kind_of_b,tofu,0.95
+sole,true_sole,Sole,True Sole,b_kind_of_a,sole,0.9
+solid_white_tuna,tuna,Solid White Tuna,Tuna,a_kind_of_b,tuna,0.9
+sour_cream,vegan_sour_cream,Sour Cream,Vegan Sour Cream,sibling_types,sour cream,0.85
+squash,winter_squash,Squash,Winter Squash,a_kind_of_b,squash,0.9
+squash,yellow_squash,Squash,Yellow Squash,a_kind_of_b,squash,0.9
+steak,swordfish_steak,Steak,Swordfish Steak,a_kind_of_b,steak,0.85
+steak,top_round_steak,Steak,Top Round Steak,a_kind_of_b,steak,0.9
+steak,top_sirloin_steak,Steak,Top Sirloin Steak,a_kind_of_b,steak,0.9
+steak,tuna_steak,Steak,Tuna Steak,a_kind_of_b,steak,0.85
+stock,turkey_stock,Stock,Turkey Stock,a_kind_of_b,stock,0.9
+stock,unsalted_chicken_stock,Stock,Unsalted Chicken Stock,a_kind_of_b,stock,0.9
+stock,veal_stock,Stock,Veal Stock,a_kind_of_b,stock,0.9
+stock,vegetable_stock,Stock,Vegetable Stock,a_kind_of_b,stock,0.9
+stock,vegetable_stock_powder,Stock,Vegetable Stock Powder,a_kind_of_b,stock,0.85
+sugar,sugar_cube,Sugar,Sugar Cube,a_kind_of_b,sugar,0.9
+soybean_sprout,sprout,Soybean Sprout,Sprouts,a_kind_of_b,,0.85
+spaghetti_squash,squash,Spaghetti Squash,Squash,a_kind_of_b,,0.85
+squash,summer_squash,Squash,Summer Squash,a_kind_of_b,,0.8
+squash,sunburst_squash,Squash,Sunburst Squash,a_kind_of_b,,0.8
+sugar,turbinado,Sugar,Turbinado Sugar,a_kind_of_b,sugar,0.85
+sweet_vermouth,vermouth,Sweet Vermouth,Vermouth,a_kind_of_b,vermouth,0.9
+white_vinegar,white_wine_vinegar,White Vinegar,White Wine Vinegar,sibling_types,vinegar,0.85
+white_wine_vinegar,wine_vinegar,White Wine Vinegar,Wine Vinegar,a_kind_of_b,wine vinegar,0.9
+whole_milk_yogurt,yogurt,Whole-Milk Yogurt,Yogurt,a_kind_of_b,yogurt,0.95
+yellow_zucchini,zucchini,Yellow Zucchini,Zucchini,a_kind_of_b,zucchini,0.9
+potato,red_bliss_potato,Potato,Red Bliss Potato,a_kind_of_b,potato,0.95
+potato,red_potato,Potato,Red Potato,a_kind_of_b,potato,0.9
+potato,russet_potato,Potato,Russet Potato,a_kind_of_b,potato,0.95
+potato,waxy_potato,Potato,Waxy Potato,a_kind_of_b,potato,0.95
+potato,yukon_gold_potato,Potato,Yukon Gold Potato,a_kind_of_b,potato,0.95
+radish,red_radish,Radish,Red Radish,a_kind_of_b,radish,0.95
+radish,white_radish,Radish,White Radish,a_kind_of_b,radish,0.95
+radish_sprout,sprout,Radish Sprout,Sprouts,a_kind_of_b,sprout,0.95
+rainbow_smelt,smelt,Rainbow Smelt,Smelt,a_kind_of_b,smelt,0.95
+rainbow_trout,trout,Rainbow Trout,Trout,a_kind_of_b,trout,0.95
+tenderloin,turkey_tenderloin,Tenderloin,Turkey Tenderloin,b_kind_of_a,tenderloin,0.85
+tomato,vine_ripened_tomato,Tomato,Vine Ripened Tomato,b_kind_of_a,tomato,0.8
+tomato,yellow_tomato,Tomato,Yellow Tomato,b_kind_of_a,tomato,0.85
+tortilla,wheat_tortilla,Tortilla,Wheat Tortilla,b_kind_of_a,tortilla,0.9
+trout,trout_fillet,Trout,Trout Fillet,b_kind_of_a,trout,0.9
+truffle,white_truffle,Truffle,White Truffle,b_kind_of_a,truffle,0.95
+truffle_oil,white_truffle_oil,Truffle Oil,White Truffle Oil,b_kind_of_a,truffle oil,0.9
+tuna,tuna_fillet,Tuna,Tuna Fillet,b_kind_of_a,tuna,0.9
+tuna,yellowfin_tuna,Tuna,Yellowfin Tuna,b_kind_of_a,tuna,0.95
+turkey,turkey_breast_cutlet,Turkey,Turkey Breast Cutlet,b_kind_of_a,turkey,0.9
+turkey,turkey_leg,Turkey,Turkey Leg,b_kind_of_a,turkey,0.9
+turkey,turkey_tenderloin,Turkey,Turkey Tenderloin,b_kind_of_a,turkey,0.9
+unsalted_pistachio,unsalted_shelled_pistachio,Unsalted Pistachio,Unsalted Shelled Pistachio,sibling_types,pistachio,0.85
+vanilla_wafer,vanilla_wafer_crumb,Vanilla Wafer,Vanilla Wafer Crumb,b_kind_of_a,vanilla wafer,0.9
+vanilla_wafer,wafer,Vanilla Wafer,Wafer,a_kind_of_b,wafer,0.9
+vanilla_yogurt,yogurt,Vanilla Yogurt,Yogurt,a_kind_of_b,yogurt,0.95
+veal,veal_chop,Veal,Veal Chop,b_kind_of_a,veal,0.95
+veal,veal_cutlet,Veal,Veal Cutlet,b_kind_of_a,veal,0.95
+veal,veal_scallop,Veal,Veal Scallop,b_kind_of_a,veal,0.95
+veal,veal_shank,Veal,Veal Shank,b_kind_of_a,veal,0.95
+veal,veal_shoulder,Veal,Veal Shoulder,b_kind_of_a,veal,0.95
+vegan_cheese,vegan_parmesan_cheese,Vegan Cheese,Vegan Parmesan Cheese,b_kind_of_a,vegan cheese,0.9
+vegan_worcestershire_sauce,worcestershire_sauce,Vegan Worcestershire Sauce,Worcestershire Sauce,a_kind_of_b,worcestershire sauce,0.9
+vegetable_oil,vegetable_oil_spray,Vegetable Oil,Vegetable Oil Spray,sibling_types,vegetable oil,0.85
+vegetable_stock,vegetable_stock_powder,Vegetable Stock,Vegetable Stock Powder,sibling_types,vegetable stock,0.85
+white_bean,white_kidney_bean,White Bean,White Kidney Bean,b_kind_of_a,white bean,0.85
+white_cheddar_cheese,white_cheese,White Cheddar Cheese,White Cheese,a_kind_of_b,white cheese,0.8
+white_flour,white_rice_flour,White Flour,White Rice Flour,sibling_types,flour,0.8
+vermouth,white_vermouth,Vermouth,White Vermouth,a_kind_of_b,vermouth,0.9
+walnut,walnut_piece,Walnut,Walnut Piece,a_kind_of_b,walnut,0.9
+wasabi,wasabi_powder,Wasabi,Wasabi Powder,a_kind_of_b,wasabi,0.9
+wheat,wheat_bran,Wheat,Wheat Bran,a_kind_of_b,wheat,0.85
+wheat,wheat_bread,Wheat,Wheat Bread,a_kind_of_b,wheat,0.85
+wheat,wheat_breadcrumb,Wheat,Wheat Breadcrumb,a_kind_of_b,wheat,0.85
+wheat,wheat_cereal,Wheat,Wheat Cereal,a_kind_of_b,wheat,0.85
+wheat,wheat_couscous,Wheat,Wheat Couscous,a_kind_of_b,wheat,0.85
+wheat,wheat_fettuccine,Wheat,Wheat Fettuccine,a_kind_of_b,wheat,0.85
+wheat,wheat_flour,Wheat,Wheat Flour,a_kind_of_b,wheat,0.85
+wheat,wheat_germ,Wheat,Wheat Germ,a_kind_of_b,wheat,0.85
+wheat,wheat_pasta,Wheat,Wheat Pasta,a_kind_of_b,wheat,0.85
+savory,summer_savory,Savory,Summer Savory,b_kind_of_a,savory,0.9
+savory,winter_savory,Savory,Winter Savory,b_kind_of_a,savory,0.9
+scotch_spearmint,spearmint,Scotch Spearmint,Spearmint,b_kind_of_a,spearmint,0.8
+scotch_whisky,whisky,Scotch Whisky,Whisky,a_kind_of_b,whisky,0.95
+sea_trout,trout,Sea Trout,Trout,a_kind_of_b,trout,0.9
+seafood_stock,stock,Seafood Stock,Stock,a_kind_of_b,stock,0.9
+semi_sweet_chocolate_morsel,sweet_chocolate,Semi-sweet Chocolate Morsel,Sweet Chocolate,a_kind_of_b,sweet chocolate,0.85
+sausage,spicy_pork_sausage,Sausage,Spicy Pork Sausage,a_kind_of_b,sausage,0.95
+sausage,spicy_sausage,Sausage,Spicy Sausage,a_kind_of_b,sausage,0.95
+sausage,sweet_italian_sausage,Sausage,Sweet Italian Sausage,a_kind_of_b,sausage,0.95
+sausage,turkey_sausage,Sausage,Turkey Sausage,a_kind_of_b,sausage,0.95
+cream_cheese,philadelphia_cream_cheese,Cream Cheese,Philadelphia Cream Cheese,b_kind_of_a,cream_cheese,0.85
+lobster,clawed_lobster,Lobster,Clawed Lobster,b_kind_of_a,lobster,0.8
+eggplant,chinese_eggplant,Eggplant,Chinese Eggplant,b_kind_of_a,eggplant,0.85
+chicken_stock,homemade_chicken_stock,Chicken Stock,Homemade Chicken Stock,b_kind_of_a,chicken stock,0.8
+tuna,common_tuna,Tuna,Common Tuna,b_kind_of_a,tuna,0.8
+eggplant,asian_eggplant,Eggplant,Asian Eggplant,b_kind_of_a,eggplant,0.85
+asparagus,asparagus_tip,Asparagus,Asparagus Tip,b_kind_of_a,asparagus,0.85
+low_fat_milk,1_low_fat_milk,Low-Fat Milk,1% Low-Fat Milk,b_kind_of_a,low_fat_milk,0.8
+short_rib,beef_short_rib,Short Rib,Beef Short Rib,b_kind_of_a,short_rib,0.85
+beef_stock,homemade_beef_stock,Beef Stock,Homemade Beef Stock,b_kind_of_a,beef_stock,0.8
+treacle,black_treacle,Treacle,Black Treacle,b_kind_of_a,,0.8
+black_vinegar,chinese_black_vinegar,Black Vinegar,Chinese Black Vinegar,b_kind_of_a,,0.85
+sea_bass,japanese_sea_bass,Sea Bass,Japanese Sea Bass,b_kind_of_a,sea_bass,0.85
+rice_flour,white_rice_flour,Rice Flour,White Rice Flour,a_kind_of_b,rice flour,0.85
+tea,red_tea,Tea,Red tea (black tea),a_kind_of_b,tea,0.9
+jumbo_pasta_shell,shell_pasta,Jumbo Pasta Shell,Shell Pasta,b_kind_of_a,shell_pasta,0.85
+peanut_butter,natural_peanut_butter,Peanut Butter,Natural Peanut Butter,b_kind_of_a,peanut_butter,0.8
+yogurt,natural_yogurt,Yogurt,Natural Yogurt,b_kind_of_a,yogurt,0.85

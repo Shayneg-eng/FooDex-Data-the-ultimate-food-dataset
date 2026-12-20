@@ -1,0 +1,1680 @@
+file,id,column,old,new,reason
+foods,capellini,blurb_short,"Thin variety of pasta, with a diameter ranging from 0.85 to 0.92 mm.","Thin variety of pasta, with a diameter ranging from 0.85 to 0.92 mm.",whitespace/unicode normalised
+foods,capellini,blurb_paragraph,"Capellini is a thin variety of pasta, with a diameter ranging from 0.85 to 0.92 mm. It is made in the form of long, thin strands, similar to spaghetti. Capelli d'angelo is even thinner, with a diameter ranging from 0.78 to 0.88 mm.","Capellini is a thin variety of pasta, with a diameter ranging from 0.85 to 0.92 mm. It is made in the form of long, thin strands, similar to spaghetti. Capelli d'angelo is even thinner, with a diameter ranging from 0.78 to 0.88 mm.",whitespace/unicode normalised
+foods,cichlidae,blurb_paragraph,"Cichlids are a large, diverse, and widespread family of percomorph fish in the family Cichlidae, order Cichliformes. At least 1,760 species have been scientifically described, making it one of the largest vertebrate families, with only the Cyprinidae being more speciose. They are native to the Neotropics, Africa, the Middle East, and the Indian subcontinent, although some species have been introduced worldwide.","Cichlids are a large, diverse, and widespread family of percomorph fish in the family Cichlidae, order Cichliformes. At least 1,760 species have been scientifically described, making it one of the largest vertebrate families, with only the Cyprinidae being more speciose. They are native to the Neotropics, Africa, the Middle East, and the Indian subcontinent, although some species have been introduced worldwide.",whitespace/unicode normalised
+foods,lemon_sole,blurb_paragraph,"The lemon sole is a flatfish of the family Pleuronectidae. It is native to shallow seas around Northern Europe, where it lives on stony bottoms down to depths of about 1,400 metres (4,600 ft). It grows up to 65 centimetres (26 in) in length and reaches about 3 kilograms (6.6 lb) in weight.","The lemon sole is a flatfish of the family Pleuronectidae. It is native to shallow seas around Northern Europe, where it lives on stony bottoms down to depths of about 1,400 metres (4,600 ft). It grows up to 65 centimetres (26 in) in length and reaches about 3 kilograms (6.6 lb) in weight.",whitespace/unicode normalised
+foods,pork_fillet,blurb_paragraph,"Pork is the culinary name for the meat of the pig. It is the second most commonly consumed type of meat worldwide, following poultry, with evidence of pig husbandry dating back to 8000–9000 BCE.","Pork is the culinary name for the meat of the pig. It is the second most commonly consumed type of meat worldwide, following poultry, with evidence of pig husbandry dating back to 8000–9000 BCE.",whitespace/unicode normalised
+foods,pork_leg,blurb_paragraph,"Pork is the culinary name for the meat of the pig. It is the second most commonly consumed type of meat worldwide, following poultry, with evidence of pig husbandry dating back to 8000–9000 BCE.","Pork is the culinary name for the meat of the pig. It is the second most commonly consumed type of meat worldwide, following poultry, with evidence of pig husbandry dating back to 8000–9000 BCE.",whitespace/unicode normalised
+foods,pork_rind,blurb_paragraph,"Pork is the culinary name for the meat of the pig. It is the second most commonly consumed type of meat worldwide, following poultry, with evidence of pig husbandry dating back to 8000–9000 BCE.","Pork is the culinary name for the meat of the pig. It is the second most commonly consumed type of meat worldwide, following poultry, with evidence of pig husbandry dating back to 8000–9000 BCE.",whitespace/unicode normalised
+foods,sablefish,blurb_paragraph,"The sablefish is one of two members of the fish family Anoplopomatidae and the only species in the genus Anoplopoma. The sablefish is found in muddy sea beds in the North Pacific Ocean at depths of 300 to 2,700 m and is commercially important to Japan.","The sablefish is one of two members of the fish family Anoplopomatidae and the only species in the genus Anoplopoma. The sablefish is found in muddy sea beds in the North Pacific Ocean at depths of 300 to 2,700 m and is commercially important to Japan.",whitespace/unicode normalised
+foods,swordfish,blurb_paragraph,"The swordfish, are large, highly migratory predatory fish characterized by a long, flat, sword-like, pointed bill. Swordfish are elongated, round-bodied, and lose all teeth and scales by adulthood. They commonly reach 3 m (10 ft) in length, and the maximum reported is 4.55 m in length and 650 kg (1,430 lb) in weight.","The swordfish, are large, highly migratory predatory fish characterized by a long, flat, sword-like, pointed bill. Swordfish are elongated, round-bodied, and lose all teeth and scales by adulthood. They commonly reach 3 m (10 ft) in length, and the maximum reported is 4.55 m in length and 650 kg (1,430 lb) in weight.",whitespace/unicode normalised
+foods,tagliatelle,blurb_paragraph,"Tagliatelle are a traditional type of pasta from the Italian regions of Emilia-Romagna and Marche. Individual pieces of tagliatelle are long, flat ribbons that are similar in shape to fettuccine and are traditionally about 6 mm wide. Tagliatelle can be served with a variety of sauces, though the classic is a meat sauce or Bolognese sauce.","Tagliatelle are a traditional type of pasta from the Italian regions of Emilia-Romagna and Marche. Individual pieces of tagliatelle are long, flat ribbons that are similar in shape to fettuccine and are traditionally about 6 mm wide. Tagliatelle can be served with a variety of sauces, though the classic is a meat sauce or Bolognese sauce.",whitespace/unicode normalised
+foods,tuna,blurb_paragraph,"Tuna are saltwater fish belonging to the tribe Thunnini, a subgrouping of the mackerel family (Scombridae). The Thunnini comprise 15 species across five genera, the sizes of which vary from the bullet tuna to the Atlantic bluefin tuna, which averages 2 m (6.6 ft) and is believed to live up to 40 years.","Tuna are saltwater fish belonging to the tribe Thunnini, a subgrouping of the mackerel family (Scombridae). The Thunnini comprise 15 species across five genera, the sizes of which vary from the bullet tuna to the Atlantic bluefin tuna, which averages 2 m (6.6 ft) and is believed to live up to 40 years.",whitespace/unicode normalised
+foods,coconut_flake,blurb_source_name,Cooks Info,CooksInfo,"same source, one spelling"
+foods,dry_coconut,blurb_source_name,Cooks Info,CooksInfo,"same source, one spelling"
+foods,half_highbush_blueberry,blurb_source_name,Cooks Info,CooksInfo,"same source, one spelling"
+foods,adobo_seasoning,name_clean,Adobo seasoning,Adobo Seasoning,consistent Title Case
+foods,ahi_tuna_steak,name_clean,Ahi tuna steak,Ahi Tuna Steak,consistent Title Case
+foods,aleppo_pepper,name_clean,Aleppo pepper,Aleppo Pepper,consistent Title Case
+foods,anaheim_chili,name_clean,Anaheim chili,Anaheim Chili,consistent Title Case
+foods,ancho_chili,name_clean,Ancho chili,Ancho Chili,consistent Title Case
+foods,anchovy_fillet,name_clean,Anchovy fillet,Anchovy Fillet,consistent Title Case
+foods,andouille_sausage,name_clean,Andouille sausage,Andouille Sausage,consistent Title Case
+foods,anise_extract,name_clean,Anise extract,Anise Extract,consistent Title Case
+foods,anise_hyssop,name_clean,Anise hyssop,Anise Hyssop,consistent Title Case
+foods,anise_seed,name_clean,Anise seed,Anise Seed,consistent Title Case
+foods,arctic_blackberry,name_clean,Arctic blackberry,Arctic Blackberry,consistent Title Case
+foods,asian_pear,name_clean,Asian pear,Asian Pear,consistent Title Case
+foods,back_bacon,name_clean,Back bacon,Back Bacon,consistent Title Case
+foods,back_rib,name_clean,Back rib,Back Rib,consistent Title Case
+foods,bacon_bit,name_clean,Bacon bit,Bacon Bit,consistent Title Case
+foods,bacon_dripping,name_clean,Bacon dripping,Bacon Dripping,consistent Title Case
+foods,bacon_fat,name_clean,Bacon fat,Bacon Fat,consistent Title Case
+foods,bacon_grease,name_clean,Bacon grease,Bacon Grease,consistent Title Case
+foods,bacon_piece,name_clean,Bacon piece,Bacon Piece,consistent Title Case
+foods,bacon_slice,name_clean,Bacon slice,Bacon Slice,consistent Title Case
+foods,baking_apple,name_clean,Baking apple,Baking Apple,consistent Title Case
+foods,banana_leaf,name_clean,Banana leaf,Banana Leaf,consistent Title Case
+foods,banana_liqueur,name_clean,Banana liqueur,Banana Liqueur,consistent Title Case
+foods,barbecued_pork,name_clean,Barbecued pork,Barbecued Pork,consistent Title Case
+foods,bartlett_pear,name_clean,Bartlett pear,Bartlett Pear,consistent Title Case
+foods,beef_base,name_clean,Beef base,Beef Base,consistent Title Case
+foods,beef_bone,name_clean,Beef bone,Beef Bone,consistent Title Case
+foods,beef_bouillon,name_clean,Beef bouillon,Beef Bouillon,consistent Title Case
+foods,beef_bouillon_granule,name_clean,Beef bouillon granule,Beef Bouillon Granule,consistent Title Case
+foods,beef_brisket,name_clean,Beef brisket,Beef Brisket,consistent Title Case
+foods,beef_chuck_roast,name_clean,Beef chuck roast,Beef Chuck Roast,consistent Title Case
+foods,beef_consomme,name_clean,Beef consomme,Beef Consomme,consistent Title Case
+foods,beef_dripping,name_clean,Beef dripping,Beef Dripping,consistent Title Case
+foods,beef_gravy,name_clean,Beef gravy,Beef Gravy,consistent Title Case
+foods,beef_heart,name_clean,Beef heart,Beef Heart,consistent Title Case
+foods,beef_jerky,name_clean,Beef jerky,Beef Jerky,consistent Title Case
+foods,beef_kidney,name_clean,Beef kidney,Beef Kidney,consistent Title Case
+foods,bicarbonate_of_soda,name_clean,Bicarbonate Of Soda,Bicarbonate of Soda,consistent Title Case
+foods,bing_cherry,name_clean,Bing cherry,Bing Cherry,consistent Title Case
+foods,bitter_cherry,name_clean,Bitter cherry,Bitter Cherry,consistent Title Case
+foods,bitter_melon,name_clean,Bitter melon,Bitter Melon,consistent Title Case
+foods,bitter_orange,name_clean,Bitter orange,Bitter Orange,consistent Title Case
+foods,black_chokeberry,name_clean,Black chokeberry,Black Chokeberry,consistent Title Case
+foods,black_crowberry,name_clean,Black crowberry,Black Crowberry,consistent Title Case
+foods,black_currant,name_clean,Black currant,Black Currant,consistent Title Case
+foods,black_elderberry,name_clean,Black elderberry,Black Elderberry,consistent Title Case
+foods,black_huckleberry,name_clean,Black huckleberry,Black Huckleberry,consistent Title Case
+foods,black_mission_fig,name_clean,Black Mission fig,Black Mission Fig,consistent Title Case
+foods,black_mulberry,name_clean,Black mulberry,Black Mulberry,consistent Title Case
+foods,black_plum,name_clean,Black plum,Black Plum,consistent Title Case
+foods,black_raisin,name_clean,Black raisin,Black Raisin,consistent Title Case
+foods,black_raspberry,name_clean,Black raspberry,Black Raspberry,consistent Title Case
+foods,black_truffle,name_clean,Black truffle,Black Truffle,consistent Title Case
+foods,black_trumpet_mushroom,name_clean,Black trumpet mushroom,Black Trumpet Mushroom,consistent Title Case
+foods,blackberry_jam,name_clean,Blackberry jam,Blackberry Jam,consistent Title Case
+foods,bone_in_ham,name_clean,Bone In Ham,Bone in Ham,consistent Title Case
+foods,button_mushroom,name_clean,Button mushroom,Button Mushroom,consistent Title Case
+foods,chanterelle_mushroom,name_clean,Chanterelle mushroom,Chanterelle Mushroom,consistent Title Case
+foods,chestnut_mushroom,name_clean,Chestnut mushroom,Chestnut Mushroom,consistent Title Case
+foods,chicken_breast_half,name_clean,Chicken breast half,Chicken Breast Half,consistent Title Case
+foods,chicken_breast_tender,name_clean,Chicken breast tender,Chicken Breast Tender,consistent Title Case
+foods,chicken_carcass,name_clean,Chicken carcass,Chicken Carcass,consistent Title Case
+foods,chicken_cutlet,name_clean,Chicken cutlet,Chicken Cutlet,consistent Title Case
+foods,chicken_drumstick,name_clean,Chicken drumstick,Chicken Drumstick,consistent Title Case
+foods,chicken_fillet,name_clean,Chicken fillet,Chicken Fillet,consistent Title Case
+foods,chicken_finger,name_clean,Chicken finger,Chicken Finger,consistent Title Case
+foods,chicken_gizzard,name_clean,Chicken gizzard,Chicken Gizzard,consistent Title Case
+foods,chicken_leg,name_clean,Chicken leg,Chicken Leg,consistent Title Case
+foods,chicken_leg_quarter,name_clean,Chicken leg quarter,Chicken Leg Quarter,consistent Title Case
+foods,chicken_liver,name_clean,Chicken liver,Chicken Liver,consistent Title Case
+foods,chicken_meat,name_clean,Chicken meat,Chicken Meat,consistent Title Case
+foods,chicken_part,name_clean,Chicken part,Chicken Part,consistent Title Case
+foods,chicken_piece,name_clean,Chicken piece,Chicken Piece,consistent Title Case
+foods,chicken_strip,name_clean,Chicken strip,Chicken Strip,consistent Title Case
+foods,chicken_tenderloin,name_clean,Chicken tenderloin,Chicken Tenderloin,consistent Title Case
+foods,chicken_thigh_fillet,name_clean,Chicken thigh fillet,Chicken Thigh Fillet,consistent Title Case
+foods,chicken_wing,name_clean,Chicken wing,Chicken Wing,consistent Title Case
+foods,chile_de_arbol,name_clean,Chile De Arbol,Chile de Arbol,consistent Title Case
+foods,chinese_black_mushroom,name_clean,Chinese black mushroom,Chinese Black Mushroom,consistent Title Case
+foods,chinese_chestnut,name_clean,Chinese chestnut,Chinese Chestnut,consistent Title Case
+foods,chocolate_wafer_cooky,name_clean,Chocolate wafer cookie,Chocolate Wafer Cookie,consistent Title Case
+foods,chop_fine_pecan,name_clean,Chopped fine pecan,Chopped Fine Pecan,consistent Title Case
+foods,chop_pork,name_clean,Pork chop,Pork Chop,consistent Title Case
+foods,chuck_steak,name_clean,Chuck steak,Chuck Steak,consistent Title Case
+foods,climbing_bean,name_clean,Climbing bean,Climbing Bean,consistent Title Case
+foods,cluster_bean,name_clean,Cluster bean,Cluster Bean,consistent Title Case
+foods,cocoa_bean,name_clean,Cocoa bean,Cocoa Bean,consistent Title Case
+foods,cocoa_butter,name_clean,Cocoa butter,Cocoa Butter,consistent Title Case
+foods,cocoa_powder,name_clean,Cocoa powder,Cocoa Powder,consistent Title Case
+foods,coffee_bean,name_clean,Coffee bean,Coffee Bean,consistent Title Case
+foods,colorado_pinyon,name_clean,Colorado pinyon,Colorado Pinyon,consistent Title Case
+foods,common_hazelnut,name_clean,Common hazelnut,Common Hazelnut,consistent Title Case
+foods,country_ham,name_clean,Country ham,Country Ham,consistent Title Case
+foods,crab_meat,name_clean,Crab meat,Crab Meat,consistent Title Case
+foods,cream_of_coconut,name_clean,Cream Of Coconut,Cream of Coconut,consistent Title Case
+foods,cream_of_tartar,name_clean,Cream Of Tartar,Cream of Tartar,consistent Title Case
+foods,creme_de_cassis,name_clean,Creme De Cassis,Creme de Cassis,consistent Title Case
+foods,cremini_mushroom,name_clean,Cremini mushroom,Cremini Mushroom,consistent Title Case
+foods,cube_steak,name_clean,Cube steak,Cube Steak,consistent Title Case
+foods,dark_chocolate,name_clean,Dark chocolate,Dark Chocolate,consistent Title Case
+foods,dark_chocolate_chip,name_clean,Dark chocolate chip,Dark Chocolate Chip,consistent Title Case
+foods,deli_ham,name_clean,Deli ham,Deli Ham,consistent Title Case
+foods,duck_breast,name_clean,Duck breast,Duck Breast,consistent Title Case
+foods,duck_breast_half,name_clean,Duck breast half,Duck Breast Half,consistent Title Case
+foods,duck_drumstick,name_clean,Duck drumstick,Duck Drumstick,consistent Title Case
+foods,duck_fat,name_clean,Duck fat,Duck Fat,consistent Title Case
+foods,dulce_de_leche,name_clean,Dulce De Leche,Dulce de Leche,consistent Title Case
+foods,dutch_processed_cocoa_powder,name_clean,Dutch-processed cocoa powder,Dutch-processed Cocoa Powder,consistent Title Case
+foods,eau_de_vie,name_clean,Eau De Vie,Eau de Vie,consistent Title Case
+foods,enoki_mushroom,name_clean,Enoki mushroom,Enoki Mushroom,consistent Title Case
+foods,espresso_bean,name_clean,Espresso bean,Espresso Bean,consistent Title Case
+foods,european_chestnut,name_clean,European chestnut,European Chestnut,consistent Title Case
+foods,european_rabbit,name_clean,European rabbit,European Rabbit,consistent Title Case
+foods,extra_firm_tofu,name_clean,Extra firm tofu,Extra Firm Tofu,consistent Title Case
+foods,fava_bean,name_clean,Fava bean,Fava Bean,consistent Title Case
+foods,filet_mignon_steak,name_clean,Filet mignon steak,Filet Mignon Steak,consistent Title Case
+foods,firm_silken_tofu,name_clean,Firm silken tofu,Firm Silken Tofu,consistent Title Case
+foods,firm_tofu,name_clean,Firm tofu,Firm Tofu,consistent Title Case
+foods,fish_steak,name_clean,Fish steak,Fish Steak,consistent Title Case
+foods,flank_steak,name_clean,Flank steak,Flank Steak,consistent Title Case
+foods,flat_iron_steak,name_clean,Flat iron steak,Flat Iron Steak,consistent Title Case
+foods,flax_seed,name_clean,Flax seed,Flax Seed,consistent Title Case
+foods,flax_seed_meal,name_clean,Flax seed meal,Flax Seed Meal,consistent Title Case
+foods,fleur_de_sel,name_clean,Fleur De Sel,Fleur de Sel,consistent Title Case
+foods,flour_for_dusting,name_clean,Flour For Dusting,Flour for Dusting,consistent Title Case
+foods,french_lentil,name_clean,French lentil,French Lentil,consistent Title Case
+foods,fryer_chicken,name_clean,Fryer chicken,Fryer Chicken,consistent Title Case
+foods,genoa_salami,name_clean,Genoa salami,Genoa Salami,consistent Title Case
+foods,goose_fat,name_clean,Goose fat,Goose Fat,consistent Title Case
+foods,gram_bean,name_clean,Gram bean,Gram Bean,consistent Title Case
+foods,grass_pea,name_clean,Grass pea,Grass Pea,consistent Title Case
+foods,great_northern_bean,name_clean,Great Northern bean,Great Northern Bean,consistent Title Case
+foods,green_bean,name_clean,Green bean,Green Bean,consistent Title Case
+foods,green_lentil,name_clean,Green lentil,Green Lentil,consistent Title Case
+foods,green_pea,name_clean,Green pea,Green Pea,consistent Title Case
+foods,green_tea,name_clean,Green tea,Green Tea,consistent Title Case
+foods,green_tea_bag,name_clean,Green tea bag,Green Tea Bag,consistent Title Case
+foods,greenthread_tea,name_clean,Greenthread tea,Greenthread Tea,consistent Title Case
+foods,greylag_goose,name_clean,Greylag goose,Greylag Goose,consistent Title Case
+foods,ground_chicken_breast,name_clean,Ground chicken breast,Ground Chicken Breast,consistent Title Case
+foods,ground_coffee,name_clean,Ground coffee,Ground Coffee,consistent Title Case
+foods,ground_pecan,name_clean,Ground pecan,Ground Pecan,consistent Title Case
+foods,ground_walnut,name_clean,Ground walnut,Ground Walnut,consistent Title Case
+foods,guinea_hen,name_clean,Guinea hen,Guinea Hen,consistent Title Case
+foods,halibut_steak,name_clean,Halibut steak,Halibut Steak,consistent Title Case
+foods,ham_hock,name_clean,Ham hock,Ham Hock,consistent Title Case
+foods,ham_steak,name_clean,Ham steak,Ham Steak,consistent Title Case
+foods,hanger_steak,name_clean,Hanger steak,Hanger Steak,consistent Title Case
+foods,hard_salami,name_clean,Hard salami,Hard Salami,consistent Title Case
+foods,heart_of_palm,name_clean,Heart Of Palm,Heart of Palm,consistent Title Case
+foods,hearts_of_palm,name_clean,Hearts Of Palm,Hearts of Palm,consistent Title Case
+foods,hemp_seed,name_clean,Hemp seed,Hemp Seed,consistent Title Case
+foods,herbal_tea,name_clean,Herbal tea,Herbal Tea,consistent Title Case
+foods,herbes_de_provence,name_clean,Herbes De Provence,Herbes de Provence,consistent Title Case
+foods,hibiscus_tea,name_clean,Hibiscus tea,Hibiscus Tea,consistent Title Case
+foods,hickory_nut,name_clean,Hickory nut,Hickory Nut,consistent Title Case
+foods,hyacinth_bean,name_clean,Hyacinth bean,Hyacinth Bean,consistent Title Case
+foods,iced_tea,name_clean,Iced tea,Iced Tea,consistent Title Case
+foods,imitation_crab_meat,name_clean,Imitation crab meat,Imitation Crab Meat,consistent Title Case
+foods,jalapeno_chili,name_clean,Jalapeño chili,Jalapeño Chili,consistent Title Case
+foods,jamaican_jerk_spice,name_clean,Jamaican jerk spice,Jamaican Jerk Spice,consistent Title Case
+foods,japanese_chestnut,name_clean,Japanese chestnut,Japanese Chestnut,consistent Title Case
+foods,japanese_walnut,name_clean,Japanese walnut,Japanese Walnut,consistent Title Case
+foods,kidney_bean,name_clean,Kidney bean,Kidney Bean,consistent Title Case
+foods,king_oyster_mushroom,name_clean,King oyster mushroom,King Oyster Mushroom,consistent Title Case
+foods,lamb_chop,name_clean,Lamb chop,Lamb Chop,consistent Title Case
+foods,lamb_fillet,name_clean,Lamb fillet,Lamb Fillet,consistent Title Case
+foods,lamb_loin_chop,name_clean,Lamb loin chop,Lamb Loin Chop,consistent Title Case
+foods,lamb_neck,name_clean,Lamb neck,Lamb Neck,consistent Title Case
+foods,leg_of_lamb,name_clean,Leg Of Lamb,Leg of Lamb,consistent Title Case
+foods,lemon_balm,name_clean,Lemon balm,Lemon Balm,consistent Title Case
+foods,lemon_extract,name_clean,Lemon extract,Lemon Extract,consistent Title Case
+foods,lemon_grass,name_clean,Lemon grass,Lemon Grass,consistent Title Case
+foods,lemon_pepper_seasoning,name_clean,Lemon pepper seasoning,Lemon Pepper Seasoning,consistent Title Case
+foods,lemon_thyme,name_clean,Lemon thyme,Lemon Thyme,consistent Title Case
+foods,lemon_verbena,name_clean,Lemon verbena,Lemon Verbena,consistent Title Case
+foods,lima_bean,name_clean,Lima bean,Lima Bean,consistent Title Case
+foods,lion_s_mane_mushroom,name_clean,Lion's mane mushroom,Lion's Mane Mushroom,consistent Title Case
+foods,long_bean,name_clean,Long bean,Long Bean,consistent Title Case
+foods,long_pepper,name_clean,Long pepper,Long Pepper,consistent Title Case
+foods,macadamia_nut,name_clean,Macadamia nut,Macadamia Nut,consistent Title Case
+foods,maitake_mushroom,name_clean,Maitake mushroom,Maitake Mushroom,consistent Title Case
+foods,maldon_sea_salt,name_clean,Maldon sea salt,Maldon Sea Salt,consistent Title Case
+foods,maple_extract,name_clean,Maple extract,Maple Extract,consistent Title Case
+foods,mexican_chocolate,name_clean,Mexican chocolate,Mexican Chocolate,consistent Title Case
+foods,mexican_oregano,name_clean,Mexican oregano,Mexican Oregano,consistent Title Case
+foods,mild_curry_powder,name_clean,Mild curry powder,Mild Curry Powder,consistent Title Case
+foods,mild_italian_sausage,name_clean,Mild Italian sausage,Mild Italian Sausage,consistent Title Case
+foods,mint_leaf,name_clean,Mint leaf,Mint Leaf,consistent Title Case
+foods,mixed_nut,name_clean,Mixed nut,Mixed Nut,consistent Title Case
+foods,moth_bean,name_clean,Moth bean,Moth Bean,consistent Title Case
+foods,mung_bean,name_clean,Mung bean,Mung Bean,consistent Title Case
+foods,navy_bean,name_clean,Navy bean,Navy Bean,consistent Title Case
+foods,nigella_seed,name_clean,Nigella seed,Nigella Seed,consistent Title Case
+foods,pecan_half,name_clean,Pecan half,Pecan Half,consistent Title Case
+foods,pepper_c_baccatum,name_clean,Capsicum baccatum pepper,Capsicum Baccatum Pepper,consistent Title Case
+foods,pepper_c_chinense,name_clean,Capsicum chinense pepper,Capsicum Chinense Pepper,consistent Title Case
+foods,pico_de_gallo,name_clean,Pico De Gallo,Pico de Gallo,consistent Title Case
+foods,pigeon_pea,name_clean,Pigeon pea,Pigeon Pea,consistent Title Case
+foods,pili_nut,name_clean,Pili nut,Pili Nut,consistent Title Case
+foods,pine_nut,name_clean,Pine nut,Pine Nut,consistent Title Case
+foods,pink_bean,name_clean,Pink bean,Pink Bean,consistent Title Case
+foods,pinto_bean,name_clean,Pinto bean,Pinto Bean,consistent Title Case
+foods,pistachio_nut,name_clean,Pistachio nut,Pistachio Nut,consistent Title Case
+foods,pork_and_bean,name_clean,Pork And Bean,Pork and Bean,consistent Title Case
+foods,rack_of_lamb,name_clean,Rack Of Lamb,Rack of Lamb,consistent Title Case
+foods,ras_el_hanout,name_clean,Ras El Hanout,Ras el Hanout,consistent Title Case
+foods,red_bean,name_clean,Red bean,Red Bean,consistent Title Case
+foods,red_kidney_bean,name_clean,Red kidney bean,Red Kidney Bean,consistent Title Case
+foods,red_lentil,name_clean,Red lentil,Red Lentil,consistent Title Case
+foods,refried_bean,name_clean,Refried bean,Refried Bean,consistent Title Case
+foods,refried_black_bean,name_clean,Refried black bean,Refried Black Bean,consistent Title Case
+foods,robusta_coffee,name_clean,Robusta coffee,Robusta Coffee,consistent Title Case
+foods,saskatoon_berry,name_clean,Saskatoon berry,Saskatoon Berry,consistent Title Case
+foods,satsuma_orange,name_clean,Satsuma orange,Satsuma Orange,consistent Title Case
+foods,scarlet_bean,name_clean,Scarlet bean,Scarlet Bean,consistent Title Case
+foods,sea_buckthorn,name_clean,Sea buckthorn,Sea Buckthorn,consistent Title Case
+foods,seasoned_flour,name_clean,Seasoned flour,Seasoned Flour,consistent Title Case
+foods,seedless_green_grape,name_clean,Seedless green grape,Seedless Green Grape,consistent Title Case
+foods,seedless_raspberry_jam,name_clean,Seedless raspberry jam,Seedless Raspberry Jam,consistent Title Case
+foods,seedless_red_grape,name_clean,Seedless red grape,Seedless Red Grape,consistent Title Case
+foods,seedless_watermelon,name_clean,Seedless watermelon,Seedless Watermelon,consistent Title Case
+foods,self_raising_flour,name_clean,Self-raising flour,Self-raising Flour,consistent Title Case
+foods,self_rising_flour,name_clean,Self-rising flour,Self-rising Flour,consistent Title Case
+foods,semi_sweet_chocolate_morsel,name_clean,Semi-sweet chocolate morsel,Semi-sweet Chocolate Morsel,consistent Title Case
+foods,semisweet_baking_chocolate,name_clean,Semisweet baking chocolate,Semisweet Baking Chocolate,consistent Title Case
+foods,semisweet_chocolate,name_clean,Semisweet chocolate,Semisweet Chocolate,consistent Title Case
+foods,semolina_flour,name_clean,Semolina flour,Semolina Flour,consistent Title Case
+foods,sesame_seed,name_clean,Sesame seed,Sesame Seed,consistent Title Case
+foods,shell_pasta,name_clean,Shell pasta,Shell Pasta,consistent Title Case
+foods,shelled_pistachio,name_clean,Shelled pistachio,Shelled Pistachio,consistent Title Case
+foods,short_grain_rice,name_clean,Short-grain rice,Short-grain Rice,consistent Title Case
+foods,shortbread_cooky,name_clean,Shortbread cookie,Shortbread Cookie,consistent Title Case
+foods,silken_tofu,name_clean,Silken tofu,Silken Tofu,consistent Title Case
+foods,skunk_currant,name_clean,Skunk currant,Skunk Currant,consistent Title Case
+foods,soba_noodle,name_clean,Soba noodle,Soba Noodle,consistent Title Case
+foods,soft_tofu,name_clean,Soft tofu,Soft Tofu,consistent Title Case
+foods,sorghum_flour,name_clean,Sorghum flour,Sorghum Flour,consistent Title Case
+foods,sour_cherry,name_clean,Sour cherry,Sour Cherry,consistent Title Case
+foods,sour_orange,name_clean,Sour orange,Sour Orange,consistent Title Case
+foods,sourdough_baguette,name_clean,Sourdough baguette,Sourdough Baguette,consistent Title Case
+foods,sourdough_bread,name_clean,Sourdough bread,Sourdough Bread,consistent Title Case
+foods,sourdough_starter,name_clean,Sourdough starter,Sourdough Starter,consistent Title Case
+foods,soy_milk,name_clean,Soy milk,Soy Milk,consistent Title Case
+foods,soybean_sauce,name_clean,Soybean sauce,Soybean Sauce,consistent Title Case
+foods,spanish_rice,name_clean,Spanish rice,Spanish Rice,consistent Title Case
+foods,spelt_flour,name_clean,Spelt flour,Spelt Flour,consistent Title Case
+foods,spineless_monkey_orange,name_clean,Spineless monkey orange,Spineless Monkey Orange,consistent Title Case
+foods,spring_roll,name_clean,Spring roll,Spring Roll,consistent Title Case
+foods,spring_roll_wrapper,name_clean,Spring roll wrapper,Spring Roll Wrapper,consistent Title Case
+foods,star_fruit,name_clean,Star fruit,Star Fruit,consistent Title Case
+foods,sticky_rice,name_clean,Sticky rice,Sticky Rice,consistent Title Case
+foods,strawberry_guava,name_clean,Strawberry guava,Strawberry Guava,consistent Title Case
+foods,strawberry_jam,name_clean,Strawberry jam,Strawberry Jam,consistent Title Case
+foods,strawberry_preserve,name_clean,Strawberry preserve,Strawberry Preserve,consistent Title Case
+foods,string_bean,name_clean,String bean,String Bean,consistent Title Case
+foods,summer_grape,name_clean,Summer grape,Summer Grape,consistent Title Case
+foods,sunflower_seed,name_clean,Sunflower seed,Sunflower Seed,consistent Title Case
+foods,sushi_rice,name_clean,Sushi rice,Sushi Rice,consistent Title Case
+foods,sweet_cherry,name_clean,Sweet cherry,Sweet Cherry,consistent Title Case
+foods,sweet_chocolate,name_clean,Sweet chocolate,Sweet Chocolate,consistent Title Case
+foods,sweet_rice,name_clean,Sweet rice,Sweet Rice,consistent Title Case
+foods,sweet_rice_flour,name_clean,Sweet rice flour,Sweet Rice Flour,consistent Title Case
+foods,sweet_rowanberry,name_clean,Sweet rowanberry,Sweet Rowanberry,consistent Title Case
+foods,tamarind_concentrate,name_clean,Tamarind concentrate,Tamarind Concentrate,consistent Title Case
+foods,tamarind_juice,name_clean,Tamarind juice,Tamarind Juice,consistent Title Case
+foods,tamarind_pulp,name_clean,Tamarind pulp,Tamarind Pulp,consistent Title Case
+foods,tangerine_juice,name_clean,Tangerine juice,Tangerine Juice,consistent Title Case
+foods,tangerine_zest,name_clean,Tangerine zest,Tangerine Zest,consistent Title Case
+foods,tapioca_flour,name_clean,Tapioca flour,Tapioca Flour,consistent Title Case
+foods,tart_apple,name_clean,Tart apple,Tart Apple,consistent Title Case
+foods,tart_cherry,name_clean,Tart cherry,Tart Cherry,consistent Title Case
+foods,tea_bag,name_clean,Tea bag,Tea Bag,consistent Title Case
+foods,tea_leaf,name_clean,Tea leaf,Tea Leaf,consistent Title Case
+foods,thornless_blackberry,name_clean,Thornless blackberry,Thornless Blackberry,consistent Title Case
+foods,tomatoes_in_juice,name_clean,Tomatoes In Juice,Tomatoes in Juice,consistent Title Case
+foods,tomatoes_in_oil,name_clean,Tomatoes In Oil,Tomatoes in Oil,consistent Title Case
+foods,tomatoes_with_juice,name_clean,Tomatoes With Juice,Tomatoes with Juice,consistent Title Case
+foods,tropical_highland_blackberry,name_clean,Tropical highland blackberry,Tropical Highland Blackberry,consistent Title Case
+foods,vegetarian_refried_bean,name_clean,Vegetarian refried bean,Vegetarian Refried Bean,consistent Title Case
+foods,walnut_half,name_clean,Walnut half,Walnut Half,consistent Title Case
+foods,walnut_piece,name_clean,Walnut piece,Walnut Piece,consistent Title Case
+foods,wax_apple,name_clean,Wax apple,Wax Apple,consistent Title Case
+foods,wax_bean,name_clean,Wax bean,Wax Bean,consistent Title Case
+foods,wheat_berry,name_clean,Wheat berry,Wheat Berry,consistent Title Case
+foods,white_bean,name_clean,White bean,White Bean,consistent Title Case
+foods,white_currant,name_clean,White currant,White Currant,consistent Title Case
+foods,white_flour,name_clean,White flour,White Flour,consistent Title Case
+foods,white_kidney_bean,name_clean,White kidney bean,White Kidney Bean,consistent Title Case
+foods,white_lupine,name_clean,White lupine,White Lupine,consistent Title Case
+foods,white_poppy_seed,name_clean,White poppy seed,White Poppy Seed,consistent Title Case
+foods,white_rice,name_clean,White rice,White Rice,consistent Title Case
+foods,white_rice_flour,name_clean,White rice flour,White Rice Flour,consistent Title Case
+foods,white_sesame_seed,name_clean,White sesame seed,White Sesame Seed,consistent Title Case
+foods,wholewheat_bread,name_clean,Whole wheat bread,Whole Wheat Bread,consistent Title Case
+foods,wide_rice_noodle,name_clean,Wide rice noodle,Wide Rice Noodle,consistent Title Case
+foods,wild_cherry,name_clean,Wild cherry,Wild Cherry,consistent Title Case
+foods,wild_rice,name_clean,Wild rice,Wild Rice,consistent Title Case
+foods,winged_bean,name_clean,Winged bean,Winged Bean,consistent Title Case
+foods,wonton_skin,name_clean,Wonton skin,Wonton Skin,consistent Title Case
+foods,wonton_wrapper,name_clean,Wonton wrapper,Wonton Wrapper,consistent Title Case
+foods,woodapple,name_clean,Wood apple,Wood Apple,consistent Title Case
+foods,yakisoba_noodle,name_clean,Yakisoba noodle,Yakisoba Noodle,consistent Title Case
+foods,yardlong_bean,name_clean,Yardlong bean,Yardlong Bean,consistent Title Case
+foods,yellow_bean_sauce,name_clean,Yellow bean sauce,Yellow Bean Sauce,consistent Title Case
+foods,yellow_lentil,name_clean,Yellow lentil,Yellow Lentil,consistent Title Case
+foods,yellow_passionfruit,name_clean,Yellow passionfruit,Yellow Passionfruit,consistent Title Case
+foods,yellow_rice,name_clean,Yellow rice,Yellow Rice,consistent Title Case
+foods,yellow_wax_bean,name_clean,Yellow wax bean,Yellow Wax Bean,consistent Title Case
+foods,yuzu_juice,name_clean,Yuzu juice,Yuzu Juice,consistent Title Case
+foods,black,status,active,removed_not_a_food,"colour word, not a food"
+foods,black,status_note,,not a real food,"colour word, not a food"
+foods,green,status,active,removed_not_a_food,"colour word, not a food"
+foods,green,status_note,,not a real food,"colour word, not a food"
+foods,red,status,active,removed_not_a_food,"colour word, not a food"
+foods,red,status_note,,not a real food,"colour word, not a food"
+foods,liquid,status,active,removed_not_a_food,"generic word, not a food"
+foods,liquid,status_note,,not a real food,"generic word, not a food"
+foods,rape,status,active,removed_not_a_food,word with no food meaning here (blurb is about the crime)
+foods,rape,status_note,,not a real food,word with no food meaning here (blurb is about the crime)
+foods,veggy,status,active,removed_not_a_food,"unclear misspelling, blurb says 'exact item is unclear'"
+foods,veggy,status_note,,not a real food,"unclear misspelling, blurb says 'exact item is unclear'"
+foods,cornstarch,status,active,removed_not_a_food,removed by choice: thickener with no flavour of its own
+foods,cornstarch,status_note,,removed by choice: thickener with no flavour of its own,removed by choice: thickener with no flavour of its own
+foods,cornflour,status,active,removed_not_a_food,removed by choice: UK name for cornstarch
+foods,cornflour,status_note,,removed by choice: UK name for cornstarch,removed by choice: UK name for cornstarch
+foods,condiment,status,active,removed_not_a_food,generic word - not a specific food
+foods,condiment,status_note,,generic word - not a specific food,generic word - not a specific food
+foods,sauce,status,active,removed_not_a_food,generic word - not a specific food
+foods,sauce,status_note,,generic word - not a specific food,generic word - not a specific food
+foods,spread,status,active,removed_not_a_food,generic word - not a specific food
+foods,spread,status_note,,generic word - not a specific food,generic word - not a specific food
+foods,chip,status,active,removed_not_a_food,generic word - not a specific food
+foods,chip,status_note,,generic word - not a specific food,generic word - not a specific food
+foods,browning,status,active,removed_not_a_food,generic word - not a specific food
+foods,browning,status_note,,generic word - not a specific food,generic word - not a specific food
+foods,vinegar,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,vinegar,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,wine,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,wine,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,cheese,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,cheese,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,fillet,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,fillet,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,soda,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,soda,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,curry,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,curry,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,crumb,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,crumb,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,pastry,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,pastry,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,cooking_oil,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,cooking_oil,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,roast,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,roast,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,crust,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,crust,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,casing,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,casing,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,loin,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,loin,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,roll,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,roll,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,curd,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,curd,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,cutlet,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,cutlet,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,marinade,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,marinade,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,dal,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,dal,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,baking_mix,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,baking_mix,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,assorted_vegetable,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,assorted_vegetable,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,tempura_batter,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,tempura_batter,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,soft_drink,status,active,removed_not_a_food,"generic word, not a specific food (triage, reviewed)"
+foods,soft_drink,status_note,,"generic word, not a specific food (triage, reviewed)","generic word, not a specific food (triage, reviewed)"
+foods,tart,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,tart,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,sausage_casing,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,sausage_casing,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,crab_boil,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,crab_boil,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,hog_casing,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,hog_casing,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,spike_seasoning,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,spike_seasoning,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,alpine_sweetvetch,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,alpine_sweetvetch,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,beaver,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,beaver,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,beli,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,beli,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,ceriman,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,ceriman,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,cottonseed,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,cottonseed,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,deerberry,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,deerberry,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,evening_primrose,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,evening_primrose,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,fireweed,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,fireweed,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,garcinia_indica,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,garcinia_indica,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,gentiana_lutea,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,gentiana_lutea,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,giant_butterbur,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,giant_butterbur,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,mundu,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,mundu,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,muskmallow,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,muskmallow,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,narrowleaf_cattail,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,narrowleaf_cattail,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,nutritional_drink,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,nutritional_drink,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,opium_poppy,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,opium_poppy,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,opossum,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,opossum,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,partridge_berry,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,partridge_berry,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,red_clover,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,red_clover,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,rowal,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,rowal,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,sourdock,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,sourdock,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,sparkleberry,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,sparkleberry,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,ucuhuba,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,ucuhuba,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,velvet_duck,status,active,removed_not_a_food,"not a normal cooking ingredient (triage, reviewed)"
+foods,velvet_duck,status_note,,"not a normal cooking ingredient (triage, reviewed)","not a normal cooking ingredient (triage, reviewed)"
+foods,food_colouring,status,active,removed_not_a_food,"no flavour of its own (additive or processing aid), cannot be paired"
+foods,food_colouring,status_note,,"no flavour of its own (additive or processing aid), cannot be paired","no flavour of its own (additive or processing aid), cannot be paired"
+foods,red_food_coloring,status,active,removed_not_a_food,"no flavour of its own (additive or processing aid), cannot be paired"
+foods,red_food_coloring,status_note,,"no flavour of its own (additive or processing aid), cannot be paired","no flavour of its own (additive or processing aid), cannot be paired"
+foods,yellow_food_coloring,status,active,removed_not_a_food,"no flavour of its own (additive or processing aid), cannot be paired"
+foods,yellow_food_coloring,status_note,,"no flavour of its own (additive or processing aid), cannot be paired","no flavour of its own (additive or processing aid), cannot be paired"
+foods,meat_tenderizer,status,active,removed_not_a_food,"no flavour of its own (additive or processing aid), cannot be paired"
+foods,meat_tenderizer,status_note,,"no flavour of its own (additive or processing aid), cannot be paired","no flavour of its own (additive or processing aid), cannot be paired"
+foods,vegetable_seasoning,status,active,removed_not_a_food,"blend with no fixed ingredients, cannot be profiled"
+foods,vegetable_seasoning,status_note,,"blend with no fixed ingredients, cannot be profiled","blend with no fixed ingredients, cannot be profiled"
+foods,veggie_crumble,status,active,removed_not_a_food,"product category with no fixed ingredients, cannot be profiled"
+foods,veggie_crumble,status_note,,"product category with no fixed ingredients, cannot be profiled","product category with no fixed ingredients, cannot be profiled"
+foods,feet,status,active,removed_not_a_food,too ambiguous to profile (pig trotters or chicken feet); add back with a clear name if wanted
+foods,feet,status_note,,too ambiguous to profile (pig trotters or chicken feet); add back with a clear name if wanted,too ambiguous to profile (pig trotters or chicken feet); add back with a clear name if wanted
+foods,oil,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,oil,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,juice,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,juice,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,flour,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,flour,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,leaf,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,leaf,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,vegetable,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,vegetable,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,seed,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,seed,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,bean,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,bean,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,extract,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,extract,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,syrup,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,syrup,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,bulb,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,bulb,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,fat,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,fat,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,spice,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,spice,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,herb,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,herb,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,liqueur,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,liqueur,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,seasoning,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,seasoning,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,floret,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,floret,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,berry,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,berry,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,fruit,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,fruit,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,preserve,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,preserve,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,frond,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,frond,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,candy,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,candy,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,starch,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,starch,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,dipping_sauce,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,dipping_sauce,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,liquor,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,liquor,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,glaze,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,glaze,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,flavoring,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,flavoring,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,seafood,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,seafood,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,edible_flower,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,edible_flower,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,italian_cheese,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,italian_cheese,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,root_vegetable,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,root_vegetable,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,sweetener,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,sweetener,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,batter,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,batter,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,leavening_agent,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,leavening_agent,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,spirit,status,active,removed_not_a_food,"generic word, not a specific food (triage)"
+foods,spirit,status_note,,"generic word, not a specific food (triage)","generic word, not a specific food (triage)"
+foods,pine,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,pine,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,corn_husk,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,corn_husk,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,dog,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,dog,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,pig,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,pig,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,color_food_green,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,color_food_green,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,albizia_gummifera,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,albizia_gummifera,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,ascidian,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,ascidian,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,asparagus_fern,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,asparagus_fern,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,babassu_palm,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,babassu_palm,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,black_bear,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,black_bear,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,brown_bear,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,brown_bear,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,byrsonima_crassifolia,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,byrsonima_crassifolia,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,castanospermum_australe,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,castanospermum_australe,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,cetacea,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,cetacea,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,devilfish,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,devilfish,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,leather_chiton,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,leather_chiton,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,polar_bear,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,polar_bear,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,prunus,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,prunus,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,raccoon,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,raccoon,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,shea_tree,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,shea_tree,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,silver_linden,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,silver_linden,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,storax,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,storax,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,tea_leaf_willow,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,tea_leaf_willow,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,thistle,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,thistle,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,tree_fern,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,tree_fern,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,tunicate,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,tunicate,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,vaccinium,status,active,removed_not_a_food,not a normal cooking ingredient (triage)
+foods,vaccinium,status_note,,not a normal cooking ingredient (triage),not a normal cooking ingredient (triage)
+foods,armagnac_brandy,status,active,removed_duplicate,duplicate of armagnac
+foods,armagnac_brandy,status_note,,duplicate of armagnac,duplicate of armagnac
+foods,armagnac_brandy,duplicate_of,,armagnac,points to the kept row
+foods,bittergourd,status,active,removed_duplicate,duplicate of bitter_gourd
+foods,bittergourd,status_note,,duplicate of bitter_gourd,duplicate of bitter_gourd
+foods,bittergourd,duplicate_of,,bitter_gourd,points to the kept row
+foods,bitter_orange,status,active,removed_duplicate,duplicate of orange_bitter
+foods,bitter_orange,status_note,,duplicate of orange_bitter,duplicate of orange_bitter
+foods,bitter_orange,duplicate_of,,orange_bitter,points to the kept row
+foods,cardamon,status,active,removed_duplicate,duplicate of cardamom
+foods,cardamon,status_note,,duplicate of cardamom,duplicate of cardamom
+foods,cardamon,duplicate_of,,cardamom,points to the kept row
+foods,cardamom_pod,status,active,removed_duplicate,duplicate of cardamom
+foods,cardamom_pod,status_note,,duplicate of cardamom,duplicate of cardamom
+foods,cardamom_pod,duplicate_of,,cardamom,points to the kept row
+foods,cupuau,status,active,removed_duplicate,duplicate of cupuacu
+foods,cupuau,status_note,,duplicate of cupuacu,duplicate of cupuacu
+foods,cupuau,duplicate_of,,cupuacu,points to the kept row
+foods,fettuccine,status,active,removed_duplicate,duplicate of fettuccine_pasta
+foods,fettuccine,status_note,,duplicate of fettuccine_pasta,duplicate of fettuccine_pasta
+foods,fettuccine,duplicate_of,,fettuccine_pasta,points to the kept row
+foods,fettucine,status,active,removed_duplicate,duplicate of fettuccine_pasta
+foods,fettucine,status_note,,duplicate of fettuccine_pasta,duplicate of fettuccine_pasta
+foods,fettucine,duplicate_of,,fettuccine_pasta,points to the kept row
+foods,lavendar,status,active,removed_duplicate,duplicate of lavender
+foods,lavendar,status_note,,duplicate of lavender,duplicate of lavender
+foods,lavendar,duplicate_of,,lavender,points to the kept row
+foods,chees_mozzarella,status,active,removed_duplicate,duplicate of mozzarella_cheese
+foods,chees_mozzarella,status_note,,duplicate of mozzarella_cheese,duplicate of mozzarella_cheese
+foods,chees_mozzarella,duplicate_of,,mozzarella_cheese,points to the kept row
+foods,nopale,status,active,removed_duplicate,duplicate of nopal
+foods,nopale,status_note,,duplicate of nopal,duplicate of nopal
+foods,nopale,duplicate_of,,nopal,points to the kept row
+foods,pandan_leaf,status,active,removed_duplicate,duplicate of pandanus_leaf
+foods,pandan_leaf,status_note,,duplicate of pandanus_leaf,duplicate of pandanus_leaf
+foods,pandan_leaf,duplicate_of,,pandanus_leaf,points to the kept row
+foods,pastry_puff_sheet,status,active,removed_duplicate,duplicate of puff_pastry_sheet
+foods,pastry_puff_sheet,status_note,,duplicate of puff_pastry_sheet,duplicate of puff_pastry_sheet
+foods,pastry_puff_sheet,duplicate_of,,puff_pastry_sheet,points to the kept row
+foods,russet,status,active,removed_duplicate,duplicate of russet_potato
+foods,russet,status_note,,duplicate of russet_potato,duplicate of russet_potato
+foods,russet,duplicate_of,,russet_potato,points to the kept row
+foods,baking_potato,status,active,removed_duplicate,duplicate of russet_potato
+foods,baking_potato,status_note,,duplicate of russet_potato,duplicate of russet_potato
+foods,baking_potato,duplicate_of,,russet_potato,points to the kept row
+foods,shell,status,active,removed_duplicate,duplicate of shell_pasta
+foods,shell,status_note,,duplicate of shell_pasta,duplicate of shell_pasta
+foods,shell,duplicate_of,,shell_pasta,points to the kept row
+foods,pasta_shell,status,active,removed_duplicate,duplicate of shell_pasta
+foods,pasta_shell,status_note,,duplicate of shell_pasta,duplicate of shell_pasta
+foods,pasta_shell,duplicate_of,,shell_pasta,points to the kept row
+foods,teas,status,active,removed_duplicate,duplicate of tea
+foods,teas,status_note,,duplicate of tea,duplicate of tea
+foods,teas,duplicate_of,,tea,points to the kept row
+foods,tea_leaf,status,active,removed_duplicate,duplicate of tea
+foods,tea_leaf,status_note,,duplicate of tea,duplicate of tea
+foods,tea_leaf,duplicate_of,,tea,points to the kept row
+foods,arbol_chile,status,active,removed_duplicate,duplicate of chile_de_arbol
+foods,arbol_chile,status_note,,duplicate of chile_de_arbol,duplicate of chile_de_arbol
+foods,arbol_chile,duplicate_of,,chile_de_arbol,points to the kept row
+foods,bananas,status,active,removed_duplicate,duplicate of banana
+foods,bananas,status_note,,duplicate of banana,duplicate of banana
+foods,bananas,duplicate_of,,banana,points to the kept row
+foods,cider,status,active,removed_duplicate,duplicate of apple_cider
+foods,cider,status_note,,duplicate of apple_cider,duplicate of apple_cider
+foods,cider,duplicate_of,,apple_cider,points to the kept row
+foods,cider_vinegar,status,active,removed_duplicate,duplicate of apple_cider_vinegar
+foods,cider_vinegar,status_note,,duplicate of apple_cider_vinegar,duplicate of apple_cider_vinegar
+foods,cider_vinegar,duplicate_of,,apple_cider_vinegar,points to the kept row
+foods,back_rib,status,active,removed_duplicate,duplicate of pork_back_rib
+foods,back_rib,status_note,,duplicate of pork_back_rib,duplicate of pork_back_rib
+foods,back_rib,duplicate_of,,pork_back_rib,points to the kept row
+foods,french_baguette,status,active,removed_duplicate,duplicate of baguette
+foods,french_baguette,status_note,,duplicate of baguette,duplicate of baguette
+foods,french_baguette,duplicate_of,,baguette,points to the kept row
+foods,won_ton_wrapper,status,active,removed_duplicate,duplicate of wonton_wrapper
+foods,won_ton_wrapper,status_note,,duplicate of wonton_wrapper,duplicate of wonton_wrapper
+foods,won_ton_wrapper,duplicate_of,,wonton_wrapper,points to the kept row
+foods,asian_fish_sauce,status,active,removed_duplicate,duplicate of fish_sauce
+foods,asian_fish_sauce,status_note,,duplicate of fish_sauce,duplicate of fish_sauce
+foods,asian_fish_sauce,duplicate_of,,fish_sauce,points to the kept row
+foods,beef_rib_short,status,active,removed_duplicate,duplicate of beef_short_rib
+foods,beef_rib_short,status_note,,duplicate of beef_short_rib,duplicate of beef_short_rib
+foods,beef_rib_short,duplicate_of,,beef_short_rib,points to the kept row
+foods,beef_roast,status,active,removed_duplicate,duplicate of roast_beef
+foods,beef_roast,status_note,,duplicate of roast_beef,duplicate of roast_beef
+foods,beef_roast,duplicate_of,,roast_beef,points to the kept row
+foods,chives,status,active,removed_duplicate,duplicate of chive
+foods,chives,status_note,,duplicate of chive,duplicate of chive
+foods,chives,duplicate_of,,chive,points to the kept row
+foods,corn_kernel_whole,status,active,removed_duplicate,duplicate of corn_kernel
+foods,corn_kernel_whole,status_note,,duplicate of corn_kernel,duplicate of corn_kernel
+foods,corn_kernel_whole,duplicate_of,,corn_kernel,points to the kept row
+foods,kernel_corn,status,active,removed_duplicate,duplicate of corn_kernel
+foods,kernel_corn,status_note,,duplicate of corn_kernel,duplicate of corn_kernel
+foods,kernel_corn,duplicate_of,,corn_kernel,points to the kept row
+foods,basil_pesto_sauce,status,active,removed_duplicate,duplicate of pesto
+foods,basil_pesto_sauce,status_note,,duplicate of pesto,duplicate of pesto
+foods,basil_pesto_sauce,duplicate_of,,pesto,points to the kept row
+foods,pesto_sauce,status,active,removed_duplicate,duplicate of pesto
+foods,pesto_sauce,status_note,,duplicate of pesto,duplicate of pesto
+foods,pesto_sauce,duplicate_of,,pesto,points to the kept row
+foods,prepar_pesto,status,active,removed_duplicate,duplicate of pesto
+foods,prepar_pesto,status_note,,duplicate of pesto,duplicate of pesto
+foods,prepar_pesto,duplicate_of,,pesto,points to the kept row
+foods,turkish_bay_leaf,status,active,removed_duplicate,duplicate of bay_leaf
+foods,turkish_bay_leaf,status_note,,duplicate of bay_leaf,duplicate of bay_leaf
+foods,turkish_bay_leaf,duplicate_of,,bay_leaf,points to the kept row
+foods,laurel_leaf,status,active,removed_duplicate,duplicate of bay_leaf
+foods,laurel_leaf,status_note,,duplicate of bay_leaf,duplicate of bay_leaf
+foods,laurel_leaf,duplicate_of,,bay_leaf,points to the kept row
+foods,rib_roast,status,active,removed_duplicate,duplicate of beef_rib_roast
+foods,rib_roast,status_note,,duplicate of beef_rib_roast,duplicate of beef_rib_roast
+foods,rib_roast,duplicate_of,,beef_rib_roast,points to the kept row
+foods,chipotle_chili,status,active,removed_duplicate,duplicate of chipotle
+foods,chipotle_chili,status_note,,duplicate of chipotle,duplicate of chipotle
+foods,chipotle_chili,duplicate_of,,chipotle,points to the kept row
+foods,chipotle_chile,status,active,removed_duplicate,duplicate of chipotle
+foods,chipotle_chile,status_note,,duplicate of chipotle,duplicate of chipotle
+foods,chipotle_chile,duplicate_of,,chipotle,points to the kept row
+foods,chipotle_pepper,status,active,removed_duplicate,duplicate of chipotle
+foods,chipotle_pepper,status_note,,duplicate of chipotle,duplicate of chipotle
+foods,chipotle_pepper,duplicate_of,,chipotle,points to the kept row
+foods,crema_mexican,status,active,removed_duplicate,duplicate of crema
+foods,crema_mexican,status_note,,duplicate of crema,duplicate of crema
+foods,crema_mexican,duplicate_of,,crema,points to the kept row
+foods,crema_mexicana,status,active,removed_duplicate,duplicate of crema
+foods,crema_mexicana,status_note,,duplicate of crema,duplicate of crema
+foods,crema_mexicana,duplicate_of,,crema,points to the kept row
+foods,lite_coconut_milk,status,active,removed_duplicate,duplicate of light_coconut_milk
+foods,lite_coconut_milk,status_note,,duplicate of light_coconut_milk,duplicate of light_coconut_milk
+foods,lite_coconut_milk,duplicate_of,,light_coconut_milk,points to the kept row
+foods,red_chili_pepper,status,active,removed_duplicate,duplicate of red_chile_pepper
+foods,red_chili_pepper,status_note,,duplicate of red_chile_pepper,duplicate of red_chile_pepper
+foods,red_chili_pepper,duplicate_of,,red_chile_pepper,points to the kept row
+foods,red_chili_powder,status,active,removed_duplicate,duplicate of ground_chile
+foods,red_chili_powder,status_note,,duplicate of ground_chile,duplicate of ground_chile
+foods,red_chili_powder,duplicate_of,,ground_chile,points to the kept row
+foods,red_chile_powder,status,active,removed_duplicate,duplicate of ground_chile
+foods,red_chile_powder,status_note,,duplicate of ground_chile,duplicate of ground_chile
+foods,red_chile_powder,duplicate_of,,ground_chile,points to the kept row
+foods,self_rising_flour,status,active,removed_duplicate,duplicate of self_raising_flour
+foods,self_rising_flour,status_note,,duplicate of self_raising_flour,duplicate of self_raising_flour
+foods,self_rising_flour,duplicate_of,,self_raising_flour,points to the kept row
+foods,serrano_chili,status,active,removed_duplicate,duplicate of serrano
+foods,serrano_chili,status_note,,duplicate of serrano,duplicate of serrano
+foods,serrano_chili,duplicate_of,,serrano,points to the kept row
+foods,serrano_chile,status,active,removed_duplicate,duplicate of serrano
+foods,serrano_chile,status_note,,duplicate of serrano,duplicate of serrano
+foods,serrano_chile,duplicate_of,,serrano,points to the kept row
+foods,serrano_pepper,status,active,removed_duplicate,duplicate of serrano
+foods,serrano_pepper,status_note,,duplicate of serrano,duplicate of serrano
+foods,serrano_pepper,duplicate_of,,serrano,points to the kept row
+foods,agave,status,active,removed_duplicate,duplicate of agave_nectar
+foods,agave,status_note,,duplicate of agave_nectar,duplicate of agave_nectar
+foods,agave,duplicate_of,,agave_nectar,points to the kept row
+foods,ahi_tuna_steak,status,active,removed_duplicate,duplicate of tuna_steak
+foods,ahi_tuna_steak,status_note,,duplicate of tuna_steak,duplicate of tuna_steak
+foods,ahi_tuna_steak,duplicate_of,,tuna_steak,points to the kept row
+foods,amaretti_cooky,status,active,removed_duplicate,duplicate of amaretti
+foods,amaretti_cooky,status_note,,duplicate of amaretti,duplicate of amaretti
+foods,amaretti_cooky,duplicate_of,,amaretti,points to the kept row
+foods,beef_brisket,status,active,removed_duplicate,duplicate of brisket
+foods,beef_brisket,status_note,,duplicate of brisket,duplicate of brisket
+foods,beef_brisket,duplicate_of,,brisket,points to the kept row
+foods,chuck_roast,status,active,removed_duplicate,duplicate of beef_chuck_roast
+foods,chuck_roast,status_note,,duplicate of beef_chuck_roast,duplicate of beef_chuck_roast
+foods,chuck_roast,duplicate_of,,beef_chuck_roast,points to the kept row
+foods,mung_bean_sprout,status,active,removed_duplicate,duplicate of bean_sprout
+foods,mung_bean_sprout,status_note,,duplicate of bean_sprout,duplicate of bean_sprout
+foods,mung_bean_sprout,duplicate_of,,bean_sprout,points to the kept row
+foods,red_beet,status,active,removed_duplicate,duplicate of beet
+foods,red_beet,status_note,,duplicate of beet,duplicate of beet
+foods,red_beet,duplicate_of,,beet,points to the kept row
+foods,common_beet,status,active,removed_duplicate,duplicate of beet
+foods,common_beet,status_note,,duplicate of beet,duplicate of beet
+foods,common_beet,duplicate_of,,beet,points to the kept row
+foods,red_beetroot,status,active,removed_duplicate,duplicate of beetroot
+foods,red_beetroot,status_note,,duplicate of beetroot,duplicate of beetroot
+foods,red_beetroot,duplicate_of,,beetroot,points to the kept row
+foods,amaretto_liqueur,status,active,removed_duplicate,duplicate of amaretto
+foods,amaretto_liqueur,status_note,,duplicate of amaretto,duplicate of amaretto
+foods,amaretto_liqueur,duplicate_of,,amaretto,points to the kept row
+foods,ancho,status,active,removed_duplicate,duplicate of ancho_chili
+foods,ancho,status_note,,duplicate of ancho_chili,duplicate of ancho_chili
+foods,ancho,duplicate_of,,ancho_chili,points to the kept row
+foods,bourbon_whisky,status,active,removed_duplicate,duplicate of bourbon_whiskey
+foods,bourbon_whisky,status_note,,duplicate of bourbon_whiskey,duplicate of bourbon_whiskey
+foods,bourbon_whisky,duplicate_of,,bourbon_whiskey,points to the kept row
+foods,chat_masala,status,active,removed_duplicate,duplicate of chaat_masala
+foods,chat_masala,status_note,,duplicate of chaat_masala,duplicate of chaat_masala
+foods,chat_masala,duplicate_of,,chaat_masala,points to the kept row
+foods,chile_paste,status,active,removed_duplicate,duplicate of chili_paste
+foods,chile_paste,status_note,,duplicate of chili_paste,duplicate of chili_paste
+foods,chile_paste,duplicate_of,,chili_paste,points to the kept row
+foods,chilli_paste,status,active,removed_duplicate,duplicate of chili_paste
+foods,chilli_paste,status_note,,duplicate of chili_paste,duplicate of chili_paste
+foods,chilli_paste,duplicate_of,,chili_paste,points to the kept row
+foods,chile_sauce,status,active,removed_duplicate,duplicate of chili_sauce
+foods,chile_sauce,status_note,,duplicate of chili_sauce,duplicate of chili_sauce
+foods,chile_sauce,duplicate_of,,chili_sauce,points to the kept row
+foods,file_powder,status,active,removed_duplicate,duplicate of gumbo_file
+foods,file_powder,status_note,,duplicate of gumbo_file,duplicate of gumbo_file
+foods,file_powder,duplicate_of,,gumbo_file,points to the kept row
+foods,heart_of_palm,status,active,removed_duplicate,duplicate of hearts_of_palm
+foods,heart_of_palm,status_note,,duplicate of hearts_of_palm,duplicate of hearts_of_palm
+foods,heart_of_palm,duplicate_of,,hearts_of_palm,points to the kept row
+foods,oats,status,active,removed_duplicate,duplicate of oat
+foods,oats,status_note,,duplicate of oat,duplicate of oat
+foods,oats,duplicate_of,,oat,points to the kept row
+foods,oil_olive,status,active,removed_duplicate,duplicate of olive_oil
+foods,oil_olive,status_note,,duplicate of olive_oil,duplicate of olive_oil
+foods,oil_olive,duplicate_of,,olive_oil,points to the kept row
+foods,oil_palm,status,active,removed_duplicate,duplicate of palm_oil
+foods,oil_palm,status_note,,duplicate of palm_oil,duplicate of palm_oil
+foods,oil_palm,duplicate_of,,palm_oil,points to the kept row
+foods,beef_sirloin,status,active,removed_duplicate,duplicate of sirloin
+foods,beef_sirloin,status_note,,duplicate of sirloin,duplicate of sirloin
+foods,beef_sirloin,duplicate_of,,sirloin,points to the kept row
+foods,sirloin_steak,status,active,removed_duplicate,duplicate of sirloin
+foods,sirloin_steak,status_note,,duplicate of sirloin,duplicate of sirloin
+foods,sirloin_steak,duplicate_of,,sirloin,points to the kept row
+foods,bulgur_wheat,status,active,removed_duplicate,duplicate of bulgur
+foods,bulgur_wheat,status_note,,duplicate of bulgur,duplicate of bulgur
+foods,bulgur_wheat,duplicate_of,,bulgur,points to the kept row
+foods,mission_fig,status,active,removed_duplicate,duplicate of black_mission_fig
+foods,mission_fig,status_note,,duplicate of black_mission_fig,duplicate of black_mission_fig
+foods,mission_fig,duplicate_of,,black_mission_fig,points to the kept row
+foods,bread_ciabatta,status,active,removed_duplicate,duplicate of ciabatta
+foods,bread_ciabatta,status_note,,duplicate of ciabatta,duplicate of ciabatta
+foods,bread_ciabatta,duplicate_of,,ciabatta,points to the kept row
+foods,brewed_espresso,status,active,removed_duplicate,duplicate of espresso
+foods,brewed_espresso,status_note,,duplicate of espresso,duplicate of espresso
+foods,brewed_espresso,duplicate_of,,espresso,points to the kept row
+foods,swiss_chard,status,active,removed_duplicate,duplicate of chard
+foods,swiss_chard,status_note,,duplicate of chard,duplicate of chard
+foods,swiss_chard,duplicate_of,,chard,points to the kept row
+foods,butternut,status,active,removed_duplicate,duplicate of butternut_squash
+foods,butternut,status_note,,duplicate of butternut_squash,duplicate of butternut_squash
+foods,butternut,duplicate_of,,butternut_squash,points to the kept row
+foods,chicken_meat,status,active,removed_duplicate,duplicate of chicken
+foods,chicken_meat,status_note,,duplicate of chicken,duplicate of chicken
+foods,chicken_meat,duplicate_of,,chicken,points to the kept row
+foods,chicken_breast_half,status,active,removed_duplicate,duplicate of chicken
+foods,chicken_breast_half,status_note,,duplicate of chicken,duplicate of chicken
+foods,chicken_breast_half,duplicate_of,,chicken,points to the kept row
+foods,chilly,status,active,removed_duplicate,duplicate of chili_pepper
+foods,chilly,status_note,,duplicate of chili_pepper,duplicate of chili_pepper
+foods,chilly,duplicate_of,,chili_pepper,points to the kept row
+foods,pepper_flake,status,active,removed_duplicate,duplicate of chili_pepper_flake
+foods,pepper_flake,status_note,,duplicate of chili_pepper_flake,duplicate of chili_pepper_flake
+foods,pepper_flake,duplicate_of,,chili_pepper_flake,points to the kept row
+foods,red_chili_flake,status,active,removed_duplicate,duplicate of chili_flake
+foods,red_chili_flake,status_note,,duplicate of chili_flake,duplicate of chili_flake
+foods,red_chili_flake,duplicate_of,,chili_flake,points to the kept row
+foods,chinese_five_spice_powder,status,active,removed_duplicate,duplicate of five_spice
+foods,chinese_five_spice_powder,status_note,,duplicate of five_spice,duplicate of five_spice
+foods,chinese_five_spice_powder,duplicate_of,,five_spice,points to the kept row
+foods,five_spice_powder,status,active,removed_duplicate,duplicate of five_spice
+foods,five_spice_powder,status_note,,duplicate of five_spice,duplicate of five_spice
+foods,five_spice_powder,duplicate_of,,five_spice,points to the kept row
+foods,chocolate_candy_bar,status,active,removed_duplicate,duplicate of chocolate_bar
+foods,chocolate_candy_bar,status_note,,duplicate of chocolate_bar,duplicate of chocolate_bar
+foods,chocolate_candy_bar,duplicate_of,,chocolate_bar,points to the kept row
+foods,common_oregano,status,active,removed_duplicate,duplicate of oregano
+foods,common_oregano,status_note,,duplicate of oregano,duplicate of oregano
+foods,common_oregano,duplicate_of,,oregano,points to the kept row
+foods,italian_oregano,status,active,removed_duplicate,duplicate of oregano
+foods,italian_oregano,status_note,,duplicate of oregano,duplicate of oregano
+foods,italian_oregano,duplicate_of,,oregano,points to the kept row
+foods,oregano_leaf,status,active,removed_duplicate,duplicate of oregano
+foods,oregano_leaf,status_note,,duplicate of oregano,duplicate of oregano
+foods,oregano_leaf,duplicate_of,,oregano,points to the kept row
+foods,common_sage,status,active,removed_duplicate,duplicate of sage
+foods,common_sage,status_note,,duplicate of sage,duplicate of sage
+foods,common_sage,duplicate_of,,sage,points to the kept row
+foods,sage_leaf,status,active,removed_duplicate,duplicate of sage
+foods,sage_leaf,status_note,,duplicate of sage,duplicate of sage
+foods,sage_leaf,duplicate_of,,sage,points to the kept row
+foods,common_thyme,status,active,removed_duplicate,duplicate of thyme
+foods,common_thyme,status_note,,duplicate of thyme,duplicate of thyme
+foods,common_thyme,duplicate_of,,thyme,points to the kept row
+foods,thyme_leaf,status,active,removed_duplicate,duplicate of thyme
+foods,thyme_leaf,status_note,,duplicate of thyme,duplicate of thyme
+foods,thyme_leaf,duplicate_of,,thyme,points to the kept row
+foods,thyme_sprig,status,active,removed_duplicate,duplicate of thyme
+foods,thyme_sprig,status_note,,duplicate of thyme,duplicate of thyme
+foods,thyme_sprig,duplicate_of,,thyme,points to the kept row
+foods,corn_grits,status,active,removed_duplicate,duplicate of grits
+foods,corn_grits,status_note,,duplicate of grits,duplicate of grits
+foods,corn_grits,duplicate_of,,grits,points to the kept row
+foods,cognac_brandy,status,active,removed_duplicate,duplicate of cognac
+foods,cognac_brandy,status_note,,duplicate of cognac,duplicate of cognac
+foods,cognac_brandy,duplicate_of,,cognac,points to the kept row
+foods,colby,status,active,removed_duplicate,duplicate of colby_cheese
+foods,colby,status_note,,duplicate of colby_cheese,duplicate of colby_cheese
+foods,colby,duplicate_of,,colby_cheese,points to the kept row
+foods,collard,status,active,removed_duplicate,duplicate of collard_green
+foods,collard,status_note,,duplicate of collard_green,duplicate of collard_green
+foods,collard,duplicate_of,,collard_green,points to the kept row
+foods,common_grape,status,active,removed_duplicate,duplicate of grape
+foods,common_grape,status_note,,duplicate of grape,duplicate of grape
+foods,common_grape,duplicate_of,,grape,points to the kept row
+foods,common_hazelnut,status,active,removed_duplicate,duplicate of hazelnut
+foods,common_hazelnut,status_note,,duplicate of hazelnut,duplicate of hazelnut
+foods,common_hazelnut,duplicate_of,,hazelnut,points to the kept row
+foods,ditalini,status,active,removed_duplicate,duplicate of ditalini_pasta
+foods,ditalini,status_note,,duplicate of ditalini_pasta,duplicate of ditalini_pasta
+foods,ditalini,duplicate_of,,ditalini_pasta,points to the kept row
+foods,fontina_cheese,status,active,removed_duplicate,duplicate of fontina
+foods,fontina_cheese,status_note,,duplicate of fontina,duplicate of fontina
+foods,fontina_cheese,duplicate_of,,fontina,points to the kept row
+foods,daikon,status,active,removed_duplicate,duplicate of daikon_radish
+foods,daikon,status_note,,duplicate of daikon_radish,duplicate of daikon_radish
+foods,daikon,duplicate_of,,daikon_radish,points to the kept row
+foods,edamame_bean,status,active,removed_duplicate,duplicate of edamame
+foods,edamame_bean,status_note,,duplicate of edamame,duplicate of edamame
+foods,edamame_bean,duplicate_of,,edamame,points to the kept row
+foods,green_zucchini,status,active,removed_duplicate,duplicate of zucchini
+foods,green_zucchini,status_note,,duplicate of zucchini,duplicate of zucchini
+foods,green_zucchini,duplicate_of,,zucchini,points to the kept row
+foods,habanero_chile,status,active,removed_duplicate,duplicate of habanero
+foods,habanero_chile,status_note,,duplicate of habanero,duplicate of habanero
+foods,habanero_chile,duplicate_of,,habanero,points to the kept row
+foods,halloumi_cheese,status,active,removed_duplicate,duplicate of halloumi
+foods,halloumi_cheese,status_note,,duplicate of halloumi,duplicate of halloumi
+foods,halloumi_cheese,duplicate_of,,halloumi,points to the kept row
+foods,harissa_paste,status,active,removed_duplicate,duplicate of harissa
+foods,harissa_paste,status_note,,duplicate of harissa,duplicate of harissa
+foods,harissa_paste,duplicate_of,,harissa,points to the kept row
+foods,greek_feta_cheese,status,active,removed_duplicate,duplicate of feta_cheese
+foods,greek_feta_cheese,status_note,,duplicate of feta_cheese,duplicate of feta_cheese
+foods,greek_feta_cheese,duplicate_of,,feta_cheese,points to the kept row
+foods,feta_cheese_crumble,status,active,removed_duplicate,duplicate of feta_cheese
+foods,feta_cheese_crumble,status_note,,duplicate of feta_cheese,duplicate of feta_cheese
+foods,feta_cheese_crumble,duplicate_of,,feta_cheese,points to the kept row
+foods,italian_pork_sausage,status,active,removed_duplicate,duplicate of italian_sausage
+foods,italian_pork_sausage,status_note,,duplicate of italian_sausage,duplicate of italian_sausage
+foods,italian_pork_sausage,duplicate_of,,italian_sausage,points to the kept row
+foods,tomato_ketchup,status,active,removed_duplicate,duplicate of ketchup
+foods,tomato_ketchup,status_note,,duplicate of ketchup,duplicate of ketchup
+foods,tomato_ketchup,duplicate_of,,ketchup,points to the kept row
+foods,kiwi_fruit,status,active,removed_duplicate,duplicate of kiwi
+foods,kiwi_fruit,status_note,,duplicate of kiwi,duplicate of kiwi
+foods,kiwi_fruit,duplicate_of,,kiwi,points to the kept row
+foods,gingersnap_cooky,status,active,removed_duplicate,duplicate of gingersnap
+foods,gingersnap_cooky,status_note,,duplicate of gingersnap,duplicate of gingersnap
+foods,gingersnap_cooky,duplicate_of,,gingersnap,points to the kept row
+foods,goji,status,active,removed_duplicate,duplicate of goji_berry
+foods,goji,status_note,,duplicate of goji_berry,duplicate of goji_berry
+foods,goji,duplicate_of,,goji_berry,points to the kept row
+foods,leav_spinach,status,active,removed_duplicate,duplicate of spinach
+foods,leav_spinach,status_note,,duplicate of spinach,duplicate of spinach
+foods,leav_spinach,duplicate_of,,spinach,points to the kept row
+foods,spinach_leaf,status,active,removed_duplicate,duplicate of spinach
+foods,spinach_leaf,status_note,,duplicate of spinach,duplicate of spinach
+foods,spinach_leaf,duplicate_of,,spinach,points to the kept row
+foods,grate_lime_peel,status,active,removed_duplicate,duplicate of lime_peel
+foods,grate_lime_peel,status_note,,duplicate of lime_peel,duplicate of lime_peel
+foods,grate_lime_peel,duplicate_of,,lime_peel,points to the kept row
+foods,yoghurt,status,active,removed_duplicate,duplicate of milk_yoghurt
+foods,yoghurt,status_note,,duplicate of milk_yoghurt,duplicate of milk_yoghurt
+foods,yoghurt,duplicate_of,,milk_yoghurt,points to the kept row
+foods,nori_sheet,status,active,removed_duplicate,duplicate of nori
+foods,nori_sheet,status_note,,duplicate of nori,duplicate of nori
+foods,nori_sheet,duplicate_of,,nori,points to the kept row
+foods,sweet_marjoram,status,active,removed_duplicate,duplicate of marjoram
+foods,sweet_marjoram,status_note,,duplicate of marjoram,duplicate of marjoram
+foods,sweet_marjoram,duplicate_of,,marjoram,points to the kept row
+foods,marjoram_leaf,status,active,removed_duplicate,duplicate of marjoram
+foods,marjoram_leaf,status_note,,duplicate of marjoram,duplicate of marjoram
+foods,marjoram_leaf,duplicate_of,,marjoram,points to the kept row
+foods,lime_leaf,status,active,removed_duplicate,duplicate of kaffir_lime_leaf
+foods,lime_leaf,status_note,,duplicate of kaffir_lime_leaf,duplicate of kaffir_lime_leaf
+foods,lime_leaf,duplicate_of,,kaffir_lime_leaf,points to the kept row
+foods,okra_pod,status,active,removed_duplicate,duplicate of okra
+foods,okra_pod,status_note,,duplicate of okra,duplicate of okra
+foods,okra_pod,duplicate_of,,okra,points to the kept row
+foods,orzo,status,active,removed_duplicate,duplicate of orzo_pasta
+foods,orzo,status_note,,duplicate of orzo_pasta,duplicate of orzo_pasta
+foods,orzo,duplicate_of,,orzo_pasta,points to the kept row
+foods,paneer_cheese,status,active,removed_duplicate,duplicate of paneer
+foods,paneer_cheese,status_note,,duplicate of paneer,duplicate of paneer
+foods,paneer_cheese,duplicate_of,,paneer,points to the kept row
+foods,panko_breadcrumb,status,active,removed_duplicate,duplicate of panko
+foods,panko_breadcrumb,status_note,,duplicate of panko,duplicate of panko
+foods,panko_breadcrumb,duplicate_of,,panko,points to the kept row
+foods,pappardelle_pasta,status,active,removed_duplicate,duplicate of pappardelle
+foods,pappardelle_pasta,status_note,,duplicate of pappardelle,duplicate of pappardelle
+foods,pappardelle_pasta,duplicate_of,,pappardelle,points to the kept row
+foods,parmigiano_reggiano_cheese,status,active,removed_duplicate,duplicate of parmigiano
+foods,parmigiano_reggiano_cheese,status_note,,duplicate of parmigiano,duplicate of parmigiano
+foods,parmigiano_reggiano_cheese,duplicate_of,,parmigiano,points to the kept row
+foods,part_skim_mozzarella,status,active,removed_duplicate,duplicate of part_skim_mozzarella_cheese
+foods,part_skim_mozzarella,status_note,,duplicate of part_skim_mozzarella_cheese,duplicate of part_skim_mozzarella_cheese
+foods,part_skim_mozzarella,duplicate_of,,part_skim_mozzarella_cheese,points to the kept row
+foods,pasilla,status,active,removed_duplicate,duplicate of pasilla_chili
+foods,pasilla,status_note,,duplicate of pasilla_chili,duplicate of pasilla_chili
+foods,pasilla,duplicate_of,,pasilla_chili,points to the kept row
+foods,pork_butt,status,active,removed_duplicate,duplicate of pork_shoulder_butt
+foods,pork_butt,status_note,,duplicate of pork_shoulder_butt,duplicate of pork_shoulder_butt
+foods,pork_butt,duplicate_of,,pork_shoulder_butt,points to the kept row
+foods,mint_sprig,status,active,removed_duplicate,duplicate of mint
+foods,mint_sprig,status_note,,duplicate of mint,duplicate of mint
+foods,mint_sprig,duplicate_of,,mint,points to the kept row
+foods,mint_leaf,status,active,removed_duplicate,duplicate of mint
+foods,mint_leaf,status_note,,duplicate of mint,duplicate of mint
+foods,mint_leaf,duplicate_of,,mint,points to the kept row
+foods,miso_paste,status,active,removed_duplicate,duplicate of miso
+foods,miso_paste,status_note,,duplicate of miso,duplicate of miso
+foods,miso_paste,duplicate_of,,miso,points to the kept row
+foods,monterey_jack,status,active,removed_duplicate,duplicate of monterey_jack_cheese
+foods,monterey_jack,status_note,,duplicate of monterey_jack_cheese,duplicate of monterey_jack_cheese
+foods,monterey_jack,duplicate_of,,monterey_jack_cheese,points to the kept row
+foods,jack_cheese,status,active,removed_duplicate,duplicate of monterey_jack_cheese
+foods,jack_cheese,status_note,,duplicate of monterey_jack_cheese,duplicate of monterey_jack_cheese
+foods,jack_cheese,duplicate_of,,monterey_jack_cheese,points to the kept row
+foods,rice_stick_noodle,status,active,removed_duplicate,duplicate of rice_stick
+foods,rice_stick_noodle,status_note,,duplicate of rice_stick,duplicate of rice_stick
+foods,rice_stick_noodle,duplicate_of,,rice_stick,points to the kept row
+foods,regular_soy_sauce,status,active,removed_duplicate,duplicate of soy_sauce
+foods,regular_soy_sauce,status_note,,duplicate of soy_sauce,duplicate of soy_sauce
+foods,regular_soy_sauce,duplicate_of,,soy_sauce,points to the kept row
+foods,rosemary_leaf,status,active,removed_duplicate,duplicate of rosemary
+foods,rosemary_leaf,status_note,,duplicate of rosemary,duplicate of rosemary
+foods,rosemary_leaf,duplicate_of,,rosemary,points to the kept row
+foods,rosemary_sprig,status,active,removed_duplicate,duplicate of rosemary
+foods,rosemary_sprig,status_note,,duplicate of rosemary,duplicate of rosemary
+foods,rosemary_sprig,duplicate_of,,rosemary,points to the kept row
+foods,pistachio_nut,status,active,removed_duplicate,duplicate of pistachio
+foods,pistachio_nut,status_note,,duplicate of pistachio,duplicate of pistachio
+foods,pistachio_nut,duplicate_of,,pistachio,points to the kept row
+foods,pita_bread_round,status,active,removed_duplicate,duplicate of pita_bread
+foods,pita_bread_round,status_note,,duplicate of pita_bread,duplicate of pita_bread
+foods,pita_bread_round,duplicate_of,,pita_bread,points to the kept row
+foods,pitas,status,active,removed_duplicate,duplicate of pita_bread
+foods,pitas,status_note,,duplicate of pita_bread,duplicate of pita_bread
+foods,pitas,duplicate_of,,pita_bread,points to the kept row
+foods,wheat_pita_bread,status,active,removed_duplicate,duplicate of pita_bread
+foods,wheat_pita_bread,status_note,,duplicate of pita_bread,duplicate of pita_bread
+foods,wheat_pita_bread,duplicate_of,,pita_bread,points to the kept row
+foods,pita_pocket,status,active,removed_duplicate,duplicate of pita_bread
+foods,pita_pocket,status_note,,duplicate of pita_bread,duplicate of pita_bread
+foods,pita_pocket,duplicate_of,,pita_bread,points to the kept row
+foods,poblano_chili,status,active,removed_duplicate,duplicate of poblano
+foods,poblano_chili,status_note,,duplicate of poblano,duplicate of poblano
+foods,poblano_chili,duplicate_of,,poblano,points to the kept row
+foods,penne,status,active,removed_duplicate,duplicate of penne_pasta
+foods,penne,status_note,,duplicate of penne_pasta,duplicate of penne_pasta
+foods,penne,duplicate_of,,penne_pasta,points to the kept row
+foods,phyllo_pastry,status,active,removed_duplicate,duplicate of phyllo
+foods,phyllo_pastry,status_note,,duplicate of phyllo,duplicate of phyllo
+foods,phyllo_pastry,duplicate_of,,phyllo,points to the kept row
+foods,semisweet_baking_chocolate,status,active,removed_duplicate,duplicate of semisweet_chocolate
+foods,semisweet_baking_chocolate,status_note,,duplicate of semisweet_chocolate,duplicate of semisweet_chocolate
+foods,semisweet_baking_chocolate,duplicate_of,,semisweet_chocolate,points to the kept row
+foods,semolina_flour,status,active,removed_duplicate,duplicate of semolina
+foods,semolina_flour,status_note,,duplicate of semolina,duplicate of semolina
+foods,semolina_flour,duplicate_of,,semolina,points to the kept row
+foods,sherry_wine,status,active,removed_duplicate,duplicate of sherry
+foods,sherry_wine,status_note,,duplicate of sherry,duplicate of sherry
+foods,sherry_wine,duplicate_of,,sherry,points to the kept row
+foods,sherry_wine_vinegar,status,active,removed_duplicate,duplicate of sherry_vinegar
+foods,sherry_wine_vinegar,status_note,,duplicate of sherry_vinegar,duplicate of sherry_vinegar
+foods,sherry_wine_vinegar,duplicate_of,,sherry_vinegar,points to the kept row
+foods,shiso_leaf,status,active,removed_duplicate,duplicate of shiso
+foods,shiso_leaf,status_note,,duplicate of shiso,duplicate of shiso
+foods,shiso_leaf,duplicate_of,,shiso,points to the kept row
+foods,pork_sparerib,status,active,removed_duplicate,duplicate of sparerib
+foods,pork_sparerib,status_note,,duplicate of sparerib,duplicate of sparerib
+foods,pork_sparerib,duplicate_of,,sparerib,points to the kept row
+foods,port_wine,status,active,removed_duplicate,duplicate of port
+foods,port_wine,status_note,,duplicate of port,duplicate of port
+foods,port_wine,duplicate_of,,port,points to the kept row
+foods,soba_noodle,status,active,removed_duplicate,duplicate of soba
+foods,soba_noodle,status_note,,duplicate of soba,duplicate of soba
+foods,soba_noodle,duplicate_of,,soba,points to the kept row
+foods,sourdough,status,active,removed_duplicate,duplicate of sourdough_bread
+foods,sourdough,status_note,,duplicate of sourdough_bread,duplicate of sourdough_bread
+foods,sourdough,duplicate_of,,sourdough_bread,points to the kept row
+foods,tahini_paste,status,active,removed_duplicate,duplicate of tahini
+foods,tahini_paste,status_note,,duplicate of tahini,duplicate of tahini
+foods,tahini_paste,duplicate_of,,tahini,points to the kept row
+foods,prepar_salsa,status,active,removed_duplicate,duplicate of salsa
+foods,prepar_salsa,status_note,,duplicate of salsa,duplicate of salsa
+foods,prepar_salsa,duplicate_of,,salsa,points to the kept row
+foods,tarragon_leaf,status,active,removed_duplicate,duplicate of tarragon
+foods,tarragon_leaf,status_note,,duplicate of tarragon,duplicate of tarragon
+foods,tarragon_leaf,duplicate_of,,tarragon,points to the kept row
+foods,white_distilled_vinegar,status,active,removed_duplicate,duplicate of white_vinegar
+foods,white_distilled_vinegar,status_note,,duplicate of white_vinegar,duplicate of white_vinegar
+foods,white_distilled_vinegar,duplicate_of,,white_vinegar,points to the kept row
+foods,yellow_wax_bean,status,active,removed_duplicate,duplicate of wax_bean
+foods,yellow_wax_bean,status_note,,duplicate of wax_bean,duplicate of wax_bean
+foods,yellow_wax_bean,duplicate_of,,wax_bean,points to the kept row
+foods,curd_cottage_cheese,status,active,removed_duplicate,duplicate of cottage_cheese
+foods,curd_cottage_cheese,status_note,,duplicate of cottage_cheese,duplicate of cottage_cheese
+foods,curd_cottage_cheese,duplicate_of,,cottage_cheese,points to the kept row
+foods,head_cauliflower,status,active,removed_duplicate,duplicate of cauliflower
+foods,head_cauliflower,status_note,,duplicate of cauliflower,duplicate of cauliflower
+foods,head_cauliflower,duplicate_of,,cauliflower,points to the kept row
+foods,cauliflower_floret,status,active,removed_duplicate,duplicate of cauliflower
+foods,cauliflower_floret,status_note,,duplicate of cauliflower,duplicate of cauliflower
+foods,cauliflower_floret,duplicate_of,,cauliflower,points to the kept row
+foods,tomatoes_with_juice,status,active,removed_duplicate,duplicate of tomatoes_in_juice
+foods,tomatoes_with_juice,status_note,,duplicate of tomatoes_in_juice,duplicate of tomatoes_in_juice
+foods,tomatoes_with_juice,duplicate_of,,tomatoes_in_juice,points to the kept row
+foods,boar,status,active,removed_duplicate,duplicate of wild_boar
+foods,boar,status_note,,duplicate of wild_boar,duplicate of wild_boar
+foods,boar,duplicate_of,,wild_boar,points to the kept row
+foods,weinbrand_brandy,status,active,removed_duplicate,duplicate of brandy
+foods,weinbrand_brandy,status_note,,duplicate of brandy,duplicate of brandy
+foods,weinbrand_brandy,duplicate_of,,brandy,points to the kept row
+foods,bisquick_baking_mix,status,active,removed_duplicate,duplicate of bisquick
+foods,bisquick_baking_mix,status_note,,duplicate of bisquick,duplicate of bisquick
+foods,bisquick_baking_mix,duplicate_of,,bisquick,points to the kept row
+foods,red_kidney_bean,status,active,removed_duplicate,duplicate of kidney_bean
+foods,red_kidney_bean,status_note,,duplicate of kidney_bean,duplicate of kidney_bean
+foods,red_kidney_bean,duplicate_of,,kidney_bean,points to the kept row
+foods,grapefruit_pummelo_hybrid,status,active,removed_duplicate,duplicate of grapefruit
+foods,grapefruit_pummelo_hybrid,status_note,,duplicate of grapefruit,duplicate of grapefruit
+foods,grapefruit_pummelo_hybrid,duplicate_of,,grapefruit,points to the kept row
+foods,wheat_linguine,status,active,removed_duplicate,duplicate of linguine
+foods,wheat_linguine,status_note,,duplicate of linguine,duplicate of linguine
+foods,wheat_linguine,duplicate_of,,linguine,points to the kept row
+foods,manicotti,status,active,removed_duplicate,duplicate of manicotti_shell
+foods,manicotti,status_note,,duplicate of manicotti_shell,duplicate of manicotti_shell
+foods,manicotti,duplicate_of,,manicotti_shell,points to the kept row
+foods,yolk,status,active,removed_duplicate,duplicate of egg_yolk
+foods,yolk,status_note,,duplicate of egg_yolk,duplicate of egg_yolk
+foods,yolk,duplicate_of,,egg_yolk,points to the kept row
+foods,greenland_halibut_turbot,status,active,removed_duplicate,duplicate of greenland_halibut
+foods,greenland_halibut_turbot,status_note,,duplicate of greenland_halibut,duplicate of greenland_halibut
+foods,greenland_halibut_turbot,duplicate_of,,greenland_halibut,points to the kept row
+foods,kale_leaf,status,active,removed_duplicate,duplicate of kale
+foods,kale_leaf,status_note,,duplicate of kale,duplicate of kale
+foods,kale_leaf,duplicate_of,,kale,points to the kept row
+foods,nonfat_yogurt_plain,status,active,removed_duplicate,duplicate of nonfat_yogurt
+foods,nonfat_yogurt_plain,status_note,,duplicate of nonfat_yogurt,duplicate of nonfat_yogurt
+foods,nonfat_yogurt_plain,duplicate_of,,nonfat_yogurt,points to the kept row
+foods,wheat_pastry_flour,status,active,removed_duplicate,duplicate of pastry_flour
+foods,wheat_pastry_flour,status_note,,duplicate of pastry_flour,duplicate of pastry_flour
+foods,wheat_pastry_flour,duplicate_of,,pastry_flour,points to the kept row
+foods,tapioca_starch,status,active,removed_duplicate,duplicate of tapioca_flour
+foods,tapioca_starch,status_note,,duplicate of tapioca_flour,duplicate of tapioca_flour
+foods,tapioca_starch,duplicate_of,,tapioca_flour,points to the kept row
+foods,jalapeno_chili,status,active,removed_duplicate,duplicate of jalapeno
+foods,jalapeno_chili,status_note,,duplicate of jalapeno,duplicate of jalapeno
+foods,jalapeno_chili,duplicate_of,,jalapeno,points to the kept row
+foods,parsley_leaf,status,active,removed_duplicate,duplicate of parsley
+foods,parsley_leaf,status_note,,duplicate of parsley,duplicate of parsley
+foods,parsley_leaf,duplicate_of,,parsley,points to the kept row
+foods,parsley_sprig,status,active,removed_duplicate,duplicate of parsley
+foods,parsley_sprig,status_note,,duplicate of parsley,duplicate of parsley
+foods,parsley_sprig,duplicate_of,,parsley,points to the kept row
+foods,peppercorn,status,active,removed_duplicate,duplicate of black_pepper
+foods,peppercorn,status_note,,duplicate of black_pepper,duplicate of black_pepper
+foods,peppercorn,duplicate_of,,black_pepper,points to the kept row
+foods,golden_brown_sugar,status,active,removed_duplicate,duplicate of brown_sugar
+foods,golden_brown_sugar,status_note,,duplicate of brown_sugar,duplicate of brown_sugar
+foods,golden_brown_sugar,duplicate_of,,brown_sugar,points to the kept row
+foods,kalamata,status,active,removed_duplicate,duplicate of kalamata_olive
+foods,kalamata,status_note,,duplicate of kalamata_olive,duplicate of kalamata_olive
+foods,kalamata,duplicate_of,,kalamata_olive,points to the kept row
+foods,canola,status,active,removed_duplicate,duplicate of canola_oil
+foods,canola,status_note,,duplicate of canola_oil,duplicate of canola_oil
+foods,canola,duplicate_of,,canola_oil,points to the kept row
+foods,vanilla_bean,status,active,removed_duplicate,duplicate of vanilla
+foods,vanilla_bean,status_note,,duplicate of vanilla,duplicate of vanilla
+foods,vanilla_bean,duplicate_of,,vanilla,points to the kept row
+foods,cilantro_sprig,status,active,removed_duplicate,duplicate of cilantro
+foods,cilantro_sprig,status_note,,duplicate of cilantro,duplicate of cilantro
+foods,cilantro_sprig,duplicate_of,,cilantro,points to the kept row
+foods,lettuce_leaf,status,active,removed_duplicate,duplicate of lettuce
+foods,lettuce_leaf,status_note,,duplicate of lettuce,duplicate of lettuce
+foods,lettuce_leaf,duplicate_of,,lettuce,points to the kept row
+foods,breadcrumb,status,active,removed_duplicate,duplicate of bread_crumb
+foods,breadcrumb,status_note,,duplicate of bread_crumb,duplicate of bread_crumb
+foods,breadcrumb,duplicate_of,,bread_crumb,points to the kept row
+foods,dry_bread_crumb,status,active,removed_duplicate,duplicate of bread_crumb
+foods,dry_bread_crumb,status_note,,duplicate of bread_crumb,duplicate of bread_crumb
+foods,dry_bread_crumb,duplicate_of,,bread_crumb,points to the kept row
+foods,gingerroot,status,active,removed_duplicate,duplicate of ginger
+foods,gingerroot,status_note,,duplicate of ginger,duplicate of ginger
+foods,gingerroot,duplicate_of,,ginger,points to the kept row
+foods,sea_scallop,status,active,removed_duplicate,duplicate of scallop
+foods,sea_scallop,status_note,,duplicate of scallop,duplicate of scallop
+foods,sea_scallop,duplicate_of,,scallop,points to the kept row
+foods,slivered_almond,status,active,removed_duplicate,duplicate of almond
+foods,slivered_almond,status_note,,duplicate of almond,duplicate of almond
+foods,slivered_almond,duplicate_of,,almond,points to the kept row
+foods,broccoli_floret,status,active,removed_duplicate,duplicate of broccoli
+foods,broccoli_floret,status_note,,duplicate of broccoli,duplicate of broccoli
+foods,broccoli_floret,duplicate_of,,broccoli,points to the kept row
+foods,pecan_half,status,active,removed_duplicate,duplicate of pecan
+foods,pecan_half,status_note,,duplicate of pecan,duplicate of pecan
+foods,pecan_half,duplicate_of,,pecan,points to the kept row
+foods,superfine_sugar,status,active,removed_duplicate,duplicate of caster_sugar
+foods,superfine_sugar,status_note,,duplicate of caster_sugar,duplicate of caster_sugar
+foods,superfine_sugar,duplicate_of,,caster_sugar,points to the kept row
+foods,drumstick,status,active,removed_duplicate,duplicate of chicken_drumstick
+foods,drumstick,status_note,,duplicate of chicken_drumstick,duplicate of chicken_drumstick
+foods,drumstick,duplicate_of,,chicken_drumstick,points to the kept row
+foods,walnut_half,status,active,removed_duplicate,duplicate of walnut
+foods,walnut_half,status_note,,duplicate of walnut,duplicate of walnut
+foods,walnut_half,duplicate_of,,walnut,points to the kept row
+foods,romaine_lettuce_leaf,status,active,removed_duplicate,duplicate of romaine_lettuce
+foods,romaine_lettuce_leaf,status_note,,duplicate of romaine_lettuce,duplicate of romaine_lettuce
+foods,romaine_lettuce_leaf,duplicate_of,,romaine_lettuce,points to the kept row
+foods,apricot_half,status,active,removed_duplicate,duplicate of apricot
+foods,apricot_half,status_note,,duplicate of apricot,duplicate of apricot
+foods,apricot_half,duplicate_of,,apricot,points to the kept row
+foods,beef_bouillon,status,active,removed_duplicate,duplicate of beef_stock_cube
+foods,beef_bouillon,status_note,,duplicate of beef_stock_cube,duplicate of beef_stock_cube
+foods,beef_bouillon,duplicate_of,,beef_stock_cube,points to the kept row
+foods,beef_bouillon_granule,status,active,removed_duplicate,duplicate of beef_stock_cube
+foods,beef_bouillon_granule,status_note,,duplicate of beef_stock_cube,duplicate of beef_stock_cube
+foods,beef_bouillon_granule,duplicate_of,,beef_stock_cube,points to the kept row
+foods,duck_breast_half,status,active,removed_duplicate,duplicate of duck_breast
+foods,duck_breast_half,status_note,,duplicate of duck_breast,duplicate of duck_breast
+foods,duck_breast_half,duplicate_of,,duck_breast,points to the kept row
+foods,pepperoni_slice,status,active,removed_duplicate,duplicate of pepperoni
+foods,pepperoni_slice,status_note,,duplicate of pepperoni,duplicate of pepperoni
+foods,pepperoni_slice,duplicate_of,,pepperoni,points to the kept row
+foods,napa_cabbage_leaf,status,active,removed_duplicate,duplicate of napa_cabbage
+foods,napa_cabbage_leaf,status_note,,duplicate of napa_cabbage,duplicate of napa_cabbage
+foods,napa_cabbage_leaf,duplicate_of,,napa_cabbage,points to the kept row
+foods,cabbage_leaf,status,active,removed_duplicate,duplicate of cabbage
+foods,cabbage_leaf,status_note,,duplicate of cabbage,duplicate of cabbage
+foods,cabbage_leaf,duplicate_of,,cabbage,points to the kept row
+foods,watercress_leaf,status,active,removed_duplicate,duplicate of watercress
+foods,watercress_leaf,status_note,,duplicate of watercress,duplicate of watercress
+foods,watercress_leaf,duplicate_of,,watercress,points to the kept row
+foods,black_tea_leaf,status,active,removed_duplicate,duplicate of black_tea
+foods,black_tea_leaf,status_note,,duplicate of black_tea,duplicate of black_tea
+foods,black_tea_leaf,duplicate_of,,black_tea,points to the kept row
+foods,bacon_grease,status,active,removed_duplicate,duplicate of bacon_dripping
+foods,bacon_grease,status_note,,duplicate of bacon_dripping,duplicate of bacon_dripping
+foods,bacon_grease,duplicate_of,,bacon_dripping,points to the kept row
+foods,jamaican_jerk_season,status,active,removed_duplicate,duplicate of jamaican_jerk_spice
+foods,jamaican_jerk_season,status_note,,duplicate of jamaican_jerk_spice,duplicate of jamaican_jerk_spice
+foods,jamaican_jerk_season,duplicate_of,,jamaican_jerk_spice,points to the kept row
+foods,espresso_bean,status,active,removed_duplicate,duplicate of coffee_bean
+foods,espresso_bean,status_note,,duplicate of coffee_bean,duplicate of coffee_bean
+foods,espresso_bean,duplicate_of,,coffee_bean,points to the kept row
+foods,rice_powder,status,active,removed_duplicate,duplicate of rice_flour
+foods,rice_powder,status_note,,duplicate of rice_flour,duplicate of rice_flour
+foods,rice_powder,duplicate_of,,rice_flour,points to the kept row
+foods,black_fungus,status,active,removed_duplicate,duplicate of wood_ear_mushroom
+foods,black_fungus,status_note,,duplicate of wood_ear_mushroom,duplicate of wood_ear_mushroom
+foods,black_fungus,duplicate_of,,wood_ear_mushroom,points to the kept row
+foods,escargot,status,active,removed_duplicate,duplicate of snail
+foods,escargot,status_note,,duplicate of snail,duplicate of snail
+foods,escargot,duplicate_of,,snail,points to the kept row
+foods,calabash,status,active,removed_duplicate,duplicate of bottlegourd
+foods,calabash,status_note,,duplicate of bottlegourd,duplicate of bottlegourd
+foods,calabash,duplicate_of,,bottlegourd,points to the kept row
+foods,chicory_leaf,status,active,removed_duplicate,duplicate of chicory
+foods,chicory_leaf,status_note,,duplicate of chicory,duplicate of chicory
+foods,chicory_leaf,duplicate_of,,chicory,points to the kept row
+foods,basil_leaf,status,active,removed_duplicate,duplicate of basil
+foods,basil_leaf,status_note,,duplicate of basil,duplicate of basil
+foods,basil_leaf,duplicate_of,,basil,points to the kept row
+foods,sesame,status,active,removed_duplicate,duplicate of sesame_seed
+foods,sesame,status_note,,duplicate of sesame_seed,duplicate of sesame_seed
+foods,sesame,duplicate_of,,sesame_seed,points to the kept row
+foods,salmon_fillet,status,active,removed_duplicate,duplicate of salmon
+foods,salmon_fillet,status_note,,duplicate of salmon,duplicate of salmon
+foods,salmon_fillet,duplicate_of,,salmon,points to the kept row
+foods,pecorino,status,active,removed_duplicate,duplicate of pecorino_romano_cheese
+foods,pecorino,status_note,,duplicate of pecorino_romano_cheese,duplicate of pecorino_romano_cheese
+foods,pecorino,duplicate_of,,pecorino_romano_cheese,points to the kept row
+foods,romano_cheese,status,active,removed_duplicate,duplicate of pecorino_romano_cheese
+foods,romano_cheese,status_note,,duplicate of pecorino_romano_cheese,duplicate of pecorino_romano_cheese
+foods,romano_cheese,duplicate_of,,pecorino_romano_cheese,points to the kept row
+foods,black_raisin,status,active,removed_duplicate,duplicate of raisin
+foods,black_raisin,status_note,,duplicate of raisin,duplicate of raisin
+foods,black_raisin,duplicate_of,,raisin,points to the kept row
+foods,welsh_onion,status,active,removed_duplicate,duplicate of green_onion
+foods,welsh_onion,status_note,,duplicate of green_onion,duplicate of green_onion
+foods,welsh_onion,duplicate_of,,green_onion,points to the kept row
+foods,bread_machine_yeast,status,active,removed_duplicate,duplicate of dry_yeast
+foods,bread_machine_yeast,status_note,,duplicate of dry_yeast,duplicate of dry_yeast
+foods,bread_machine_yeast,duplicate_of,,dry_yeast,points to the kept row
+foods,channa_dal,duplicate_of,,chana_dal,points to the kept row
+foods,gyoza_wrapper,duplicate_of,,gyoza_skin,points to the kept row
+foods,1_low_fat_milk,name_clean,Low-Fat Milk,1% Low-Fat Milk,was identical to low_fat_milk
+foods,2_reduced_fat_milk,name_clean,Reduced-Fat Milk,2% Reduced-Fat Milk,match the 1% milk naming
+foods,agar,culinary_category,seafood,vegetable,category did not match the food
+foods,irish_moss,culinary_category,seafood,vegetable,category did not match the food
+foods,kelp,culinary_category,seafood,vegetable,category did not match the food
+foods,kombu,culinary_category,seafood,vegetable,category did not match the food
+foods,macroalgae,culinary_category,seafood,vegetable,category did not match the food
+foods,purple_laver,culinary_category,seafood,vegetable,category did not match the food
+foods,red_algae,culinary_category,seafood,vegetable,category did not match the food
+foods,spirulina,culinary_category,seafood,vegetable,category did not match the food
+foods,wakame,culinary_category,seafood,vegetable,category did not match the food
+foods,slivered_almond,culinary_category,meat_poultry,legume_nut_seed,category did not match the food
+foods,meat_tenderizer,culinary_category,meat_poultry,herb_spice,category did not match the food
+foods,steak_sauce,culinary_category,meat_poultry,condiment_sauce,category did not match the food
+foods,bechamel,culinary_category,meat_poultry,condiment_sauce,category did not match the food
+foods,vegetarian_oyster_sauce,culinary_category,seafood,condiment_sauce,category did not match the food
+foods,mincemeat,culinary_category,meat_poultry,other,category did not match the food
+foods,cupuacu,culinary_category,herb_spice,fruit,category did not match the food
+foods,armagnac,culinary_category,other,beverage_alcohol,category did not match the food
+foods,fettucine,culinary_category,other,grain_pasta_bread,category did not match the food
+foods,lavender,culinary_category,other,herb_spice,category did not match the food
+foods,pandanus_leaf,culinary_category,other,herb_spice,category did not match the food
+foods,carob,fat_g_100g,0.9,,impossible macros (over 100 g per 100 g)
+foods,carob,protein_g_100g,52.0,,impossible macros (over 100 g per 100 g)
+foods,carob,carbs_g_100g,88.88,,impossible macros (over 100 g per 100 g)
+foods,carob,fiber_g_100g,39.8,,impossible macros (over 100 g per 100 g)
+foods,carob,nutrition_tags,high-protein|low-fat|high-carb|high-fiber|high-calorie,,derived from blanked macros
+foods,carob,n_tags,22,17,recount
+foods,cocoa_bean,fat_g_100g,47.66,,impossible macros (over 100 g per 100 g)
+foods,cocoa_bean,protein_g_100g,15.0,,impossible macros (over 100 g per 100 g)
+foods,cocoa_bean,carbs_g_100g,57.98,,impossible macros (over 100 g per 100 g)
+foods,cocoa_bean,nutrition_tags,high-protein|high-fat|high-carb|high-calorie,,derived from blanked macros
+foods,cocoa_bean,n_tags,25,21,recount
+foods,linden,fat_g_100g,30.5,,impossible macros (over 100 g per 100 g)
+foods,linden,protein_g_100g,17.3,,impossible macros (over 100 g per 100 g)
+foods,linden,carbs_g_100g,61.4,,impossible macros (over 100 g per 100 g)
+foods,linden,nutrition_tags,high-protein|high-fat|high-carb|high-calorie,,derived from blanked macros
+foods,linden,n_tags,14,10,recount
+foods,summer_savory,fat_g_100g,42.0,,impossible macros (over 100 g per 100 g)
+foods,summer_savory,protein_g_100g,9.46,,impossible macros (over 100 g per 100 g)
+foods,summer_savory,carbs_g_100g,75.5,,impossible macros (over 100 g per 100 g)
+foods,summer_savory,fiber_g_100g,45.7,,impossible macros (over 100 g per 100 g)
+foods,summer_savory,nutrition_tags,high-fat|high-carb|high-fiber|high-calorie,,derived from blanked macros
+foods,summer_savory,n_tags,18,14,recount
+foods,tarragon,fat_g_100g,38.1,,impossible macros (over 100 g per 100 g)
+foods,tarragon,protein_g_100g,23.75,,impossible macros (over 100 g per 100 g)
+foods,tarragon,carbs_g_100g,52.3,,impossible macros (over 100 g per 100 g)
+foods,tarragon,fiber_g_100g,7.4,,impossible macros (over 100 g per 100 g)
+foods,tarragon,nutrition_tags,high-protein|high-fat|high-carb|high-fiber|high-calorie,,derived from blanked macros
+foods,tarragon,n_tags,20,15,recount
+foods,walnut,fat_g_100g,100.0,,impossible macros (over 100 g per 100 g)
+foods,walnut,protein_g_100g,2.7,,impossible macros (over 100 g per 100 g)
+foods,walnut,carbs_g_100g,0.0,,impossible macros (over 100 g per 100 g)
+foods,walnut,fiber_g_100g,0.0,,impossible macros (over 100 g per 100 g)
+foods,walnut,nutrition_tags,high-fat|low-carb|keto-friendly|high-calorie,,derived from blanked macros
+foods,walnut,n_tags,29,25,recount
+foods,1_low_fat_milk,name,1 Low-Fat Milk,1% Low-Fat Milk,name = name_clean
+foods,2_reduced_fat_milk,name,2 Reduced-Fat Milk,2% Reduced-Fat Milk,name = name_clean
+foods,anguilliforme,name,Anguilliforme,Anguilliform Fish,name = name_clean
+foods,ashgourd,name,Ashgourd,Ash Gourd,name = name_clean
+foods,bbq_sauce,name,Bbq Sauce,BBQ Sauce,name = name_clean
+foods,beet_green,name,Beet Green,Beet Greens,name = name_clean
+foods,bicarbonate_of_soda,name,Bicarbonate Of Soda,Bicarbonate of Soda,name = name_clean
+foods,bone_in_ham,name,Bone In Ham,Bone in Ham,name = name_clean
+foods,bonito_flake,name,Bonito Flake,Bonito Flakes,name = name_clean
+foods,brine_black_olive,name,Brine- Black Olive,Brine Black Olive,name = name_clean
+foods,brine_olive,name,Brine- Olive,Brine Olive,name = name_clean
+foods,bulk_italian_sausag,name,Bulk Italian Sausag,Bulk Italian Sausage,name = name_clean
+foods,cachaca,name,Cachaca,Cachaça,name = name_clean
+foods,calvado,name,Calvado,Calvados,name = name_clean
+foods,caribbean_jerk_seasoning,name,Caribbean Jerk Seasoning,Jerk Seasoning,name = name_clean
+foods,catsup,name,Catsup,Catsup (Ketchup),name = name_clean
+foods,chees_fresco_queso,name,Chees Fresco Queso,Fresco Queso Cheese,name = name_clean
+foods,chevre,name,Chevre,Chèvre,name = name_clean
+foods,chile_de_arbol,name,Chile De Arbol,Chile de Arbol,name = name_clean
+foods,chineese_plum,name,Chineese Plum,Chinese Plum,name = name_clean
+foods,chipotles_in_adobo,name,Chipotles In Adobo,Chipotles in Adobo,name = name_clean
+foods,chocolate_wafer_cooky,name,Chocolate Wafer Cooky,Chocolate Wafer Cookie,name = name_clean
+foods,chop_fine_pecan,name,Chop Fine Pecan,Chopped Fine Pecan,name = name_clean
+foods,chop_pork,name,Chop Pork,Pork Chop,name = name_clean
+foods,coalfish_pollock,name,Coalfish Pollock,Coalfish (Pollock),name = name_clean
+foods,cocoa_liquor,name,Cocoa Liquor,Cocoa liquor (chocolate liquor),name = name_clean
+foods,coconut_amino,name,Coconut Amino,Coconut Aminos,name = name_clean
+foods,coffee_granule,name,Coffee Granule,Coffee granule (instant coffee),name = name_clean
+foods,coffee_mocha,name,Coffee Mocha,Coffee mocha (caffe mocha),name = name_clean
+foods,comte,name,Comte,Comte Cheese,name = name_clean
+foods,cream_of_coconut,name,Cream Of Coconut,Cream of Coconut,name = name_clean
+foods,cream_of_tartar,name,Cream Of Tartar,Cream of Tartar,name = name_clean
+foods,creme_de_cassis,name,Creme De Cassis,Creme de Cassis,name = name_clean
+foods,cupuacu,name,Cupuacu,Cupuaçu,name = name_clean
+foods,dandelion_green,name,Dandelion Green,Dandelion Greens,name = name_clean
+foods,dri_leav_thyme,name,Dri Leav Thyme,Dried Leaf Thyme,name = name_clean
+foods,dulce_de_leche,name,Dulce De Leche,Dulce de Leche,name = name_clean
+foods,dutch_processed_cocoa_powder,name,Dutch-Processed Cocoa Powder,Dutch-processed Cocoa Powder,name = name_clean
+foods,ear_of_corn,name,Ear Of Corn,Ear of Corn,name = name_clean
+foods,eau_de_vie,name,Eau De Vie,Eau de Vie,name = name_clean
+foods,edam,name,Edam,Edam Cheese,name = name_clean
+foods,espresso_powder,name,Espresso Powder,Espresso powder (instant espresso),name = name_clean
+foods,fillet_red_snapper,name,Fillet Red Snapper,Red Snapper Fillet,name = name_clean
+foods,fines_herbe,name,Fines Herbe,Fines Herbes,name = name_clean
+foods,fleur_de_sel,name,Fleur De Sel,Fleur de Sel,name = name_clean
+foods,flour_for_dusting,name,Flour For Dusting,Flour for Dusting,name = name_clean
+foods,frisee,name,Frisee,Frisée,name = name_clean
+foods,gadiforme,name,Gadiforme,Gadiform Fish,name = name_clean
+foods,grains_of_paradise,name,Grains Of Paradise,Grains of Paradise,name = name_clean
+foods,green_tea_powder,name,Green Tea Powder,Green tea powder (matcha),name = name_clean
+foods,gruyere,name,Gruyere,Gruyère,name = name_clean
+foods,gumbo_file,name,Gumbo File,Filé Powder (Gumbo File),name = name_clean
+foods,half_and_half,name,Half And Half,Half and Half,name = name_clean
+foods,hard_egg,name,Hard- Egg,Hard-Boiled Egg,name = name_clean
+foods,haricots_vert,name,Haricots Vert,Haricots Verts,name = name_clean
+foods,hearts_of_palm,name,Hearts Of Palm,Hearts of Palm,name = name_clean
+foods,hearts_of_romaine,name,Hearts Of Romaine,Romaine Hearts,name = name_clean
+foods,herbes_de_provence,name,Herbes De Provence,Herbes de Provence,name = name_clean
+foods,honeydew,name,Honeydew,Honeydew Honey,name = name_clean
+foods,hop,name,Hop,Hops,name = name_clean
+foods,jeera,name,Jeera,Jeera (Cumin Seed),name = name_clean
+foods,korean_chile_flake,name,Korean Chile Flake,Korean Chile Flakes (Gochugaru),name = name_clean
+foods,lavender_blossom,name,Lavender Blossom,Lavender Blossoms,name = name_clean
+foods,leaf_linden,name,Leaf Linden,Linden Leaf,name = name_clean
+foods,leg_of_lamb,name,Leg Of Lamb,Leg of Lamb,name = name_clean
+foods,lily_bud,name,Lily Bud,Lily Buds,name = name_clean
+foods,lion_s_mane_mushroom,name,Lion S Mane Mushroom,Lion's Mane Mushroom,name = name_clean
+foods,liqourice,name,Liqourice,Liquorice,name = name_clean
+foods,lumpia_skin,name,Lumpia Skin,Lumpia Skins,name = name_clean
+foods,manicotti_shell,name,Manicotti Shell,Manicotti Shells,name = name_clean
+foods,mixed_green,name,Mixed Green,Mixed Greens,name = name_clean
+foods,mixed_vegetable,name,Mixed Vegetable,Mixed Vegetables,name = name_clean
+foods,msg,name,Msg,MSG (Monosodium Glutamate),name = name_clean
+foods,nonstick_spray,name,Nonstick Spray,Nonstick Cooking Spray,name = name_clean
+foods,orange_bitter,name,Orange Bitter,Bitter Orange,name = name_clean
+foods,oreo_cooky,name,Oreo Cooky,Oreo Cookie,name = name_clean
+foods,pan_dripping,name,Pan Dripping,Pan Drippings,name = name_clean
+foods,pandanus_leaf,name,Pandanus Leaf,Pandan Leaf,name = name_clean
+foods,pappadam,name,Pappadam,Papadam,name = name_clean
+foods,parmigiano,name,Parmigiano,Parmigiano-Reggiano,name = name_clean
+foods,pasilla_chili,name,Pasilla Chili,Pasilla Chile,name = name_clean
+foods,peach_preserve,name,Peach Preserve,Peach Preserves,name = name_clean
+foods,peach_schnapp,name,Peach Schnapp,Peach Schnapps,name = name_clean
+foods,peach_slice,name,Peach Slice,Peach Slices,name = name_clean
+foods,peas_and_carrot,name,Peas And Carrot,Peas and Carrots,name = name_clean
+foods,pepper_c_baccatum,name,Pepper C Baccatum,Capsicum Baccatum Pepper,name = name_clean
+foods,pepper_c_chinense,name,Pepper C Chinense,Capsicum Chinense Pepper,name = name_clean
+foods,pico_de_gallo,name,Pico De Gallo,Pico de Gallo,name = name_clean
+foods,pimento_stuffed_olive,name,Pimento Stuffed Olive,Pimento-Stuffed Olive,name = name_clean
+foods,pineappple_sage,name,Pineappple Sage,Pineapple Sage,name = name_clean
+foods,pork_and_bean,name,Pork And Bean,Pork and Bean,name = name_clean
+foods,potato_flake,name,Potato Flake,Potato Flakes,name = name_clean
+foods,quatre_epice,name,Quatre Epice,Quatre Epices,name = name_clean
+foods,quickcooking_grits,name,Quickcooking Grits,Quick-Cooking Grits,name = name_clean
+foods,rack_of_lamb,name,Rack Of Lamb,Rack of Lamb,name = name_clean
+foods,ras_el_hanout,name,Ras El Hanout,Ras el Hanout,name = name_clean
+foods,red_tea,name,Red Tea,Red tea (black tea),name = name_clean
+foods,refrigerated_piecrust,name,Refrigerated Piecrust,Refrigerated Pie Crust,name = name_clean
+foods,rocket_leaf,name,Rocket Leaf,Rocket Leaves (Arugula),name = name_clean
+foods,roibos_tea,name,Roibos Tea,Rooibos Tea,name = name_clean
+foods,rose_wine,name,Rose Wine,Rosé Wine,name = name_clean
+foods,rotel_tomato,name,Rotel Tomato,Rotel Tomatoes,name = name_clean
+foods,round,name,Round,Beef Round,name = name_clean
+foods,salted_codfish,name,Salted Codfish,Salted Cod,name = name_clean
+foods,sauterne,name,Sauterne,Sauternes,name = name_clean
+foods,scallion_green,name,Scallion Green,Scallion Greens,name = name_clean
+foods,sea_buckthornberry,name,Sea-Buckthornberry,Sea-buckthornberry,name = name_clean
+foods,self_raising_flour,name,Self Raising Flour,Self-raising Flour,name = name_clean
+foods,semi_sweet_chocolate_morsel,name,Semi-Sweet Chocolate Morsel,Semi-sweet Chocolate Morsel,name = name_clean
+foods,short_grain_rice,name,Short-Grain Rice,Short-grain Rice,name = name_clean
+foods,shortbread_cooky,name,Shortbread Cooky,Shortbread Cookie,name = name_clean
+foods,shrimp_uncook,name,Shrimp Uncook,Uncooked Shrimp,name = name_clean
+foods,soft_egg,name,Soft- Egg,Soft-Boiled Egg,name = name_clean
+foods,solid_pack_pumpkin,name,Solid Pack Pumpkin,Solid-Pack Pumpkin,name = name_clean
+foods,sprout,name,Sprout,Sprouts,name = name_clean
+foods,tomatoes_in_juice,name,Tomatoes In Juice,Tomatoes in Juice,name = name_clean
+foods,tomatoes_in_oil,name,Tomatoes In Oil,Tomatoes in Oil,name = name_clean
+foods,turbinado,name,Turbinado,Turbinado Sugar,name = name_clean
+foods,wholewheat_bread,name,Wholewheat Bread,Whole Wheat Bread,name = name_clean
+foods,woodapple,name,Woodapple,Wood Apple,name = name_clean
+foods,*,clean_flags,,new column,"flags: macros_blanked, missing_blurb, missing_origin, missing_required_tags"
+foods,*,top_cuisines,southern_us...,southern-us...,same separator as cuisines column
+variants,filet__as_is,usda_desc,"Beef, ribeye  petite roast/filet, boneless, separable lean only, trimmed to 0"" fat, choice, raw","Beef, ribeye petite roast/filet, boneless, separable lean only, trimmed to 0"" fat, choice, raw",whitespace/unicode normalised
+variants,italian_chicken_sausage__dried,usda_desc,"Sausage, chicken or turkey, Italian style,  lower sodium","Sausage, chicken or turkey, Italian style, lower sodium",whitespace/unicode normalised
+variants,italian_turkey_sausage__dried,usda_desc,"Sausage, chicken or turkey, Italian style,  lower sodium","Sausage, chicken or turkey, Italian style, lower sodium",whitespace/unicode normalised
+variants,agave__as_is,shown_in_ui,True,False,food is removed
+variants,ahi_tuna_steak__braised_stewed,shown_in_ui,True,False,food is removed
+variants,ahi_tuna_steak__fried_seared,shown_in_ui,True,False,food is removed
+variants,ahi_tuna_steak__roasted_charred,shown_in_ui,True,False,food is removed
+variants,amaretti_cooky__as_is,shown_in_ui,True,False,food is removed
+variants,amaretto_liqueur__as_is,shown_in_ui,True,False,food is removed
+variants,ancho__dried,shown_in_ui,True,False,food is removed
+variants,arbol_chile__as_is,shown_in_ui,True,False,food is removed
+variants,armagnac_brandy__as_is,shown_in_ui,True,False,food is removed
+variants,arrowhead__sauteed_caramelized,shown_in_ui,True,False,food is removed
+variants,back_rib__braised_stewed,shown_in_ui,True,False,food is removed
+variants,back_rib__fried_seared,shown_in_ui,True,False,food is removed
+variants,back_rib__roasted_charred,shown_in_ui,True,False,food is removed
+variants,basil_pesto_sauce__as_is,shown_in_ui,True,False,food is removed
+variants,beef_brisket__braised_stewed,shown_in_ui,True,False,food is removed
+variants,beef_brisket__fried_seared,shown_in_ui,True,False,food is removed
+variants,beef_brisket__roasted_charred,shown_in_ui,True,False,food is removed
+variants,beef_rib_short__braised_stewed,shown_in_ui,True,False,food is removed
+variants,beef_rib_short__fried_seared,shown_in_ui,True,False,food is removed
+variants,beef_rib_short__roasted_charred,shown_in_ui,True,False,food is removed
+variants,beef_roast__braised_stewed,shown_in_ui,True,False,food is removed
+variants,beef_roast__fried_seared,shown_in_ui,True,False,food is removed
+variants,beef_roast__roasted_charred,shown_in_ui,True,False,food is removed
+variants,beef_sirloin__braised_stewed,shown_in_ui,True,False,food is removed
+variants,beef_sirloin__fried_seared,shown_in_ui,True,False,food is removed
+variants,beef_sirloin__roasted_charred,shown_in_ui,True,False,food is removed
+variants,bisquick_baking_mix__as_is,shown_in_ui,True,False,food is removed
+variants,bitter_orange__raw,shown_in_ui,True,False,food is removed
+variants,bittergourd__raw,shown_in_ui,True,False,food is removed
+variants,bittergourd__roasted_charred,shown_in_ui,True,False,food is removed
+variants,bittergourd__sauteed_caramelized,shown_in_ui,True,False,food is removed
+variants,boar__as_is,shown_in_ui,True,False,food is removed
+variants,bourbon_whisky__as_is,shown_in_ui,True,False,food is removed
+variants,bread_ciabatta__as_is,shown_in_ui,True,False,food is removed
+variants,bread_ciabatta__toasted,shown_in_ui,True,False,food is removed
+variants,brewed_espresso__as_is,shown_in_ui,True,False,food is removed
+variants,browning__as_is,shown_in_ui,True,False,food is removed
+variants,bulgur_wheat__boiled_steamed,shown_in_ui,True,False,food is removed
+variants,cardamon__as_is,shown_in_ui,True,False,food is removed
+variants,chat_masala__dried,shown_in_ui,True,False,food is removed
+variants,chees_mozzarella__as_is,shown_in_ui,True,False,food is removed
+variants,chicken_meat__braised_stewed,shown_in_ui,True,False,food is removed
+variants,chicken_meat__fried_seared,shown_in_ui,True,False,food is removed
+variants,chicken_meat__roasted_charred,shown_in_ui,True,False,food is removed
+variants,chile_paste__as_is,shown_in_ui,True,False,food is removed
+variants,chile_sauce__as_is,shown_in_ui,True,False,food is removed
+variants,chilli_paste__as_is,shown_in_ui,True,False,food is removed
+variants,chilly__as_is,shown_in_ui,True,False,food is removed
+variants,chinese_five_spice_powder__dried,shown_in_ui,True,False,food is removed
+variants,chipotle_chili__dried,shown_in_ui,True,False,food is removed
+variants,chipotle_chili__smoked,shown_in_ui,True,False,food is removed
+variants,chipotle_pepper__dried,shown_in_ui,True,False,food is removed
+variants,chipotle_pepper__smoked,shown_in_ui,True,False,food is removed
+variants,chipotle_pepper__toasted,shown_in_ui,True,False,food is removed
+variants,chocolate_candy_bar__as_is,shown_in_ui,True,False,food is removed
+variants,chuck_roast__as_is,shown_in_ui,True,False,food is removed
+variants,cognac_brandy__as_is,shown_in_ui,True,False,food is removed
+variants,colby__as_is,shown_in_ui,True,False,food is removed
+variants,collard__as_is,shown_in_ui,True,False,food is removed
+variants,common_beet__raw,shown_in_ui,True,False,food is removed
+variants,common_beet__roasted_charred,shown_in_ui,True,False,food is removed
+variants,common_beet__sauteed_caramelized,shown_in_ui,True,False,food is removed
+variants,common_grape__dried,shown_in_ui,True,False,food is removed
+variants,common_grape__raw,shown_in_ui,True,False,food is removed
+variants,common_hazelnut__raw,shown_in_ui,True,False,food is removed
+variants,common_hazelnut__toasted,shown_in_ui,True,False,food is removed
+variants,common_oregano__dried,shown_in_ui,True,False,food is removed
+variants,common_sage__dried,shown_in_ui,True,False,food is removed
+variants,common_thyme__dried,shown_in_ui,True,False,food is removed
+variants,corn_grits__as_is,shown_in_ui,True,False,food is removed
+variants,corn_kernel_whole__raw,shown_in_ui,True,False,food is removed
+variants,corn_kernel_whole__roasted_charred,shown_in_ui,True,False,food is removed
+variants,corn_kernel_whole__sauteed_caramelized,shown_in_ui,True,False,food is removed
+variants,cornflour__raw,shown_in_ui,True,False,food is removed
+variants,cornflour__roasted_charred,shown_in_ui,True,False,food is removed
+variants,cornflour__sauteed_caramelized,shown_in_ui,True,False,food is removed
+variants,crema_mexican__as_is,shown_in_ui,True,False,food is removed
+variants,crema_mexicana__as_is,shown_in_ui,True,False,food is removed
+variants,curd_cottage_cheese__as_is,shown_in_ui,True,False,food is removed
+variants,daikon__raw,shown_in_ui,True,False,food is removed
+variants,ditalini__as_is,shown_in_ui,True,False,food is removed
+variants,edamame_bean__raw,shown_in_ui,True,False,food is removed
+variants,edamame_bean__roasted_charred,shown_in_ui,True,False,food is removed
+variants,edamame_bean__sauteed_caramelized,shown_in_ui,True,False,food is removed
+variants,fettuccine__as_is,shown_in_ui,True,False,food is removed
+variants,fettucine__as_is,shown_in_ui,True,False,food is removed
+variants,file_powder__as_is,shown_in_ui,True,False,food is removed
+variants,five_spice_powder__dried,shown_in_ui,True,False,food is removed
+variants,fontina_cheese__as_is,shown_in_ui,True,False,food is removed
+variants,french_baguette__as_is,shown_in_ui,True,False,food is removed
+variants,french_baguette__toasted,shown_in_ui,True,False,food is removed
+variants,gari__as_is,shown_in_ui,True,False,food is removed
+variants,goji__raw,shown_in_ui,True,False,food is removed
+variants,grapefruit_pummelo_hybrid__dried,shown_in_ui,True,False,food is removed
+variants,grapefruit_pummelo_hybrid__raw,shown_in_ui,True,False,food is removed
+variants,grate_lime_peel__raw,shown_in_ui,True,False,food is removed
+variants,greek_feta_cheese__as_is,shown_in_ui,True,False,food is removed
+variants,green_zucchini__raw,shown_in_ui,True,False,food is removed
+variants,green_zucchini__roasted_charred,shown_in_ui,True,False,food is removed
+variants,green_zucchini__sauteed_caramelized,shown_in_ui,True,False,food is removed
+variants,greenland_halibut_turbot__boiled_steamed,shown_in_ui,True,False,food is removed
+variants,greenland_halibut_turbot__fried_seared,shown_in_ui,True,False,food is removed
+variants,gyoza_wrapper__as_is,shown_in_ui,True,False,food is removed
+variants,habanero_chile__dried,shown_in_ui,True,False,food is removed
+variants,halloumi_cheese__as_is,shown_in_ui,True,False,food is removed
+variants,harissa_paste__as_is,shown_in_ui,True,False,food is removed
+variants,head_cauliflower__raw,shown_in_ui,True,False,food is removed
+variants,head_cauliflower__roasted_charred,shown_in_ui,True,False,food is removed
+variants,head_cauliflower__sauteed_caramelized,shown_in_ui,True,False,food is removed
+variants,heart_of_palm__raw,shown_in_ui,True,False,food is removed
+variants,heart_of_palm__roasted_charred,shown_in_ui,True,False,food is removed
+variants,heart_of_palm__sauteed_caramelized,shown_in_ui,True,False,food is removed
+variants,italian_oregano__dried,shown_in_ui,True,False,food is removed
+variants,italian_pork_sausage__dried,shown_in_ui,True,False,food is removed
+variants,kernel_corn__raw,shown_in_ui,True,False,food is removed
+variants,kernel_corn__roasted_charred,shown_in_ui,True,False,food is removed
+variants,kernel_corn__sauteed_caramelized,shown_in_ui,True,False,food is removed
+variants,kiwi_fruit__raw,shown_in_ui,True,False,food is removed
+variants,lavendar__dried,shown_in_ui,True,False,food is removed
+variants,leav_spinach__raw,shown_in_ui,True,False,food is removed
+variants,leav_spinach__roasted_charred,shown_in_ui,True,False,food is removed
+variants,leav_spinach__sauteed_caramelized,shown_in_ui,True,False,food is removed
+variants,lime_leaf__raw,shown_in_ui,True,False,food is removed
+variants,lite_coconut_milk__dried,shown_in_ui,True,False,food is removed
+variants,lite_coconut_milk__raw,shown_in_ui,True,False,food is removed
+variants,madeira__as_is,shown_in_ui,True,False,food is removed
+variants,miso_paste__as_is,shown_in_ui,True,False,food is removed
+variants,mission_fig__dried,shown_in_ui,True,False,food is removed
+variants,mission_fig__raw,shown_in_ui,True,False,food is removed
+variants,mission_fig__sauteed_caramelized,shown_in_ui,True,False,food is removed
+variants,mung_bean_sprout__raw,shown_in_ui,True,False,food is removed
+variants,mung_bean_sprout__roasted_charred,shown_in_ui,True,False,food is removed
+variants,mung_bean_sprout__sauteed_caramelized,shown_in_ui,True,False,food is removed
+variants,nonfat_yogurt_plain__as_is,shown_in_ui,True,False,food is removed
+variants,nopale__as_is,shown_in_ui,True,False,food is removed
+variants,nori_sheet__as_is,shown_in_ui,True,False,food is removed
+variants,oil_olive__as_is,shown_in_ui,True,False,food is removed
+variants,oil_palm__as_is,shown_in_ui,True,False,food is removed
+variants,okra_pod__raw,shown_in_ui,True,False,food is removed
+variants,okra_pod__roasted_charred,shown_in_ui,True,False,food is removed
+variants,okra_pod__sauteed_caramelized,shown_in_ui,True,False,food is removed
+variants,orzo__as_is,shown_in_ui,True,False,food is removed
+variants,pandan_leaf__dried,shown_in_ui,True,False,food is removed
+variants,paneer_cheese__as_is,shown_in_ui,True,False,food is removed
+variants,panko_breadcrumb__as_is,shown_in_ui,True,False,food is removed
+variants,panko_breadcrumb__toasted,shown_in_ui,True,False,food is removed
+variants,pappardelle_pasta__boiled_steamed,shown_in_ui,True,False,food is removed
+variants,part_skim_mozzarella__as_is,shown_in_ui,True,False,food is removed
+variants,pasilla__as_is,shown_in_ui,True,False,food is removed
+variants,pasta_shell__boiled_steamed,shown_in_ui,True,False,food is removed
+variants,pastry_puff_sheet__as_is,shown_in_ui,True,False,food is removed
+variants,pesto_sauce__as_is,shown_in_ui,True,False,food is removed
+variants,phyllo_pastry__as_is,shown_in_ui,True,False,food is removed
+variants,pistachio_nut__raw,shown_in_ui,True,False,food is removed
+variants,pistachio_nut__toasted,shown_in_ui,True,False,food is removed
+variants,pita_bread_round__as_is,shown_in_ui,True,False,food is removed
+variants,pita_bread_round__toasted,shown_in_ui,True,False,food is removed
+variants,pita_pocket__as_is,shown_in_ui,True,False,food is removed
+variants,pita_pocket__toasted,shown_in_ui,True,False,food is removed
+variants,pitas__as_is,shown_in_ui,True,False,food is removed
+variants,pitas__toasted,shown_in_ui,True,False,food is removed
+variants,poblano_chili__dried,shown_in_ui,True,False,food is removed
+variants,poblano_chili__smoked,shown_in_ui,True,False,food is removed
+variants,pork_butt__braised_stewed,shown_in_ui,True,False,food is removed
+variants,pork_butt__fried_seared,shown_in_ui,True,False,food is removed
+variants,pork_butt__roasted_charred,shown_in_ui,True,False,food is removed
+variants,pork_butt__smoked,shown_in_ui,True,False,food is removed
+variants,pork_sparerib__braised_stewed,shown_in_ui,True,False,food is removed
+variants,pork_sparerib__fried_seared,shown_in_ui,True,False,food is removed
+variants,pork_sparerib__roasted_charred,shown_in_ui,True,False,food is removed
+variants,pork_sparerib__smoked,shown_in_ui,True,False,food is removed
+variants,port_wine__as_is,shown_in_ui,True,False,food is removed
+variants,prepar_pesto__as_is,shown_in_ui,True,False,food is removed
+variants,prepar_salsa__as_is,shown_in_ui,True,False,food is removed
+variants,red_beet__raw,shown_in_ui,True,False,food is removed
+variants,red_beet__roasted_charred,shown_in_ui,True,False,food is removed
+variants,red_beet__sauteed_caramelized,shown_in_ui,True,False,food is removed
+variants,red_beetroot__raw,shown_in_ui,True,False,food is removed
+variants,red_beetroot__roasted_charred,shown_in_ui,True,False,food is removed
+variants,red_beetroot__sauteed_caramelized,shown_in_ui,True,False,food is removed
+variants,red_chile_powder__as_is,shown_in_ui,True,False,food is removed
+variants,red_chili_flake__dried,shown_in_ui,True,False,food is removed
+variants,red_chili_flake__smoked,shown_in_ui,True,False,food is removed
+variants,red_kidney_bean__boiled_steamed,shown_in_ui,True,False,food is removed
+variants,regular_soy_sauce__as_is,shown_in_ui,True,False,food is removed
+variants,rib_roast__braised_stewed,shown_in_ui,True,False,food is removed
+variants,rib_roast__fried_seared,shown_in_ui,True,False,food is removed
+variants,rib_roast__roasted_charred,shown_in_ui,True,False,food is removed
+variants,rice_stick_noodle__boiled_steamed,shown_in_ui,True,False,food is removed
+variants,scotch__as_is,shown_in_ui,True,False,food is removed
+variants,semisweet_baking_chocolate__as_is,shown_in_ui,True,False,food is removed
+variants,semolina_flour__as_is,shown_in_ui,True,False,food is removed
+variants,serrano_chili__dried,shown_in_ui,True,False,food is removed
+variants,serrano_chili__smoked,shown_in_ui,True,False,food is removed
+variants,serrano_pepper__dried,shown_in_ui,True,False,food is removed
+variants,serrano_pepper__toasted,shown_in_ui,True,False,food is removed
+variants,sherry_wine__as_is,shown_in_ui,True,False,food is removed
+variants,sherry_wine_vinegar__as_is,shown_in_ui,True,False,food is removed
+variants,shiso_leaf__dried,shown_in_ui,True,False,food is removed
+variants,sirloin_steak__braised_stewed,shown_in_ui,True,False,food is removed
+variants,sirloin_steak__fried_seared,shown_in_ui,True,False,food is removed
+variants,sirloin_steak__roasted_charred,shown_in_ui,True,False,food is removed
+variants,soba_noodle__boiled_steamed,shown_in_ui,True,False,food is removed
+variants,sourdough__as_is,shown_in_ui,True,False,food is removed
+variants,sourdough__toasted,shown_in_ui,True,False,food is removed
+variants,sweet_marjoram__dried,shown_in_ui,True,False,food is removed
+variants,swiss_chard__raw,shown_in_ui,True,False,food is removed
+variants,swiss_chard__roasted_charred,shown_in_ui,True,False,food is removed
+variants,swiss_chard__sauteed_caramelized,shown_in_ui,True,False,food is removed
+variants,tahini_paste__as_is,shown_in_ui,True,False,food is removed
+variants,tapioca_starch__as_is,shown_in_ui,True,False,food is removed
+variants,tomato_ketchup__as_is,shown_in_ui,True,False,food is removed
+variants,tomatoes_with_juice__as_is,shown_in_ui,True,False,food is removed
+variants,turkish_bay_leaf__dried,shown_in_ui,True,False,food is removed
+variants,weinbrand_brandy__as_is,shown_in_ui,True,False,food is removed
+variants,wheat_linguine__as_is,shown_in_ui,True,False,food is removed
+variants,wheat_pastry_flour__as_is,shown_in_ui,True,False,food is removed
+variants,wheat_pita_bread__as_is,shown_in_ui,True,False,food is removed
+variants,wheat_pita_bread__toasted,shown_in_ui,True,False,food is removed
+variants,white_distilled_vinegar__as_is,shown_in_ui,True,False,food is removed
+variants,won_ton_wrapper__as_is,shown_in_ui,True,False,food is removed
+variants,yellow_wax_bean__boiled_steamed,shown_in_ui,True,False,food is removed
+pair_labels,dessert_wine__as_is,real_world_uses,"Dessert wine is classically paired with fresh or lightly cooked berries in French and Italian traditions (e.g., Sauternes with berries, vin santo with fruit), and caramelized blackberries are commonly served with sweet wine reductions or as a compote alongside dessert wines. The specific combination of caramelized blackberry and dessert wine appears in home cooking and restaurant desserts, though ","Dessert wine is classically paired with fresh or lightly cooked berries in French and Italian traditions (e.g., Sauternes with berries, vin santo with fruit), and caramelized blackberries are commonly served with sweet wine reductions or as a compote alongside dessert wines. The specific combination of caramelized blackberry and dessert wine appears in home cooking and restaurant desserts, though",whitespace/unicode normalised
+recipe_pairings_by_food,*,rows,105408,76350,"dup foods merged into kept id (counts summed, scores max), rows touching removed foods dropped, ids ordered a<b, '-' separators"

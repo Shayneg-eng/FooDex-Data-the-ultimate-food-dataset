@@ -1,0 +1,163 @@
+group,tag,group_always_filled,group_note
+diet,vegan,True,
+diet,vegetarian,True,
+diet,pescatarian,True,
+diet,plant-based,True,
+diet,animal-product,True,
+diet,meat,True,
+diet,red-meat,True,
+diet,poultry,True,
+diet,pork,True,
+diet,fish,True,
+diet,shellfish,True,
+diet,dairy,True,
+diet,egg,True,
+diet,gluten-free,True,
+allergens,contains-gluten,False,
+allergens,contains-peanut,False,
+allergens,contains-tree-nut,False,
+allergens,contains-soy,False,
+allergens,contains-sesame,False,
+allergens,contains-alcohol,False,
+micronutrients,high-iron,False,only if clearly a notable source
+micronutrients,high-calcium,False,only if clearly a notable source
+micronutrients,high-vitamin-c,False,only if clearly a notable source
+micronutrients,high-potassium,False,only if clearly a notable source
+micronutrients,high-omega-3,False,only if clearly a notable source
+taste_extra,astringent,False,
+taste_extra,cooling,False,
+taste_extra,numbing,False,
+flavor_extra,nutty,False,
+flavor_extra,meaty,False,
+flavor_extra,buttery,False,
+flavor_extra,grassy,False,
+flavor_extra,fermented-funky,False,
+flavor_extra,vanilla-like,False,
+flavor_extra,anise-licorice,False,
+flavor_extra,minty,False,
+flavor_extra,sulfurous,False,
+flavor_extra,musky,False,
+flavor_extra,tropical,False,
+texture,crunchy,False,"empty for spices, extracts, liquids with no real texture"
+texture,crisp,False,"empty for spices, extracts, liquids with no real texture"
+texture,creamy,False,"empty for spices, extracts, liquids with no real texture"
+texture,chewy,False,"empty for spices, extracts, liquids with no real texture"
+texture,tender,False,"empty for spices, extracts, liquids with no real texture"
+texture,juicy,False,"empty for spices, extracts, liquids with no real texture"
+texture,fibrous,False,"empty for spices, extracts, liquids with no real texture"
+texture,flaky,False,"empty for spices, extracts, liquids with no real texture"
+texture,silky,False,"empty for spices, extracts, liquids with no real texture"
+texture,gelatinous,False,"empty for spices, extracts, liquids with no real texture"
+texture,sticky,False,"empty for spices, extracts, liquids with no real texture"
+texture,fluffy,False,"empty for spices, extracts, liquids with no real texture"
+texture,crumbly,False,"empty for spices, extracts, liquids with no real texture"
+texture,gritty,False,"empty for spices, extracts, liquids with no real texture"
+texture,dense,False,"empty for spices, extracts, liquids with no real texture"
+texture,watery,False,"empty for spices, extracts, liquids with no real texture"
+texture,brittle,False,"empty for spices, extracts, liquids with no real texture"
+texture,mucilaginous,False,"empty for spices, extracts, liquids with no real texture"
+color,red,False,
+color,orange,False,
+color,yellow,False,
+color,green,False,
+color,purple,False,
+color,white,False,
+color,brown,False,
+color,black,False,
+color,pink,False,
+color,multicolor,False,
+form_processing,whole-food,True,
+form_processing,minimally-processed,True,
+form_processing,processed,True,
+form_processing,ultra-processed,True,
+form_processing,fermented,True,
+form_processing,aged,True,
+form_processing,cured,True,
+form_processing,canned,True,
+form_processing,frozen,True,
+form_processing,edible-raw,True,
+form_processing,must-cook,True,
+form_processing,powder,True,
+form_processing,liquid,True,
+form_processing,paste,True,
+form_processing,packaged,True,
+form_processing,brand-name,True,
+food_group_fine,citrus,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,berry,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,stone-fruit,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,tropical-fruit,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,leafy-green,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,root-vegetable,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,allium,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,cruciferous,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,legume,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,nut,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,seed,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,seaweed,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,herb,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,spice,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,cheese,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,bread,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,pasta-noodle,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,flour,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,cereal,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,dessert,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,candy,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,baked-good,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,snack,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,alcohol,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,plant-milk,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,stock-soup,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,charcuterie,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+food_group_fine,offal,False,fine sub-groups only. Broad category already exists in culinary_category. Spices and herbs: use 'spice' or 'herb' and leave the rest empty.
+recipe_role_extra,side,False,
+recipe_role_extra,garnish,False,
+recipe_role_extra,topping,False,
+recipe_role_extra,filling,False,
+recipe_role_extra,thickener,False,
+recipe_role_extra,binder,False,
+recipe_role_extra,leavening,False,
+recipe_role_extra,aromatic-base,False,
+recipe_role_extra,marinade-friendly,False,
+recipe_role_extra,dipping,False,
+recipe_role_extra,flavor-booster,False,
+recipe_role_extra,pantry-staple,False,
+meal,breakfast,False,"EMPTY for spices, herbs, oils, condiments, sweeteners, seasonings and any food not tied to a meal or course."
+meal,lunch-dinner,False,"EMPTY for spices, herbs, oils, condiments, sweeteners, seasonings and any food not tied to a meal or course."
+meal,appetizer,False,"EMPTY for spices, herbs, oils, condiments, sweeteners, seasonings and any food not tied to a meal or course."
+meal,side-dish,False,"EMPTY for spices, herbs, oils, condiments, sweeteners, seasonings and any food not tied to a meal or course."
+meal,salad,False,"EMPTY for spices, herbs, oils, condiments, sweeteners, seasonings and any food not tied to a meal or course."
+meal,soup-stew,False,"EMPTY for spices, herbs, oils, condiments, sweeteners, seasonings and any food not tied to a meal or course."
+meal,sandwich,False,"EMPTY for spices, herbs, oils, condiments, sweeteners, seasonings and any food not tied to a meal or course."
+meal,dessert-course,False,"EMPTY for spices, herbs, oils, condiments, sweeteners, seasonings and any food not tied to a meal or course."
+meal,snack-time,False,"EMPTY for spices, herbs, oils, condiments, sweeteners, seasonings and any food not tied to a meal or course."
+meal,drink,False,"EMPTY for spices, herbs, oils, condiments, sweeteners, seasonings and any food not tied to a meal or course."
+meal,baking,False,"EMPTY for spices, herbs, oils, condiments, sweeteners, seasonings and any food not tied to a meal or course."
+season_storage,spring,False,season tags only for fresh produce and similar. Empty for shelf-stable products.
+season_storage,summer,False,season tags only for fresh produce and similar. Empty for shelf-stable products.
+season_storage,fall,False,season tags only for fresh produce and similar. Empty for shelf-stable products.
+season_storage,winter,False,season tags only for fresh produce and similar. Empty for shelf-stable products.
+season_storage,year-round,False,season tags only for fresh produce and similar. Empty for shelf-stable products.
+season_storage,perishable,False,season tags only for fresh produce and similar. Empty for shelf-stable products.
+season_storage,shelf-stable,False,season tags only for fresh produce and similar. Empty for shelf-stable products.
+season_storage,long-shelf-life,False,season tags only for fresh produce and similar. Empty for shelf-stable products.
+season_storage,needs-refrigeration,False,season tags only for fresh produce and similar. Empty for shelf-stable products.
+season_storage,freezable,False,season tags only for fresh produce and similar. Empty for shelf-stable products.
+season_storage,needs-ripening,False,season tags only for fresh produce and similar. Empty for shelf-stable products.
+season_storage,tropical-climate,False,season tags only for fresh produce and similar. Empty for shelf-stable products.
+season_storage,temperate-climate,False,season tags only for fresh produce and similar. Empty for shelf-stable products.
+context,comfort-food,False,
+context,street-food,False,
+context,festive-holiday,False,
+context,everyday,False,
+context,gourmet,False,
+context,budget-friendly,False,
+context,regional-specialty,False,
+context,heritage-staple,False,
+context,wild-or-foraged,False,
+context,trendy,False,
+safety,toxic-if-raw,False,rare. Only when true.
+safety,needs-cooking-for-safety,False,rare. Only when true.
+safety,common-allergen,False,rare. Only when true.
+safety,high-histamine,False,rare. Only when true.
+safety,choking-hazard,False,rare. Only when true.
