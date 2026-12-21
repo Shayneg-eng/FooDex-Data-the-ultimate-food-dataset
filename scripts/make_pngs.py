@@ -146,6 +146,19 @@ def reading_guide(fig, W, H, l=0.7, b=0.9):
     ov.text(l + 2.75, b + 0.2, "labelled", fontsize=8.8, color=MUTE, ha="center", va="top")
 
 
+
+def terrain(ax, X, Y):
+    """Soft density 'land' under the dots: where foods are crowded the ground is darker, so islands and continents read at a glance."""
+    from scipy.ndimage import gaussian_filter
+    sx = (X.max() - X.min()); sy = (Y.max() - Y.min())
+    g = 240
+    H_, xe, ye = np.histogram2d(X, Y, bins=g, range=[[X.min() - sx * .06, X.max() + sx * .06], [Y.min() - sy * .06, Y.max() + sy * .06]])
+    Z = gaussian_filter(H_.T, g / 55)
+    xc = (xe[:-1] + xe[1:]) / 2; yc = (ye[:-1] + ye[1:]) / 2
+    lv = np.linspace(Z.max() * 0.06, Z.max(), 6)
+    ax.contourf(xc, yc, Z, levels=lv, colors=["#f0e8d6", "#ebe1cb", "#e6dac0", "#e1d3b6", "#dccdae"], extend="max", zorder=0)
+    ax.contour(xc, yc, Z, levels=lv[:1], colors=["#cdbf9f"], linewidths=0.8, zorder=1)
+
 def pairing_map(k, name, title, take, sub, cat_keep, n_food, guide_l=0.7):
     W, H = 14.5, 15.6
     X, Y = coords(k)
@@ -155,23 +168,12 @@ def pairing_map(k, name, title, take, sub, cat_keep, n_food, guide_l=0.7):
     mx = (X.max() - X.min()) * 0.035; my = (Y.max() - Y.min()) * 0.035
     ax.set_xlim(X.min() - mx, X.max() + mx); ax.set_ylim(Y.max() + my, Y.min() - my)
     ax.set_aspect("equal", adjustable="datalim")
+    terrain(ax, X, Y)
     o = np.argsort(rc)
     ax.scatter(X[o], Y[o], s=dot_size(rc[o]), c=ss[o], cmap=SS, vmin=-1, vmax=1, alpha=0.92, linewidths=0.4, edgecolors=PAPER, zorder=2)
     ax.apply_aspect()
     items = []
-    P = np.c_[X, Y]
-    nn = np.argsort(np.linalg.norm(P[:, None] - P[None], axis=2), axis=1)[:, 1:16]
-    for c in cat_keep:
-        m = cats == c
-        pur = np.array([(cats[nn[i]] == c).mean() for i in range(len(cats))])
-        idx = np.where(m)[0]; top = idx[np.argmax(pur[idx])]
-        if pur[top] < 0.6:      # no clean cluster: a group title would mislead, so label examples instead
-            continue
-        near = np.argsort(np.linalg.norm(P - P[top], axis=1))[:25]
-        near = near[m[near]]
-        items.append(dict(x=np.median(X[near]), y=np.median(Y[near]), text=cap(c).upper(), fs=14.5, fw="bold", color=INK, center=True,
-                          radii=(0, 40, 85, 140, 200), halo=HALO_BIG))
-    ncat = len(items)
+    ncat = 0
     # examples: the best-known few from every group first, so each region of the map has named foods, then the rest by fame
     pool = []
     for c in sorted(set(cats), key=lambda c: -(cats == c).sum()):
@@ -189,11 +191,11 @@ def pairing_map(k, name, title, take, sub, cat_keep, n_food, guide_l=0.7):
 CATS1 = ["fruit", "beverage_alcohol", "dairy_egg", "meat_poultry", "seafood", "vegetable", "herb_spice", "grain_pasta_bread"]
 pairing_map(1, "01_pairing_map.png", "Foods that go well together sit close",
             "Sweet and savory foods settle into separate continents, and seafood sits on an island of its own.",
-            "A map of all 2,501 foods built only from how well they pair with each other (UMAP on 3.1 million pair scores).\nCloser dots are better partners. Nothing about colour or food group was given to the map.",
+            "A map of all 2,501 foods built only from how well they pair with each other (UMAP on 3.1 million pair scores). Closer dots are better partners.\nNothing about colour or food group was given to the map. Darker ground means more foods packed together.",
             CATS1, 55)
 pairing_map(2, "02_pairing_map_habits.png", "Foods with the same pairing habits sit close",
             "Laid out by who they pair with, grains, meat, seafood and fruit each pull into a clean cluster of their own.",
-            "The same 2,501 foods, placed by how similar their whole pairing profile is rather than by whether two foods pair with each other.\nThe big savory pantry in the upper right is where vegetables, herbs, spices and sauces all mix.",
+            "The same 2,501 foods, placed by how similar their whole pairing profile is rather than by whether two foods pair with each other.\nFoods that behave alike land together. Charts 09 and 10 zoom in on the neighbourhoods around familiar foods.",
             ["seafood", "fruit", "meat_poultry", "grain_pasta_bread", "dairy_egg", "vegetable"], 50, guide_l=10.4)
 
 # ------------------------------------------------------------------ 3: food groups on the map
@@ -385,3 +387,46 @@ for key, ttl, col, xl, left, w, tx in panels:
                 fontsize=9.6, color=INK if big else MUTE, fontweight="bold" if big else "regular", zorder=6)
     fig.text(tx / W, (1.0 + 6.9 + 0.5) / H, ttl, fontproperties=title_fp(15), va="bottom")
 save(fig, "08_recipes_vs_model.png")
+
+# ------------------------------------------------------------------ 9 + 10: neighbourhoods
+def neighbourhoods(k, name, title, take, sub, anchors, ncol=4, nn_n=12, note=None):
+    X, Y = coords(k); P = np.c_[X, Y]
+    names = [f["n"] for f in F]
+    nrow = (len(anchors) + ncol - 1) // ncol
+    pw, ph, gx, gy = 3.75, 3.45, 0.28, 0.9
+    W = ncol * pw + (ncol - 1) * gx + 1.1
+    H = HDR + 1.0 + nrow * (ph + gy) + 0.55
+    fig = new_fig(W, H, title, take, sub)
+    x0 = (W - (ncol * pw + (ncol - 1) * gx)) / 2
+    for n_, an in enumerate(anchors):
+        i = names.index(an)
+        d = np.linalg.norm(P - P[i], axis=1); nb = np.argsort(d)[1:nn_n + 1]
+        col, row = n_ % ncol, n_ // ncol
+        l = x0 + col * (pw + gx); b = H - HDR - 1.0 - (row + 1) * ph - row * gy
+        ax = ax_in(fig, W, H, l, b, pw, ph); ax.axis("off")
+        r = d[nb[-1]] * 1.28
+        ax.set_xlim(P[i, 0] - r, P[i, 0] + r); ax.set_ylim(P[i, 1] + r, P[i, 1] - r); ax.set_aspect("equal", adjustable="datalim")
+        ax.scatter(X, Y, s=8, c=DOT_OFF, linewidths=0, zorder=1)
+        ax.add_patch(plt.Circle(P[i], d[nb[-1]] * 1.06, fill=True, fc="#efe6d2", ec="#cdbf9f", lw=0.9, ls=(0, (3, 3)), zorder=0))
+        ax.scatter(X[nb], Y[nb], s=58, c=ss[nb], cmap=SS, vmin=-1, vmax=1, edgecolors=PAPER, linewidths=0.8, zorder=4)
+        ax.scatter([P[i, 0]], [P[i, 1]], s=120, c=[ss[i]], cmap=SS, vmin=-1, vmax=1, edgecolors=INK, linewidths=1.8, zorder=6)
+        items = [dict(x=P[i, 0], y=P[i, 1], text=an, fs=11.2, fw="bold", color=INK, radii=(9, 18, 30, 48, 70), halo=HALO_BIG)]
+        for j in nb:
+            items.append(dict(x=X[j], y=Y[j], text=names[j], fs=9.2, fw="medium", color="#2b251d", radii=(7, 14, 24, 38, 56, 80)))
+        place_labels(fig, ax, items, cap_n=len(items))
+        same = (cats[nb] == cats[i]).sum()
+        fig.text(l / W, (b + ph + 0.52) / H, an, fontproperties=title_fp(14), va="bottom", ha="left")
+        fig.text(l / W, (b + ph + 0.47) / H, (f"{same} of its {nn_n} closest are {cap(cats[i]).lower()}" if note is None else note(i, nb, same)),
+                 fontsize=9, color=MUTE, va="top", ha="left")
+    save(fig, name)
+
+
+neighbourhoods(2, "09_look_alikes_sit_together.png", "Look-alikes sit together",
+               "Zoom in on any food and its closest neighbours are the foods you would swap for it.",
+               "Each panel is a close-up of the habits map around one food: its 12 closest neighbours are labelled, the dashed ring marks the neighbourhood.\nAcross all foods, 56% of a food's 15 nearest neighbours share its food group. Chance would be 9%.",
+               ["Strawberry", "Salmon", "Beef", "Cheddar Cheese", "Rice", "Lemon", "Chocolate", "Soy Sauce"])
+neighbourhoods(1, "10_partners_sit_together.png", "Partners sit together",
+               "On the partner map, a food's neighbours are the foods that pair best with it.",
+               "Same close-up idea, on the first map. Here close does not mean alike, it means a good pairing: wine lands by the roast, lamb by its spices,\nvanilla by the chocolate. Nothing here was fed in by hand, it all falls out of the 3.1 million pair scores.",
+               ["Red Wine", "Lamb", "Peanut Butter", "Honey", "Cumin", "Vanilla", "Strawberry", "Shrimp"],
+               note=lambda i, nb, same: "its 12 closest foods on the map")

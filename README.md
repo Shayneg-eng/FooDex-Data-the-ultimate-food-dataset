@@ -93,6 +93,8 @@ Made from this dataset by `scripts/make_pngs.py`. Each picture shows all 2,501 f
 | [What makes a pair work](images/06_what_makes_a_pair.png) | Which flavor features drive a good pairing |
 | [Friendly vs picky foods](images/07_friendly_vs_picky.png) | Which foods go with everything and which clash with half the pantry |
 | [Recipes vs the model](images/08_recipes_vs_model.png) | Where what people cook and what the score says disagree |
+| [Look-alikes sit together](images/09_look_alikes_sit_together.png) | Close-ups of the habits map: a food's nearest neighbours are the foods you would swap for it |
+| [Partners sit together](images/10_partners_sit_together.png) | Close-ups of the partner map: a food's nearest neighbours are the foods that pair best with it |
 
 ## Read this before you trust it
 - Most profiles and labels were produced by language models (DeepSeek) with USDA, FlavorDB and Wikidata snippets as context, calibrated on hand-made examples. A person has not checked every one. One profile (`oleo__as_is`) was written by hand because the model could not place the word.
