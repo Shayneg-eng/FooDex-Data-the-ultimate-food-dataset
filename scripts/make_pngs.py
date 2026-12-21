@@ -159,12 +159,24 @@ def pairing_map(k, name, title, take, sub, cat_keep, n_food, guide_l=0.7):
     ax.scatter(X[o], Y[o], s=dot_size(rc[o]), c=ss[o], cmap=SS, vmin=-1, vmax=1, alpha=0.92, linewidths=0.4, edgecolors=PAPER, zorder=2)
     ax.apply_aspect()
     items = []
+    P = np.c_[X, Y]
+    nn = np.argsort(np.linalg.norm(P[:, None] - P[None], axis=2), axis=1)[:, 1:16]
     for c in cat_keep:
         m = cats == c
-        items.append(dict(x=np.median(X[m]), y=np.median(Y[m]), text=cap(c).upper(), fs=14.5, fw="bold", color=INK, center=True,
+        pur = np.array([(cats[nn[i]] == c).mean() for i in range(len(cats))])
+        idx = np.where(m)[0]; top = idx[np.argmax(pur[idx])]
+        if pur[top] < 0.6:      # no clean cluster: a group title would mislead, so label examples instead
+            continue
+        near = np.argsort(np.linalg.norm(P - P[top], axis=1))[:25]
+        near = near[m[near]]
+        items.append(dict(x=np.median(X[near]), y=np.median(Y[near]), text=cap(c).upper(), fs=14.5, fw="bold", color=INK, center=True,
                           radii=(0, 40, 85, 140, 200), halo=HALO_BIG))
     ncat = len(items)
-    pool = np.argsort(-rc)[:110]
+    # examples: the best-known few from every group first, so each region of the map has named foods, then the rest by fame
+    pool = []
+    for c in sorted(set(cats), key=lambda c: -(cats == c).sum()):
+        pool += [i for i in np.argsort(-rc) if cats[i] == c][:3]
+    pool += [i for i in np.argsort(-rc)[:160] if i not in pool]
     for i in pool:
         items.append(dict(x=X[i], y=Y[i], text=F[i]["n"], fs=9.6, fw="medium", color="#2b251d"))
     done = place_labels(fig, ax, items, cap_n=ncat + n_food)
@@ -178,11 +190,11 @@ CATS1 = ["fruit", "beverage_alcohol", "dairy_egg", "meat_poultry", "seafood", "v
 pairing_map(1, "01_pairing_map.png", "Foods that go well together sit close",
             "Sweet and savory foods settle into separate continents, and seafood sits on an island of its own.",
             "A map of all 2,501 foods built only from how well they pair with each other (UMAP on 3.1 million pair scores).\nCloser dots are better partners. Nothing about colour or food group was given to the map.",
-            CATS1, 30)
+            CATS1, 55)
 pairing_map(2, "02_pairing_map_habits.png", "Foods with the same pairing habits sit close",
             "Laid out by who they pair with, grains, meat, seafood and fruit each pull into a clean cluster of their own.",
             "The same 2,501 foods, placed by how similar their whole pairing profile is rather than by whether two foods pair with each other.\nThe big savory pantry in the upper right is where vegetables, herbs, spices and sauces all mix.",
-            ["seafood", "fruit", "meat_poultry", "grain_pasta_bread"], 28, guide_l=10.4)
+            ["seafood", "fruit", "meat_poultry", "grain_pasta_bread", "dairy_egg", "vegetable"], 50, guide_l=10.4)
 
 # ------------------------------------------------------------------ 3: food groups on the map
 X1, Y1 = coords(1)
