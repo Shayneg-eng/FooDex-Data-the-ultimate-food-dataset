@@ -9,7 +9,8 @@ FooDex Data tells you what is a food, what it tastes like in each prepared form 
 
 | file | rows | one row is |
 |---|---:|---|
-| `data/foods.csv` | 2,878 (2,502 active) | one base food: names, category, origin, cuisines, descriptions, tags, macros per 100 g |
+| `data/foods.csv` | 2,878 (2,502 active) | one base food: names, category, origin, cuisines, tags, macros per 100 g |
+| `data/blurbs.csv` | one per food | short and long descriptions (Wikipedia text under CC BY-SA 4.0, see below) |
 | `data/variants.csv` | 4,706 (4,417 profiled) | one prepared form of a food, with 17 sensory features, role and USDA lab values |
 | `data/pair_scores/pair_scores_part1..4.csv.gz` | 9,752,736 | one pair of profiled variants and its score (-1 to 1) |
 | `data/pair_labels.csv` | 24,761 | a pair that was scored directly (hand labels, model labels, tests), with the reason |
@@ -67,23 +68,23 @@ Active foods by category:
 | fungus | 30 |
 
 - `origin_region`: one of 19 regions, with a short reason in `origin_note`. `cuisines`: up to 2 of 35 cuisines.
-- `blurb_short` / `blurb_paragraph`: short descriptions. 2,059 come from Wikipedia (see `blurb_source_url` and `blurb_license`); 422 were written by a model and say so in `blurb_source_name`.
+- `data/blurbs.csv` (joins on `ingredient_id`): `blurb_short` / `blurb_paragraph`, the short descriptions. 2,059 come from Wikipedia (see `blurb_source_url` and `blurb_license`); 422 were written by a model and say so in `blurb_source_name`.
 - `tags_<group>`: 14 tag groups (see `tag_vocabulary.csv`). `nutrition_tags` and `derived_allergens` are computed from numbers and other tags. `tags_needs_review` marks 120 foods where the model runs disagreed or were unsure.
 - `clean_flags`: things the cleaning step noticed but did not guess at (for example `macros_blanked`: the source macros were impossible, so they were removed).
 
 ## The flavor profiles and scores
 - Each profiled variant has 17 features from 0 to 1 (`f_sweet`, `f_bitter`, `f_sour`, `f_salty`, `f_umami`, `f_heat`, `f_fat_rich`, `f_pungency_bite`, `f_intensity`, `f_earthy_woody`, `f_smoky_roasted`, `f_bright_citrus`, `f_floral_herbal`, `f_fruity_berry`, `f_creamy_dairy`, `f_marine_briny`, `f_sweet_spice_cocoa`), a `role`, a `culinary_domain` and a `savory_sweet` axis from -1 to 1. Cooking changes the numbers (roasted onion is sweeter and less pungent than raw).
-- `final_score` in `pair_scores`: pairs with a label keep that label (24,761 pairs, including 19,465 model-made labels and 4,012 hand-made ones). Every other pair is 0.7 x an XGBoost model trained on the labels (larger model, richer features, DeepSeek labels weighted by confidence) + 0.3 x a culinary-physics formula, plus a small recipe nudge. `physics_score` is the formula alone; `is_labeled` is 1 for labeled pairs.
+- `final_score` in `pair_scores`: pairs with a label keep that label (24,761 pairs, including 19,465 model-made labels and 4,012 hand-made ones). Every other pair is 0.7 x a model trained on the labels + 0.3 x a culinary-physics formula, plus a small recipe nudge. `physics_score` is the formula alone; `is_labeled` is 1 for labeled pairs.
 - Higher means they go better together. Treat scores as a good guide, not as a taste test.
 
 ## Read this before you trust it
 - Most profiles and labels were produced by language models (DeepSeek) with USDA, FlavorDB and Wikidata snippets as context, calibrated on hand-made examples. A person has not checked every one. One profile (`oleo__as_is`) was written by hand because the model could not place the word.
 - 120 foods are flagged `tags_needs_review`. Cuisines and origins for foods where the model runs disagreed were settled by a three-run majority vote.
 - 289 variants have no profile (odd prep states such as "dried" ginger ale) and therefore no pair scores.
-- Recipe statistics come from public recipe sites and are counts of co-occurrence, not recipes.
+- Recipe statistics come from public recipe sites and are counts of co-occurrence, not recipes. No recipe text is included.
 
 ## Cleaning history
 V1 was the raw build. This version merged 230 duplicate foods, removed 146 non-foods and generic words, fixed categories, names and descriptions, resolved unsure origins, removed foods with no flavor of their own, and gave 73 more foods profiles. Every change is in `changes/`.
 
 ## License and sources
-The repository's `LICENSE` is MIT. Descriptions copied from Wikipedia (`blurb_source_name` = Wikipedia) stay under CC BY-SA 4.0 and need attribution and share-alike. Other parts come from sources with their own terms. See `LICENSE_NOTICE.md` and `SOURCES.md`.
+See `LICENSE_NOTICE.md` and `SOURCES.md`. In short: this dataset is for **non-commercial use** (CC BY-NC-SA 4.0), because it builds on FooDB, which is non-commercial. Credit the sources listed in `SOURCES.md`. The descriptions in `data/blurbs.csv` are CC BY-SA 4.0 (they contain Wikipedia text).
