@@ -95,6 +95,8 @@ Made from this dataset by `scripts/make_pngs.py`. Each picture shows all 2,501 f
 | [Recipes vs the model](images/08_recipes_vs_model.png) | Where what people cook and what the score says disagree |
 | [Look-alikes sit together](images/09_look_alikes_sit_together.png) | Close-ups of the habits map: a food's nearest neighbours are the foods you would swap for it |
 | [Partners sit together](images/10_partners_sit_together.png) | Close-ups of the partner map: a food's nearest neighbours are the foods that pair best with it |
+| [Landscape of look-alikes](images/11_landscape_of_look_alikes.png) | Families of foods that pair alike, found from pairing habits alone (`scripts/make_landscape.py`) |
+| [Look-alikes share partners](images/12_same_partners.png) | Beef vs lamb, strawberry vs raspberry and more: two foods that pair alike get along with the same foods |
 
 ## Read this before you trust it
 - Most profiles and labels were produced by language models (DeepSeek) with USDA, FlavorDB and Wikidata snippets as context, calibrated on hand-made examples. A person has not checked every one. One profile (`oleo__as_is`) was written by hand because the model could not place the word.
