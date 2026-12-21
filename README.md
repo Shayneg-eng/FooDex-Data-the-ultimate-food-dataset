@@ -77,6 +77,23 @@ Active foods by category:
 - `final_score` in `pair_scores`: pairs with a label keep that label (24,761 pairs, including 19,465 model-made labels and 4,012 hand-made ones). Every other pair is 0.7 x a model trained on the labels + 0.3 x a culinary-physics formula, plus a small recipe nudge. `physics_score` is the formula alone; `is_labeled` is 1 for labeled pairs.
 - Higher means they go better together. Treat scores as a good guide, not as a taste test.
 
+## The data in pictures
+
+Made from this dataset by `scripts/make_pngs.py`. Each picture shows all 2,501 foods and their 3.1 million pair scores.
+
+![Pairing map: foods that go well together sit close](images/01_pairing_map.png)
+
+| Picture | What it shows |
+|---|---|
+| [Pairing map, partners close](images/01_pairing_map.png) | Foods laid out so natural partners sit near each other |
+| [Pairing map, same habits](images/02_pairing_map_habits.png) | Foods laid out by who they pair with, which separates clusters cleanly |
+| [Food groups on the map](images/03_food_groups_on_the_map.png) | Where each of the 15 food groups lives |
+| [Whole matrix](images/04_whole_matrix.png) | All 3.1 million pair scores in one sorted heatmap |
+| [Who pairs with whom](images/05_who_pairs_with_whom.png) | Average score between food groups and between cooking roles |
+| [What makes a pair work](images/06_what_makes_a_pair.png) | Which flavor features drive a good pairing |
+| [Friendly vs picky foods](images/07_friendly_vs_picky.png) | Which foods go with everything and which clash with half the pantry |
+| [Recipes vs the model](images/08_recipes_vs_model.png) | Where what people cook and what the score says disagree |
+
 ## Read this before you trust it
 - Most profiles and labels were produced by language models (DeepSeek) with USDA, FlavorDB and Wikidata snippets as context, calibrated on hand-made examples. A person has not checked every one. One profile (`oleo__as_is`) was written by hand because the model could not place the word.
 - 120 foods are flagged `tags_needs_review`. Cuisines and origins for foods where the model runs disagreed were settled by a three-run majority vote.
