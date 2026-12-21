@@ -1,6 +1,8 @@
 """FooDex Data: render the explorer charts as polished PNGs.
 Reads experiments/viz/viz_data.json (made by compute_viz.py), writes images/*.png.
-Usage: python make_pngs.py [viz_data.json] [out_dir]"""
+Usage: python make_pngs.py [viz_data.json] [out_dir]
+Fonts: Inter (body) and Fraunces (titles), both free (SIL OFL). If Fraunces is
+missing, titles fall back to DejaVu Serif."""
 import sys, json, base64, glob, os
 import numpy as np
 import matplotlib
@@ -8,246 +10,366 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib import font_manager as fm, patheffects as pe
 from matplotlib.colors import LinearSegmentedColormap
-from adjustText import adjust_text
+from matplotlib.patches import Rectangle
+from matplotlib.lines import Line2D
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else "viz_data.json"
 OUT = sys.argv[2] if len(sys.argv) > 2 else "images"
 os.makedirs(OUT, exist_ok=True)
 D = json.load(open(SRC))
 F = D["foods"]
+DPI = 150
+
 for p in glob.glob("/usr/share/fonts/opentype/inter/Inter-*.otf"):
     fm.fontManager.addfont(p)
+FR = next((c for c in (os.path.expanduser("~/fonts/FrauncesBold.ttf"), "FrauncesBold.ttf") if os.path.exists(c)), None)
 
-# ---- design tokens (validated default palette, light surface)
-INK, MUTE, GRID, BASE = "#191919", "#666666", "#e7e7e7", "#c2c2c2"
-BLUE, RED, ORANGE, AQUA, VIOLET = "#257de0", "#ec4647", "#f47230", "#00b894", "#6a4ce2"
-GOOD, BAD = "#257de0", "#ec4647"
-LIGHT = "#dcdcdc"
-DIV = LinearSegmentedColormap.from_list("div", [RED, "#f6a3a3", "#efefef", "#9dc8f7", BLUE])      # red low, gray mid, blue high
-SS = LinearSegmentedColormap.from_list("ss", [BLUE, "#9dc8f7", "#efefef", "#f6a3a3", RED])         # savory (blue) to sweet (red)
-SEQ = LinearSegmentedColormap.from_list("seq", ["#ffffff", "#cce3fd", "#6aabf1", "#257de0", "#0e3d7e"])
-plt.rcParams.update({"font.family": "Inter", "font.size": 11, "text.color": INK, "axes.edgecolor": BASE, "axes.labelcolor": MUTE,
-                     "xtick.color": MUTE, "ytick.color": MUTE, "figure.facecolor": "white", "axes.facecolor": "white", "savefig.facecolor": "white"})
+
+def title_fp(size):
+    return fm.FontProperties(fname=FR, size=size) if FR else fm.FontProperties(family="DejaVu Serif", weight="bold", size=size)
+
+
+# ------------------------------------------------------------------ design tokens
+PAPER, INK, MUTE, RULE = "#f6f0e4", "#1f1a14", "#6e6455", "#ddd2bd"
+DOT_OFF, LEAD = "#d6cbb4", "#8a7f6c"
+TEAL, PERSIM = "#14646e", "#d6471d"      # savory / sweet
+INDIGO, RASP = "#2f55a4", "#b8325f"      # good pair / clash
+MID = "#eee5d2"
+SS = LinearSegmentedColormap.from_list("ss", [TEAL, "#7fb3b2", MID, "#f1b48f", PERSIM])
+PAIR = LinearSegmentedColormap.from_list("pair", [RASP, "#e49bb0", MID, "#97aedb", INDIGO])
+plt.rcParams.update({"font.family": "Inter", "font.size": 11, "text.color": INK, "axes.edgecolor": RULE,
+                     "axes.labelcolor": MUTE, "xtick.color": MUTE, "ytick.color": MUTE, "figure.facecolor": PAPER,
+                     "axes.facecolor": PAPER, "savefig.facecolor": PAPER, "axes.linewidth": 0.9})
 REPO = "github.com/Shayneg-eng/FooDex-Data-the-ultimate-food-dataset"
 nice = lambda s: s.replace("_", " ").replace("-", " ")
 cap = lambda s: nice(s).capitalize()
-halo = [pe.withStroke(linewidth=3.2, foreground="white")]
+HALO = [pe.withStroke(linewidth=3.4, foreground=PAPER)]
+HALO_BIG = [pe.withStroke(linewidth=5.5, foreground=PAPER)]
+HDR = 2.2
 
 
-def frame(w, h, title, sub, top=0.88):
-    fig = plt.figure(figsize=(w, h), dpi=150)
-    fig.text(0.04, 0.955, title, fontsize=25, fontweight="bold", ha="left", va="top")
-    fig.text(0.04, 0.955 - 0.075 * (9 / h) * 0.9, sub, fontsize=12.5, color=MUTE, ha="left", va="top", linespacing=1.45)
-    fig.text(0.04, 0.022, f"FooDex Data  ·  2,501 foods, 3.1M food pairs  ·  {REPO}", fontsize=9, color="#9a9a9a", ha="left")
+def new_fig(W, H, title, take, sub):
+    fig = plt.figure(figsize=(W, H), dpi=DPI)
+    fig.text(0.55 / W, 1 - 0.42 / H, title, fontproperties=title_fp(33), va="top", ha="left", color=INK)
+    fig.text(0.55 / W, 1 - 1.12 / H, take, fontsize=14.2, fontweight="semibold", va="top", ha="left", color=INK)
+    fig.text(0.55 / W, 1 - 1.55 / H, sub, fontsize=11.3, va="top", ha="left", color=MUTE, linespacing=1.55)
+    fig.add_artist(Line2D([0.55 / W, 1 - 0.55 / W], [1 - (HDR - 0.02) / H] * 2, color=RULE, lw=1))
+    fig.text(0.55 / W, 0.32 / H, "FooDex Data", fontproperties=title_fp(11), color=INK, va="center")
+    fig.text(1.55 / W, 0.32 / H, f"{REPO}  ·  CC BY-NC-SA 4.0", fontsize=8.8, color=MUTE, va="center")
+    fig.text(1 - 0.55 / W, 0.32 / H, "2,501 foods  ·  3.1 million pair scores", fontsize=8.8, color=MUTE, va="center", ha="right")
     return fig
+
+
+def ax_in(fig, W, H, l, b, w, h, **kw):
+    return fig.add_axes([l / W, b / H, w / W, h / H], **kw)
 
 
 def save(fig, name):
     p = os.path.join(OUT, name)
-    fig.savefig(p, dpi=150)
+    fig.savefig(p, dpi=DPI)
     plt.close(fig)
     print("wrote", p, os.path.getsize(p) // 1024, "KB")
 
 
-def legend_bar(fig, rect, cmap, left, right, ticks=None):
-    ax = fig.add_axes(rect)
-    ax.imshow(np.linspace(0, 1, 256)[None, :], aspect="auto", cmap=cmap)
-    ax.set_yticks([]); ax.set_xticks([])
-    for s in ax.spines.values(): s.set_visible(False)
-    ax.text(-0.02, 0.5, left, transform=ax.transAxes, ha="right", va="center", fontsize=10.5, color=MUTE)
-    ax.text(1.02, 0.5, right, transform=ax.transAxes, ha="left", va="center", fontsize=10.5, color=MUTE)
+def gradient_bar(fig, W, H, l, b, w, h, cmap, left, right):
+    a = ax_in(fig, W, H, l, b, w, h)
+    a.imshow(np.linspace(0, 1, 256)[None, :], aspect="auto", cmap=cmap)
+    a.set_xticks([]); a.set_yticks([])
+    for s in a.spines.values(): s.set_visible(False)
+    a.text(0, -0.55, left, transform=a.transAxes, ha="left", va="top", fontsize=9.5, color=MUTE)
+    a.text(1, -0.55, right, transform=a.transAxes, ha="right", va="top", fontsize=9.5, color=MUTE)
 
 
-# ---------------------------------------------------------------- 1+2: the pairing map
+# ------------------------------------------------------------------ collision-free label placement
+def place_labels(fig, ax, items, cap_n=None, radii=(8, 18, 32, 52, 80, 115), pad=3):
+    """Greedy, highest priority first: try rings of positions around each dot and keep the first that overlaps
+    no earlier label, no labelled dot, and stays inside the axes. Items with no room are skipped.
+    Returns the indices of the items that were placed."""
+    fig.canvas.draw()
+    r = fig.canvas.get_renderer()
+    axbb = ax.get_window_extent(r)
+    X0, Y0, X1, Y1 = axbb.x0 + 4, axbb.y0 + 4, axbb.x1 - 4, axbb.y1 - 4
+    pts = [ax.transData.transform((it["x"], it["y"])) for it in items]
+    placed = [(px - 6, py - 6, px + 6, py + 6) for px, py in pts]
+
+    def hit(a, b):
+        return not (a[2] + pad < b[0] or a[0] - pad > b[2] or a[3] + pad < b[1] or a[1] - pad > b[3])
+
+    done = []
+    for i, it in enumerate(items):
+        if cap_n and len(done) >= cap_n: break
+        kw = dict(fontsize=it.get("fs", 9.4), fontweight=it.get("fw", "medium"), color=it.get("color", INK))
+        t = fig.text(0, 0, it["text"], **kw); bb = t.get_window_extent(r); t.remove()
+        w, h = bb.width + 2, bb.height
+        px, py = pts[i]
+        cands = [(0, 0, "center", "center")] if it.get("center") else []
+        for rad in (it.get("radii") or radii):
+            for ang in (0, 180, 45, 135, 315, 225, 90, 270):
+                c, s_ = np.cos(np.radians(ang)), np.sin(np.radians(ang))
+                ha = "left" if c > 0.3 else "right" if c < -0.3 else "center"
+                va = "bottom" if s_ > 0.3 else "top" if s_ < -0.3 else "center"
+                cands.append((rad * c, rad * s_, ha, va))
+        for dx, dy, ha, va in cands:
+            x0 = px + dx - (0 if ha == "left" else w if ha == "right" else w / 2)
+            y0 = py + dy - (0 if va == "bottom" else h if va == "top" else h / 2)
+            rect = (x0, y0, x0 + w, y0 + h)
+            if rect[0] < X0 or rect[2] > X1 or rect[1] < Y0 or rect[3] > Y1: continue
+            if any(hit(rect, p) for j, p in enumerate(placed) if j != i): continue
+            placed.append(rect)
+            rel = {"left": 0.0, "right": 1.0, "center": 0.5}[ha], {"bottom": 0.0, "top": 1.0, "center": 0.5}[va]
+            arrow = dict(arrowstyle="-", color=LEAD, lw=0.7, shrinkA=1, shrinkB=3, relpos=rel) if np.hypot(dx, dy) >= 16 else None
+            ax.annotate(it["text"], xy=(it["x"], it["y"]), xytext=(dx, dy), textcoords="offset pixels", ha=ha, va=va,
+                        arrowprops=arrow, path_effects=it.get("halo", HALO), zorder=12, annotation_clip=False, **kw)
+            done.append(i)
+            break
+    return done
+
+
+# ------------------------------------------------------------------ 1 + 2: pairing maps
 ss = np.array([f["ss"] for f in F]); rc = np.array([f["rc"] for f in F]); cats = np.array([f["c"] for f in F])
+dot_size = lambda n: np.clip(5 + 3.2 * np.log1p(n), 5, 42)
 
 
 def coords(k):
     return np.array([f[f"x{k}"] for f in F]), np.array([f[f"y{k}"] for f in F])
 
 
-def pairing_map(k, name, title, sub, nlab=34, keep=None):
+def reading_guide(fig, W, H, l=0.7, b=0.9):
+    ov = fig.add_axes([0, 0, 1, 1]); ov.set_xlim(0, W); ov.set_ylim(0, H); ov.axis("off"); ov.patch.set_alpha(0)
+    ov.text(l, b + 3.0, "Reading the map", fontproperties=title_fp(15), va="bottom")
+    ov.text(l, b + 2.72, "Each dot is one food. Colour shows how\nsweet or savory it is, size how often it\nappears in recipes.", fontsize=9.5, color=MUTE, va="top", linespacing=1.5)
+    gradient_bar(fig, W, H, l, b + 1.25, 3.1, 0.2, SS, "savory", "sweet")
+    for x, n, lab in zip((l + 0.25, l + 0.9, l + 1.8), (2, 60, 1500), ("rare", "common", "in thousands")):
+        ov.scatter([x], [b + 0.55], s=dot_size(n), color="#9a8f7a", edgecolors=PAPER, linewidths=0.4)
+        ov.text(x, b + 0.2, lab, fontsize=8.8, color=MUTE, ha="center", va="top")
+    ov.scatter([l + 2.75], [b + 0.55], s=60, facecolor="none", edgecolors=INK, linewidths=1.0)
+    ov.text(l + 2.75, b + 0.2, "labelled", fontsize=8.8, color=MUTE, ha="center", va="top")
+
+
+def pairing_map(k, name, title, take, sub, cat_keep, n_food, guide_l=0.7):
+    W, H = 14.5, 15.6
     X, Y = coords(k)
-    fig = frame(16, 11.4, title, sub)
-    ax = fig.add_axes([0.03, 0.10, 0.94, 0.75]); ax.axis("off"); ax.invert_yaxis(); ax.set_aspect("equal", adjustable="datalim")
-    ax.margins(0.02)
-    s = np.clip(7 + 3.4 * np.log1p(rc), 7, 46)
-    ax.scatter(X, Y, s=s, c=ss, cmap=SS, vmin=-1, vmax=1, alpha=0.88, linewidths=0.35, edgecolors="white", zorder=2)
-    texts = []
-    cx, cy = [], []
-    for c in sorted(set(cats)):
+    fig = new_fig(W, H, title, take, sub)
+    ax = ax_in(fig, W, H, 0.45, 0.75, W - 0.9, H - HDR - 0.95)
+    ax.axis("off")
+    mx = (X.max() - X.min()) * 0.035; my = (Y.max() - Y.min()) * 0.035
+    ax.set_xlim(X.min() - mx, X.max() + mx); ax.set_ylim(Y.max() + my, Y.min() - my)
+    ax.set_aspect("equal", adjustable="datalim")
+    o = np.argsort(rc)
+    ax.scatter(X[o], Y[o], s=dot_size(rc[o]), c=ss[o], cmap=SS, vmin=-1, vmax=1, alpha=0.92, linewidths=0.4, edgecolors=PAPER, zorder=2)
+    ax.apply_aspect()
+    items = []
+    for c in cat_keep:
         m = cats == c
-        if m.sum() < 100 or (keep and c not in keep): continue
-        cx.append(np.median(X[m])); cy.append(np.median(Y[m]))
-        texts.append(ax.text(cx[-1], cy[-1], cap(c).upper(), fontsize=12, fontweight="bold", color="#111111", ha="center", va="center", path_effects=[pe.withStroke(linewidth=5, foreground="white")], zorder=6))
-    ncat = len(texts)
-    idx = np.argsort(-rc)[:nlab]
-    for i in idx:
-        texts.append(ax.text(X[i], Y[i], F[i]["n"], fontsize=8.6, color="#303030", path_effects=halo, zorder=4))
-    px = np.concatenate([cx, X[idx]]); py = np.concatenate([cy, Y[idx]])
-    adjust_text(texts, x=px, y=py, ax=ax, arrowprops=dict(arrowstyle="-", color="#9a9a9a", lw=0.5), expand=(1.3, 1.6), max_move=None, ensure_inside_axes=False)
-    legend_bar(fig, [0.40, 0.045, 0.2, 0.012], SS, "savory", "sweet")
-    fig.text(0.5, 0.075, "dot colour: how sweet or savory the food is   ·   dot size: how often it appears in recipes", fontsize=9.5, color=MUTE, ha="center")
+        items.append(dict(x=np.median(X[m]), y=np.median(Y[m]), text=cap(c).upper(), fs=14.5, fw="bold", color=INK, center=True,
+                          radii=(0, 40, 85, 140, 200), halo=HALO_BIG))
+    ncat = len(items)
+    pool = np.argsort(-rc)[:110]
+    for i in pool:
+        items.append(dict(x=X[i], y=Y[i], text=F[i]["n"], fs=9.6, fw="medium", color="#2b251d"))
+    done = place_labels(fig, ax, items, cap_n=ncat + n_food)
+    fx = [items[i]["x"] for i in done if i >= ncat]; fy = [items[i]["y"] for i in done if i >= ncat]
+    ax.scatter(fx, fy, s=70, facecolor="none", edgecolors=INK, linewidths=1.0, zorder=8)
+    reading_guide(fig, W, H, l=guide_l)
     save(fig, name)
 
 
+CATS1 = ["fruit", "beverage_alcohol", "dairy_egg", "meat_poultry", "seafood", "vegetable", "herb_spice", "grain_pasta_bread"]
 pairing_map(1, "01_pairing_map.png", "Foods that go well together sit close",
-            "Every dot is a food. The map is built only from how well foods pair (UMAP on 3.1 million pair scores), so neighbours are natural partners.\nSweet foods (red) and savory foods (blue) split into two continents, and seafood sits on its own island.")
+            "Sweet and savory foods settle into separate continents, and seafood sits on an island of its own.",
+            "A map of all 2,501 foods built only from how well they pair with each other (UMAP on 3.1 million pair scores).\nCloser dots are better partners. Nothing about colour or food group was given to the map.",
+            CATS1, 30)
 pairing_map(2, "02_pairing_map_habits.png", "Foods with the same pairing habits sit close",
-            "Same 2,501 foods, laid out by who they pair with rather than by whether they pair with each other, which gives cleaner clusters.", nlab=40, keep={"seafood", "fruit", "meat_poultry", "grain_pasta_bread"})
+            "Laid out by who they pair with, grains, meat, seafood and fruit each pull into a clean cluster of their own.",
+            "The same 2,501 foods, placed by how similar their whole pairing profile is rather than by whether two foods pair with each other.\nThe big savory pantry in the upper right is where vegetables, herbs, spices and sauces all mix.",
+            ["seafood", "fruit", "meat_poultry", "grain_pasta_bread"], 28, guide_l=10.4)
 
-# ---------------------------------------------------------------- 3: one panel per food group
-X, Y = coords(1)
+# ------------------------------------------------------------------ 3: food groups on the map
+X1, Y1 = coords(1)
 order = [c for c, _ in sorted(((c, (cats == c).sum()) for c in set(cats)), key=lambda t: -t[1])]
-fig = frame(16, 10.5, "Where each food group lives on the map",
-            "Each panel lights up one group. Meat, seafood and vegetables each hold their own territory; herbs, spices and condiments run through the middle.")
+W, H = 14.6, 12.9
+fig = new_fig(W, H, "Where each food group lives",
+              "Meat, seafood and fruit each hold their own ground. Herbs, spices and sauces run through the whole savory side.",
+              "Each panel is the pairing map with one food group lit up. Group size is under the name.")
+pw, ph, gx, gy = 2.5, 2.35, 0.27, 0.85
+x0 = (W - (5 * pw + 4 * gx)) / 2
+pad = (X1.max() - X1.min()) * 0.03
 for n, c in enumerate(order):
-    ax = fig.add_axes([0.03 + (n % 5) * 0.193, 0.58 - (n // 5) * 0.255 + 0.0, 0.18, 0.21]); ax.axis("off"); ax.invert_yaxis(); ax.set_aspect("equal", adjustable="datalim")
+    col, row = n % 5, n // 5
+    l = x0 + col * (pw + gx); b = H - HDR - 0.95 - (row + 1) * ph - row * gy
+    ax = ax_in(fig, W, H, l, b, pw, ph); ax.axis("off")
+    ax.set_xlim(X1.min() - pad, X1.max() + pad); ax.set_ylim(Y1.max() + pad, Y1.min() - pad); ax.set_aspect("equal", adjustable="datalim")
     m = cats == c
-    ax.scatter(X[~m], Y[~m], s=3, c="#e4e4e4", linewidths=0)
-    ax.scatter(X[m], Y[m], s=9, c=BLUE, alpha=0.9, linewidths=0)
-    ax.set_title(f"{cap(c)}", fontsize=11.5, fontweight="bold", loc="left", pad=3)
-    ax.text(0, 1.0, f"{m.sum()} foods", transform=ax.transAxes, fontsize=9, color=MUTE, va="top")
+    ax.scatter(X1[~m], Y1[~m], s=2.2, c=DOT_OFF, linewidths=0)
+    ax.scatter(X1[m], Y1[m], s=7.5, c=INDIGO, alpha=0.92, linewidths=0)
+    fig.text(l / W, (b + ph + 0.40) / H, cap(c), fontproperties=title_fp(13.5), va="bottom", ha="left")
+    fig.text(l / W, (b + ph + 0.37) / H, f"{m.sum()} foods", fontsize=9, color=MUTE, va="top", ha="left")
 save(fig, "03_food_groups_on_the_map.png")
 
-# ---------------------------------------------------------------- 4: the whole matrix
+# ------------------------------------------------------------------ 4: the whole matrix
 S = D["ser"]; img = np.frombuffer(base64.b64decode(S["img"]), np.uint8).reshape(S["k"], S["k"]).astype(float)
 val = img / 255 * 2 - 1
-order_idx = np.array(S["order"]); b = S["b"]
-blk_ss = np.array([ss[order_idx[i * b:(i + 1) * b]].mean() for i in range(S["k"])])
-blk_cat = [max(set(cats[order_idx[i * b:(i + 1) * b]]), key=list(cats[order_idx[i * b:(i + 1) * b]]).count) for i in range(S["k"])]
-fig = frame(13, 14.2, "All 3.1 million food pairs, in one picture",
-            "Foods are sorted so that similar foods sit next to each other. Red blocks are groups that clash (sweet foods against meat and seafood, for example); blue is a good match.\nThe strips on the edges show how sweet (red) or savory (blue) each food is.")
-AX0, AY0, AW = 0.16, 0.12, 0.78; AH = AW * 13 / 14.2
-ax = fig.add_axes([AX0, AY0, AW, AH]); ax.imshow(val, cmap=DIV, vmin=-0.6, vmax=0.6, interpolation="antialiased", aspect="auto"); ax.axis("off")
-sl = fig.add_axes([AX0 - 0.025, AY0, 0.015, AH]); sl.imshow(blk_ss[:, None], aspect="auto", cmap=SS, vmin=-1, vmax=1); sl.axis("off")
-st = fig.add_axes([AX0, AY0 + AH + 0.006, AW, 0.011]); st.imshow(blk_ss[None, :], aspect="auto", cmap=SS, vmin=-1, vmax=1); st.axis("off")
-runs = []
-i = 0
-while i < len(blk_cat):
+order_idx = np.array(S["order"]); b_ = S["b"]; K = S["k"]
+blk = [order_idx[i * b_:(i + 1) * b_] for i in range(K)]
+blk_ss = np.array([ss[ix].mean() for ix in blk])
+blk_cat = [max(set(cats[ix]), key=list(cats[ix]).count) for ix in blk]
+W, H = 14.2, 15.9
+fig = new_fig(W, H, "All 3.1 million pairs in one picture",
+              "Seafood against sweeteners, cocoa and fruit is the clearest clash. Nearly everything savory goes with everything savory.",
+              "Foods are sorted so similar foods sit together. Blue means a good pairing, raspberry a clash. The big raspberry blocks are sweet foods against seafood and meat.\nThe strips on the top and left edge show how sweet (orange) or savory (teal) each food is.")
+S_ = 11.4
+AX0, AY0 = 2.15, 1.5
+ax = ax_in(fig, W, H, AX0, AY0, S_, S_)
+ax.imshow(val, cmap=PAIR, vmin=-0.6, vmax=0.6, interpolation="antialiased", aspect="auto"); ax.axis("off")
+sl = ax_in(fig, W, H, AX0 - 0.3, AY0, 0.2, S_); sl.imshow(blk_ss[:, None], aspect="auto", cmap=SS, vmin=-1, vmax=1); sl.axis("off")
+st = ax_in(fig, W, H, AX0, AY0 + S_ + 0.1, S_, 0.2); st.imshow(blk_ss[None, :], aspect="auto", cmap=SS, vmin=-1, vmax=1); st.axis("off")
+
+
+def runs_of(cat):
+    out, i = [], 0
+    while i < K:
+        if blk_cat[i] == cat:
+            j = i
+            while j + 1 < K and blk_cat[j + 1] == cat: j += 1
+            out.append((i, j)); i = j + 1
+        else:
+            i += 1
+    return out
+
+
+best, runs, i = {}, [], 0
+while i < K:
     j = i
-    while j + 1 < len(blk_cat) and blk_cat[j + 1] == blk_cat[i]: j += 1
+    while j + 1 < K and blk_cat[j + 1] == blk_cat[i]: j += 1
     runs.append((j - i, i, j, blk_cat[i])); i = j + 1
-best = {}
-for r in runs:
-    if r[3] not in best or r[0] > best[r[3]][0]: best[r[3]] = r
+for r_ in runs:
+    if r_[3] not in best or r_[0] > best[r_[3]][0]: best[r_[3]] = r_
 for n_, i, j, c in best.values():
     if n_ >= 14:
-        y = AY0 + AH * (1 - ((i + j) / 2) / S["k"])
-        fig.text(AX0 - 0.032, y, cap(c), fontsize=10, fontweight="semibold", ha="right", va="center", color=INK)
-legend_bar(fig, [0.42, 0.065, 0.16, 0.01], DIV, "clash", "go well together")
+        y = AY0 + S_ * (1 - ((i + j + 1) / 2) / K)
+        fig.text((AX0 - 0.45) / W, y / H, cap(c), fontsize=10.5, fontweight="semibold", ha="right", va="center")
+        fig.add_artist(Line2D([(AX0 - 0.38) / W] * 2, [(AY0 + S_ * (1 - i / K) - 0.04) / H, (AY0 + S_ * (1 - (j + 1) / K) + 0.04) / H], color=LEAD, lw=1.2))
+gradient_bar(fig, W, H, AX0 + S_ / 2 - 1.6, 0.88, 3.2, 0.2, PAIR, "clash", "go well together")
 save(fig, "04_whole_matrix.png")
 
-# ---------------------------------------------------------------- 5: who pairs with whom (groups + roles)
-fig = frame(18, 9.6, "Who pairs with whom",
-            "Average pairing score between food groups (left) and between cooking roles (right). Seafood stands out: it clashes with every sweet group (sweeteners, fruit, cocoa, coffee and tea).")
+# ------------------------------------------------------------------ 5: who pairs with whom
+W, H = 17.2, 11.7
+fig = new_fig(W, H, "Who pairs with whom",
+              "Sweet groups like sweet groups. Seafood clashes with every one of them, worst of all with sweeteners (−0.42).",
+              "Average pairing score between food groups (left) and between cooking roles (right), sorted from most to least agreeable.")
 
 
 def heat(ax, d, title):
-    H = np.array(d["H"]); k = d["k"]; o = np.argsort(-np.nanmean(H, 1)); H = H[np.ix_(o, o)]; lab = [cap(k[i]) for i in o]
-    ax.imshow(H, cmap=DIV, vmin=-0.45, vmax=0.45)
-    ax.set_xticks(range(len(lab))); ax.set_yticks(range(len(lab)))
-    ax.set_xticklabels(lab, rotation=40, ha="right", fontsize=10); ax.set_yticklabels(lab, fontsize=10)
-    ax.xaxis.tick_top(); ax.xaxis.set_label_position("top"); ax.tick_params(length=0)
-    plt.setp(ax.get_xticklabels(), rotation=-40, ha="right", rotation_mode="anchor")
-    ax.xaxis.tick_bottom()
-    for sp in ax.spines.values(): sp.set_visible(False)
-    for (i, j), v in np.ndenumerate(H):
-        ax.text(j, i, f"{v:.2f}".replace("0.", ".").replace("-.", "−."), ha="center", va="center", fontsize=8.3, color="white" if abs(v) > 0.3 else "#303030")
-    ax.set_xticks(np.arange(-.5, len(lab)), minor=True); ax.set_yticks(np.arange(-.5, len(lab)), minor=True)
-    ax.grid(which="minor", color="white", lw=1.6); ax.tick_params(which="minor", length=0)
-    ax.set_title(title, loc="left", fontsize=13, fontweight="bold", pad=10)
+    Hm = np.array(d["H"]); k = d["k"]; o = np.argsort(-np.nanmean(Hm, 1)); Hm = Hm[np.ix_(o, o)]; lab = [cap(k[i]) for i in o]
+    ax.imshow(Hm, cmap=PAIR, vmin=-0.45, vmax=0.45)
+    n = len(lab)
+    ax.set_xticks(range(n)); ax.set_yticks(range(n))
+    ax.set_xticklabels(lab, fontsize=10); ax.set_yticklabels(lab, fontsize=10)
+    plt.setp(ax.get_xticklabels(), rotation=40, ha="right", rotation_mode="anchor")
+    ax.tick_params(length=0, pad=6)
+    for sp_ in ax.spines.values(): sp_.set_visible(False)
+    for (i, j), v in np.ndenumerate(Hm):
+        txt = f"{v:.2f}".replace("0.", ".").replace("-.", "−.")
+        ax.text(j, i, txt, ha="center", va="center", fontsize=8.2, color="white" if abs(v) > 0.3 else "#3a332a")
+    ax.set_xticks(np.arange(-.5, n), minor=True); ax.set_yticks(np.arange(-.5, n), minor=True)
+    ax.grid(which="minor", color=PAPER, lw=2.2); ax.tick_params(which="minor", length=0)
+    ax.set_title(title, loc="left", fontproperties=title_fp(15), pad=14)
 
 
-heat(fig.add_axes([0.095, 0.22, 0.43, 0.62]), D["cat"], "By food group")
-heat(fig.add_axes([0.62, 0.22, 0.36, 0.62]), D["rol"], "By cooking role")
-legend_bar(fig, [0.42, 0.07, 0.16, 0.012], DIV, "clash", "go well together")
+heat(ax_in(fig, W, H, 2.15, 2.3, 6.5, 6.5), D["cat"], "By food group")
+heat(ax_in(fig, W, H, 11.4, 3.6, 5.2, 5.2), D["rol"], "By cooking role")
+gradient_bar(fig, W, H, W / 2 - 1.6, 1.0, 3.2, 0.18, PAIR, "clash", "go well together")
 save(fig, "05_who_pairs_with_whom.png")
 
-# ---------------------------------------------------------------- 6: what makes a pair
+# ------------------------------------------------------------------ 6: what makes a pair
 fe = sorted(D["feat"], key=lambda e: e["sim"])
-fig = frame(17, 9.2, "What makes a pair work?",
-            "Like goes with like, above all in sweetness. Combined strength (middle) tells a different story: too much sweet, fruity or briny in both foods hurts,\nwhile earthy and umami richness helps. Bars are correlations with the pairing score across all 3.1 million pairs.")
+W, H = 16.6, 11.2
+fig = new_fig(W, H, "What makes a pair work?",
+              "Like goes with like: two foods that match in sweetness are far more likely to pair well (correlation +0.55).",
+              "Left and middle: correlation of each flavor feature with the pairing score across all 3.1 million pairs. Middle: when both foods are strong in it,\nthe score drops for sweet, fruity and briny and rises for earthy and umami. Right: the more different two flavor profiles are, the worse the pair.")
 
 
-def bars(ax, key, title, note):
-    v = [e[key] for e in fe]; y = np.arange(len(fe))
-    ax.barh(y, v, color=[BLUE if x >= 0 else RED for x in v], height=0.62)
-    ax.set_yticks(y); ax.set_yticklabels([cap(e["f"]) for e in fe], fontsize=10.5)
-    ax.axvline(0, color=BASE, lw=1); ax.grid(axis="x", color=GRID, lw=0.8); ax.set_axisbelow(True)
-    for s in ["top", "right", "left"]: ax.spines[s].set_visible(False)
-    ax.tick_params(length=0); ax.set_title(title, loc="left", fontsize=13, fontweight="bold", pad=36)
-    ax.text(0, 1.03, note, transform=ax.transAxes, fontsize=9.5, color=MUTE)
+def bars(ax, key, show_names, note):
+    v = np.array([e[key] for e in fe]); y = np.arange(len(fe))
+    ax.barh(y, v, color=[INDIGO if x >= 0 else RASP for x in v], height=0.58, zorder=3)
+    ax.set_yticks(y); ax.set_yticklabels([cap(e["f"]) for e in fe] if show_names else [], fontsize=10.5)
+    ax.axvline(0, color=INK, lw=1, zorder=4); ax.grid(axis="x", color=RULE, lw=0.7, zorder=0); ax.set_axisbelow(True)
+    for s_ in ["top", "right", "left"]: ax.spines[s_].set_visible(False)
+    ax.tick_params(length=0)
     for yy, x in zip(y, v):
-        ax.text(x + (0.012 if x >= 0 else -0.012), yy, f"{x:+.2f}".replace("-", "−"), va="center", ha="left" if x >= 0 else "right", fontsize=9, color=MUTE)
+        if abs(x) < 0.005: continue
+        ax.text(x + (0.014 if x >= 0 else -0.014), yy, f"{x:+.2f}".replace("-", "−"), va="center", ha="left" if x >= 0 else "right", fontsize=9, color=MUTE, zorder=5)
+    ax.text(0, 1.035, note, transform=ax.transAxes, fontsize=10, color=MUTE, va="bottom")
 
 
-axa = fig.add_axes([0.10, 0.10, 0.22, 0.64]); axa.set_xlim(-0.2, 0.68); bars(axa, "sim", "Being alike helps", "alike in this feature → higher score")
-axb = fig.add_axes([0.40, 0.10, 0.18, 0.64]); axb.set_xlim(-0.42, 0.34); bars(axb, "sum", "Having more of it", "both foods strong in it: score up or down")
-axb.set_yticklabels([])
+TOP = 1.1 + 6.2 + 0.5
+axa = ax_in(fig, W, H, 2.15, 1.1, 4.3, 6.2); axa.set_xlim(-0.2, 0.7); bars(axa, "sim", True, "Alike in this feature: higher score")
+axb = ax_in(fig, W, H, 7.5, 1.1, 3.5, 6.2); axb.set_xlim(-0.42, 0.36); bars(axb, "sum", False, "Both strong in it: up or down")
+fig.text(0.55 / W, TOP / H, "Being alike helps", fontproperties=title_fp(15), va="bottom")
+fig.text(7.5 / W, TOP / H, "Having more of it", fontproperties=title_fp(15), va="bottom")
+fig.text(12.35 / W, TOP / H, "Different means worse", fontproperties=title_fp(15), va="bottom")
 d = D["dist"]; dd = [p["d"] for p in d]
-axc = fig.add_axes([0.67, 0.10, 0.30, 0.64])
-axc.fill_between(dd, [p["q10"] for p in d], [p["q90"] for p in d], color="#cce3fd", lw=0, label="middle 80% of pairs")
-axc.plot(dd, [p["m"] for p in d], color=BLUE, lw=3, label="average pair")
-axc.axhline(0, color=BASE, lw=1); axc.grid(axis="y", color=GRID, lw=0.8)
-for s in ["top", "right"]: axc.spines[s].set_visible(False)
-axc.set_xlabel("flavor profiles very alike   →   very different"); axc.set_ylabel("pairing score")
-axc.set_title("The more different, the worse the pair", loc="left", fontsize=13, fontweight="bold", pad=36)
-axc.text(0, 1.03, "score against distance between flavor profiles", transform=axc.transAxes, fontsize=9.5, color=MUTE)
-axc.legend(frameon=False, loc="upper right", fontsize=10)
+axc = ax_in(fig, W, H, 12.35, 1.1, 3.7, 6.2)
+axc.fill_between(dd, [p["q10"] for p in d], [p["q90"] for p in d], color="#c9d5ec", lw=0, zorder=2)
+axc.plot(dd, [p["m"] for p in d], color=INDIGO, lw=3, zorder=4, solid_capstyle="round")
+axc.axhline(0, color=INK, lw=1, zorder=3); axc.grid(axis="y", color=RULE, lw=0.7, zorder=0)
+for s_ in ["top", "right"]: axc.spines[s_].set_visible(False)
+axc.set_xlabel("flavor profiles:  alike  →  very different", fontsize=10); axc.set_ylabel("pairing score", fontsize=10)
+axc.text(0, 1.035, "Score against flavor distance", transform=axc.transAxes, fontsize=10, color=MUTE, va="bottom")
+mid = len(d) // 2
+axc.annotate("average pair", (dd[mid], d[mid]["m"]), xytext=(20, 26), textcoords="offset points", fontsize=10, fontweight="semibold", color=INDIGO,
+             arrowprops=dict(arrowstyle="-", color=INDIGO, lw=0.8))
+axc.text(dd[1], d[1]["q90"] + 0.015, "middle 80% of pairs", fontsize=9.5, color=INDIGO, alpha=0.85, va="bottom")
 save(fig, "06_what_makes_a_pair.png")
 
-# ---------------------------------------------------------------- 7: friendly vs picky
+# ------------------------------------------------------------------ 7: friendly vs picky
 sp = np.array([f["sp"] for f in F]) * 100; cl = np.array([f["cl"] for f in F]) * 100
-by = lambda a, n, rev=True: list(np.argsort(-a if rev else a)[:n])
-friendly = by(sp, 8); picky = by(cl, 8)
-loners = [i for i in np.argsort(sp + cl) if rc[i] > 50][:6]
-fig = frame(16, 10.6, "Friendly foods and picky foods",
-            "Right means a food pairs strongly with many other foods. Up means it clashes with many.\nMost foods sit near the bottom left; a few are guests everything works with, and a few clash with half the pantry.")
-ax = fig.add_axes([0.07, 0.09, 0.90, 0.69])
-ax.scatter(sp, cl, s=14, c="#d3d3d3", linewidths=0, alpha=0.9, zorder=2)
-for grp, col, nm in ((friendly, BLUE, "Friendliest"), (picky, RED, "Pickiest"), (loners[:1], ORANGE, "Wallflowers")):
-    ax.scatter(sp[grp], cl[grp], s=62, c=col, edgecolors="white", linewidths=1.2, zorder=4)
-texts = []
-for grp, col in ((friendly, BLUE), (picky, RED)):
-    for i in grp:
-        texts.append(ax.text(sp[i], cl[i], F[i]["n"], fontsize=9.6, color=col if col != ORANGE else "#b84d12", fontweight="semibold", path_effects=halo, zorder=5))
-adjust_text(texts, x=sp[friendly + picky], y=cl[friendly + picky], ax=ax, arrowprops=dict(arrowstyle="-", color="#9a9a9a", lw=0.5), expand=(1.3, 1.5))
-ax.set_xlim(-2, 55)
+friendly = list(np.argsort(-sp)[:8]); picky = list(np.argsort(-cl)[:8])
 nz = int(((sp == 0) & (cl == 0)).sum())
-ax.annotate(f"{nz} foods pair strongly with nothing\nand clash with nothing", (0, 0), xytext=(2.5, 4.5), fontsize=10, color="#b84d12", fontweight="semibold", arrowprops=dict(arrowstyle="-", color="#b84d12", lw=0.8))
-ax.set_xlabel("pairs strongly with this % of all foods"); ax.set_ylabel("clashes with this % of all foods")
-ax.grid(color=GRID, lw=0.8); ax.set_axisbelow(True)
-for s in ["top", "right"]: ax.spines[s].set_visible(False)
-for (x, y, t, h) in ((0.985, 0.97, "friendly and clashy: strong opinions", "right"),):
-    pass
-ax.text(0.24, 0.985, "PICKY CORNER", transform=ax.transAxes, fontsize=10, color=RED, fontweight="bold", alpha=0.75, va="top")
-ax.text(0.99, 0.03, "FRIENDLY CORNER", transform=ax.transAxes, fontsize=10, color=BLUE, fontweight="bold", alpha=0.75, ha="right")
-h = [plt.Line2D([], [], marker="o", ls="", color=c, markersize=8, label=l) for c, l in ((BLUE, "Friendliest 8"), (RED, "Pickiest 8"), (ORANGE, "Wallflowers: pair with nothing, clash with nothing"))]
-ax.legend(handles=h, frameon=False, loc="upper center", ncol=3, fontsize=10, bbox_to_anchor=(0.5, 1.045))
+W, H = 15.4, 11.2
+fig = new_fig(W, H, "Friendly foods and picky foods",
+              "Stocks, beef and lamb go with a large share of the pantry. Chocolate and cream desserts clash with half of it.",
+              "Right means a food pairs strongly with many other foods. Up means it clashes with many. Most of the 2,501 foods sit in the bottom-left corner, agreeable but not special.")
+ax = ax_in(fig, W, H, 1.2, 1.2, W - 1.9, H - HDR - 1.45)
+ax.scatter(sp, cl, s=15, c=DOT_OFF, linewidths=0, alpha=0.95, zorder=2)
+ax.scatter(sp[friendly], cl[friendly], s=80, c=INDIGO, edgecolors=PAPER, linewidths=1.3, zorder=5)
+ax.scatter(sp[picky], cl[picky], s=80, c=RASP, edgecolors=PAPER, linewidths=1.3, zorder=5)
+ax.scatter([0], [0], s=80, c=PERSIM, edgecolors=PAPER, linewidths=1.3, zorder=6)
+ax.set_xlim(-2, 56); ax.set_ylim(-2.5, 58)
+ax.grid(color=RULE, lw=0.7, zorder=0); ax.set_axisbelow(True)
+for s_ in ["top", "right"]: ax.spines[s_].set_visible(False)
+ax.set_xlabel("pairs strongly with this % of all foods", fontsize=10.5); ax.set_ylabel("clashes with this % of all foods", fontsize=10.5)
+items = [dict(x=sp[i], y=cl[i], text=F[i]["n"], fs=10.2, fw="semibold", color=INDIGO) for i in friendly]
+items += [dict(x=sp[i], y=cl[i], text=F[i]["n"], fs=10.2, fw="semibold", color=RASP) for i in picky]
+items += [dict(x=0, y=0, text=f"{nz} foods pair strongly with nothing and clash with nothing", fs=10.2, fw="semibold", color="#a63a15", radii=(30, 50, 80))]
+place_labels(fig, ax, items)
+ax.text(0.99, 0.03, "FRIENDLY CORNER", transform=ax.transAxes, ha="right", fontsize=9.5, fontweight="bold", color=INDIGO, alpha=0.8)
+ax.text(0.01, 0.985, "PICKY CORNER", transform=ax.transAxes, va="top", fontsize=9.5, fontweight="bold", color=RASP, alpha=0.8)
 save(fig, "07_friendly_vs_picky.png")
 
-# ---------------------------------------------------------------- 8: recipes vs model
+# ------------------------------------------------------------------ 8: recipes vs model
 sur = D["sur"]; nm = lambda i: F[i]["n"]
-fig = frame(17, 10.2, "Where recipes and the model disagree",
-            f"Across {sur['n_recipe_pairs']:,} food pairs that appear together in recipes, how often two foods are cooked together barely predicts their score (r = {sur['corr']:.2f}).\nPeople cook what is familiar, the model scores what works. The gaps are the interesting part.")
-for k, (key, title, note, col, xlim) in enumerate((
-        ("cooked_clash", "Cooked together a lot, scored as a clash", "popular combinations the model rates poorly", RED, (-1, 0)),
-        ("untried", "Scored as great, never cooked together", "pairs the model loves that share no recipe", BLUE, (0, 1)))):
-    ax = fig.add_axes([[0.25, 0.70][k], 0.10, 0.25 if k == 0 else 0.26, 0.64])
+W, H = 15.4, 11.0
+fig = new_fig(W, H, "Where recipes and the score disagree",
+              "Egg and vanilla turn up in over 1,700 recipes, yet the score rates the pair a clash.",
+              f"Across {sur['n_recipe_pairs']:,} food pairs that share recipes, how often two foods are cooked together barely predicts their score (r = {sur['corr']:.2f}).\nPeople cook what is familiar. The score reads flavor. The gaps are where it gets interesting.")
+panels = (("cooked_clash", "Cooked together a lot, scored as a clash", RASP, (-1.35, 0.03), 3.0, 4.7, 0.55),
+          ("untried", "Scored as great, never cooked together", INDIGO, (0, 1.45), 10.65, 3.9, 8.2))
+for key, ttl, col, xl, left, w, tx in panels:
     rows = sur[key][:14][::-1]
-    y = np.arange(len(rows)); v = [r["s"] for r in rows]
-    ax.barh(y, v, color=col, height=0.6)
-    ax.set_yticks(y); ax.set_yticklabels([f"{nm(r['a'])} + {nm(r['b'])}" for r in rows], fontsize=10.5)
-    ax.set_xlim(*xlim if k == 0 else (0, 1.0)); ax.axvline(0, color=BASE, lw=1)
-    ax.grid(axis="x", color=GRID, lw=0.8); ax.set_axisbelow(True)
-    for s in ["top", "right", "left"]: ax.spines[s].set_visible(False)
+    ax = ax_in(fig, W, H, left, 1.0, w, 6.9)
+    y = np.arange(len(rows)); v = np.array([r["s"] for r in rows])
+    ax.hlines(y, 0, v, color=col, lw=2.4, alpha=0.55, zorder=3)
+    ax.scatter(v, y, s=95, c=col, edgecolors=PAPER, linewidths=1.5, zorder=5)
+    ax.set_yticks(y); ax.set_yticklabels([f"{nm(r['a'])} + {nm(r['b'])}" for r in rows], fontsize=10.6, color=INK)
+    ax.set_xlim(*xl); ax.axvline(0, color=INK, lw=1, zorder=4); ax.grid(axis="x", color=RULE, lw=0.7, zorder=0); ax.set_axisbelow(True)
+    ax.set_ylim(-0.7, len(rows) - 0.3)
+    for s_ in ["top", "right", "left"]: ax.spines[s_].set_visible(False)
     ax.tick_params(length=0)
     for yy, r in zip(y, rows):
-        t = f"{r['s']:+.2f}".replace("-", "−") + (f"  ·  in {r['co']:,} recipes" if "co" in r else "")
-        ax.text(r["s"] + (-0.02 if k == 0 else 0.02), yy, t, va="center", ha="right" if k == 0 else "left", fontsize=9, color=MUTE)
-    if k == 0: ax.set_xlim(-1.45, 0.02)
-    else: ax.set_xlim(0, 1.5)
-    ax.set_title(title, loc="left", fontsize=13, fontweight="bold", pad=36)
-    ax.text(0, 1.03, note, transform=ax.transAxes, fontsize=9.5, color=MUTE)
+        t = f"{r['s']:+.2f}".replace("-", "−") + (f"   {r['co']:,} recipes" if "co" in r else "")
+        big = "co" in r and r["co"] > 1000
+        ax.text(r["s"] + (-0.05 if key == "cooked_clash" else 0.04), yy, t, va="center", ha="right" if key == "cooked_clash" else "left",
+                fontsize=9.6, color=INK if big else MUTE, fontweight="bold" if big else "regular", zorder=6)
+    fig.text(tx / W, (1.0 + 6.9 + 0.5) / H, ttl, fontproperties=title_fp(15), va="bottom")
 save(fig, "08_recipes_vs_model.png")
