@@ -2,12 +2,12 @@
 
 Two foods "pair alike" when they get along with the same other foods, i.e. their rows of the
 food-by-food pair-score table are strongly correlated. This script
-  1. averages the variant-level pair scores into one 2,415 x 2,415 food table,
+  1. averages the variant-level pair scores into one 2,449 x 2,449 food table,
   2. measures how alike every two foods' pairing habits are (correlation of their rows),
   3. lets the data find its own families (Ward clustering on those habits, nothing about food groups is used),
   4. lays the foods out in 2-D (UMAP on the same habits) and draws the families on that landscape.
 Run from the repo root:  python scripts/make_landscape.py [out_dir]
-Needs: numpy pandas scipy scikit-learn umap-learn matplotlib. First run takes a few minutes (reads 8.2 M rows)."""
+Needs: numpy pandas scipy scikit-learn umap-learn matplotlib. First run takes a few minutes (reads 8.4 M rows)."""
 import sys, os, glob, json
 import numpy as np, pandas as pd
 from foodex_style import *

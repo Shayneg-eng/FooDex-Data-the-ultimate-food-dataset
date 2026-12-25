@@ -50,7 +50,7 @@ def new_fig(W, H, title, take, sub):
     fig.add_artist(Line2D([0.55 / W, 1 - 0.55 / W], [1 - (HDR - 0.02) / H] * 2, color=RULE, lw=1))
     fig.text(0.55 / W, 0.32 / H, "FooDex Data", fontproperties=title_fp(11), color=INK, va="center")
     fig.text(1.95 / W, 0.32 / H, f"{REPO}  ·  CC BY-NC-SA 4.0", fontsize=8.8, color=MUTE, va="center")
-    fig.text(1 - 0.55 / W, 0.32 / H, "2,415 foods  ·  2.9 million pair scores", fontsize=8.8, color=MUTE, va="center", ha="right")
+    fig.text(1 - 0.55 / W, 0.32 / H, "2,449 foods  ·  3.0 million pair scores", fontsize=8.8, color=MUTE, va="center", ha="right")
     return fig
 
 

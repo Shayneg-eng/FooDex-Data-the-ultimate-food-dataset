@@ -19,6 +19,7 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
   - Boiling Onion
   - French Onion
   - Onion Flake *(dried)*
+  - Onion Powder *(dried)*
   - Onion Ring *(made from it)*
   - Onion Top *(cut or part)*
   - Pearl Onion
@@ -27,6 +28,7 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
   - Sweet Onion
     - Maui Onion
     - Vidalia Onion
+  - Vadouvan *(made from it)*
   - White Onion
   - Yellow Onion
 - Ramp
@@ -137,6 +139,7 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
     - Bloody Mary Mix *(made from it)*
     - Clamato Juice *(made from it)*
   - Tomato Paste *(made from it)*
+  - Tomato Powder *(dried)*
   - Tomato Puree *(made from it)*
   - Tomato Sauce *(made from it)*
     - Marinara Sauce
@@ -204,16 +207,19 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
     - Aleppo Pepper
     - Gochugaru
       - Gochujang *(made from it)*
+    - Marash Pepper
     - Urfa Biber
   - Chili Paste *(made from it)*
     - Harissa
     - Sambal Ulek
     - Thai Chili Paste
   - Chili Powder *(made from it)*
+    - Kashmiri Chili *(dried)*
   - Cubanelle Pepper
   - Fresno Chili
   - Green Chili
   - Ground Chile *(made from it)*
+    - Mitmita *(made from it)*
   - Guajillo Chili *(dried)*
   - Hatch Chili
   - Italian Sweet Red Pepper
@@ -227,6 +233,7 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
   - Pimento
   - Poblano
     - Ancho Chili *(dried)*
+      - Mulato Chili
   - Rocoto Pepper
   - Serrano
   - Shishito Pepper
@@ -658,6 +665,7 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
   - Pomegranate Juice *(made from it)*
     - Pomegranate Molasses *(made from it)*
   - Pomegranate Seed *(cut or part)*
+    - Anardana *(dried)*
 - Prickly Pear
   - Plains Prickly Pear
 - Rose Hip *(see also Rose)*
@@ -781,14 +789,16 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
 - Wax Apple
 - Wood Apple
 
-## Herbs and spices (243)
+## Herbs and spices (277)
 
 ### Bark root and bud spices
 
 - Asafoetida
 - Cinnamon
+  - Apple Pie Spice *(made from it)*
   - Canela
   - Cassia
+  - Pumpkin Pie Spice *(made from it)*
   - Saigon Cinnamon
 - Clove
 - Galangal
@@ -821,6 +831,7 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
 - Allspice
 - Angelica
 - Anise Hyssop
+- Avocado Leaf
 - Basil
   - Holy Basil
   - Pesto *(made from it)*
@@ -837,6 +848,7 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
   - Cilantro *(cut or part)*
     - Cilantro Stem *(cut or part)*
   - Cilantro Root *(cut or part)*
+- Culantro
 - Curry Leaf
 - Dill
   - Dill Seed *(cut or part)*
@@ -850,10 +862,12 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
     - Kasuri Methi *(dried)*
   - Fenugreek Seed *(cut or part)*
 - German Camomile
+- Hoja Santa
 - Hyssop
 - Kaffir Lime Leaf
 - Lavender
 - Lemon Balm
+- Lemon Myrtle
 - Lemon Verbena
 - Lemongrass
 - Linden
@@ -906,6 +920,7 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
 ### Other spices
 
 - Amchur *(see also Green Mango)*
+- Anardana *(see also Pomegranate Seed)*
 - Black Lime *(see also Lime)*
 - Filé Powder (Gumbo File)
 - Garlic
@@ -915,6 +930,7 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
   - Garlic Juice *(made from it)*
   - Garlic Oil *(made from it)*
   - Garlic Paste *(made from it)*
+  - Garlic Powder *(dried)*
   - Garlic Puree *(made from it)*
   - Garlic Sauce *(made from it)*
     - Toum
@@ -926,6 +942,10 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
 - Hops
 - Jasmine
 - Juniper Berry
+- Kokum
+- Mastic
+- Mushroom Powder *(see also Mushroom)*
+- Onion Powder *(see also Onion)*
 - Rose
   - Rose Hip *(cut or part)*
   - Rose Petal *(cut or part)*
@@ -935,6 +955,7 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
 - Saffron
 - Star Anise
 - Sumac
+- Tomato Powder *(see also Tomato)*
 - Wasabi
   - Wasabi Paste *(made from it)*
   - Wasabi Powder *(made from it)*
@@ -942,21 +963,27 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
 ### Pepper and chili spices
 
 - Ancho Chili *(see also Poblano)*
+  - Mulato Chili
 - Black Pepper
   - Green Peppercorn
 - Calabrian Chili *(see also Chili Pepper)*
   - Calabrian Chili Paste *(made from it)*
+- Cascabel Chili
 - Cayenne *(see also Chili Pepper)*
 - Chile de Arbol *(see also Chili Pepper)*
 - Chili Flake *(see also Chili Pepper)*
   - Aleppo Pepper
   - Gochugaru
     - Gochujang *(made from it)*
+  - Marash Pepper
   - Urfa Biber
 - Chili Powder *(see also Chili Pepper)*
+  - Kashmiri Chili *(dried)*
 - Chipotle *(see also Jalapeno)*
   - Chipotles in Adobo *(made from it)*
+- Cubeb
 - Ground Chile *(see also Chili Pepper)*
+  - Mitmita *(made from it)*
 - Guajillo Chili *(see also Chili Pepper)*
 - Long Pepper
 - Paprika
@@ -985,6 +1012,7 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
   - Curing Salt
   - Fine Salt
   - Fleur de Sel
+  - Garlic Salt *(made from it)*
   - Gray Salt
   - Iodized Salt
   - Onion Salt
@@ -996,6 +1024,7 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
     - Maldon Sea Salt
   - Seasoning Salt
   - Smoked Salt
+  - Truffle Salt *(made from it)*
 - Tajín
 - Yeast Extract
   - Marmite
@@ -1051,17 +1080,22 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
   - Vanilla Flavoring
   - Vanilla Pod *(cut or part)*
   - Vanilla Powder *(made from it)*
+- Wattleseed
 
 ### Spice blends
 
 - Adobo Seasoning
+- Advieh
 - Baharat
 - Berbere
 - Blackening Seasoning
 - Bouquet Garni
 - Cajun Seasoning
+- Chai Masala
 - Creole Seasoning
 - Curry Powder
+  - Jamaican Curry Powder
+  - Madras Curry Powder
   - Mild Curry Powder
 - Dukkah
 - Everything Bagel Seasoning
@@ -1069,9 +1103,11 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
 - Five Spice
 - Garlic Pepper Seasoning
 - Greek Seasoning
+- Hawaij
 - Herbes de Provence
 - Italian Seasoning
 - Jerk Seasoning
+- Khmeli Suneli
 - Lemon Pepper
 - Masala
   - Chaat Masala
@@ -1084,14 +1120,20 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
 - Quatre Epices
 - Ranch Seasoning
 - Ras el Hanout
+- Rasam Powder
+- Sambar Powder
+- Sazón Seasoning
 - Seafood Seasoning
   - Old Bay Seasoning
 - Shawarma Seasoning
 - Shichimi Togarashi
+- Speculaas Spice
 - Steak Seasoning
+  - Montreal Steak Seasoning
 - Suya Spice
 - Taco Seasoning
 - Tandoori Spice
+- Vadouvan *(see also Onion)*
 - Zaatar
 
 ## Grains, pasta and bread (291)
@@ -2770,6 +2812,7 @@ Food group, then subgroup, then each food with its kinds. A food whose parent si
   - Maitake Mushroom
   - Mixed Mushroom
   - Mushroom Cap *(cut or part)*
+  - Mushroom Powder *(dried)*
   - Oyster Mushroom
     - King Oyster Mushroom
   - Shiitake

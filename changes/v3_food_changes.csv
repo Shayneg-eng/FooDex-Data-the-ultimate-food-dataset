@@ -208,3 +208,5 @@ wonton_wrapper,allergens,contains-egg|contains-gluten|contains-milk,contains-egg
 yellow_bean_sauce,allergens,contains-soy,contains-gluten|contains-soy
 yellow_curry_paste,allergens,,contains-shellfish
 coconut_water,allergens,,contains-tree-nut
+sambar_powder,allergens,,contains-gluten
+rasam_powder,allergens,,contains-gluten

@@ -1661,6 +1661,23 @@ vinaigrette,italian_dressing,Vinaigrette,Italian Dressing,b_kind_of_a,vinaigrett
 chutney,tomato_chutney,Chutney,Tomato Chutney,b_kind_of_a,chutney,0.9
 rose_petal,rose_water,Rose Petal,Rose Water,b_product_of_a,rose_petal,0.9
 lime,black_lime,Lime,Black Lime,b_dried_form_of_a,lime,0.9
+pomegranate_seed,anardana,Pomegranate Seed,Anardana,b_dried_form_of_a,pomegranate_seed,0.9
+chili_powder,kashmiri_chili,Chili Powder,Kashmiri Chili,b_dried_form_of_a,chili_powder,0.9
+ancho_chili,mulato_chili,Ancho Chili,Mulato Chili,b_kind_of_a,ancho_chili,0.9
+chili_flake,marash_pepper,Chili Flake,Marash Pepper,b_kind_of_a,chili_flake,0.9
+garlic,garlic_powder,Garlic,Garlic Powder,b_dried_form_of_a,garlic,0.9
+onion,onion_powder,Onion,Onion Powder,b_dried_form_of_a,onion,0.9
+tomato,tomato_powder,Tomato,Tomato Powder,b_dried_form_of_a,tomato,0.9
+mushroom,mushroom_powder,Mushroom,Mushroom Powder,b_dried_form_of_a,mushroom,0.9
+salt,garlic_salt,Salt,Garlic Salt,b_product_of_a,salt,0.9
+salt,truffle_salt,Salt,Truffle Salt,b_product_of_a,salt,0.9
+cinnamon,pumpkin_pie_spice,Cinnamon,Pumpkin Pie Spice,b_product_of_a,cinnamon,0.9
+cinnamon,apple_pie_spice,Cinnamon,Apple Pie Spice,b_product_of_a,cinnamon,0.9
+onion,vadouvan,Onion,Vadouvan,b_product_of_a,onion,0.9
+curry_powder,madras_curry_powder,Curry Powder,Madras Curry Powder,b_kind_of_a,curry_powder,0.9
+curry_powder,jamaican_curry_powder,Curry Powder,Jamaican Curry Powder,b_kind_of_a,curry_powder,0.9
+steak_seasoning,montreal_steak_seasoning,Steak Seasoning,Montreal Steak Seasoning,b_kind_of_a,steak_seasoning,0.9
+ground_chile,mitmita,Ground Chile,Mitmita,b_product_of_a,ground_chile,0.9
 bacon,canadian_bacon,Bacon,Canadian Bacon,sibling_types,bacon,0.85
 vanilla_pod,vanilla_powder,Vanilla Pod,Vanilla Powder,sibling_types,vanilla,0.8
 wheaten_bread,wholewheat_bread,Wheaten Bread,Whole Wheat Bread,sibling_types,bread,0.8

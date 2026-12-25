@@ -24,6 +24,8 @@ adobo_sauce,Adobo Sauce,Chipotle Salsa,"Adds the same smoke and heat, but it is 
 adobo_sauce,Adobo Sauce,Chili Sauce,"Tangy and sweet with less smoke, so add a pinch of smoked paprika to make up for it.",claude-haiku
 adobo_seasoning,Adobo Seasoning,Garlic Pepper Seasoning,"It gives the garlic and pepper but no turmeric or oregano, so add a pinch of dried oregano if you have it.",claude-haiku
 adobo_seasoning,Adobo Seasoning,Greek Seasoning,"It brings oregano and garlic, so the herbs are close, but it lacks turmeric, so the color and taste shift.",claude-haiku
+advieh,Advieh,Garam masala,Use half as much and add rose water.,claude-sonnet
+advieh,Advieh,Cinnamon,Add a little cardamom.,claude-sonnet
 adzuki_bean,Adzuki Bean,Lima Bean,"Lima beans are creamy and buttery with a mild flavor, so they lose the red bean sweetness and need a little sugar if used in a sweet dish.",claude-haiku
 adzuki_bean,Adzuki Bean,Chana Dal,"Chana dal is split chickpea with a nutty, firm bite, so it suits savory dishes better and will not break down into a sweet paste.",claude-haiku
 agar,Agar,gelatin,"Sets softer and melts in the mouth, needs much more by weight, and is not vegan.",claude-sonnet
@@ -99,6 +101,8 @@ american_shad,American Shad,Pacific Sardine,"An oily herring-family fish that su
 american_shad,American Shad,Clupeinae,"The herring subfamily, with rich, oily flesh and many fine bones; use a herring fillet and cook it gently.",claude-haiku
 anaheim_chili,Anaheim Chili,Green Chili,"Use the same amount of fresh green chili for a similar grassy flavor, though it may be hotter.",claude-haiku
 anaheim_chili,Anaheim Chili,Ancho Chili,"Use about the same amount of this dried, mild, sweet pod for a smoky swap, after soaking or toasting it first.",claude-haiku
+anardana,Anardana,Sumac,"Similar sour, fruity note; start with a smaller amount and taste.",claude-sonnet
+anardana,Anardana,Amchur,"Also sour from dried fruit; use a little, it is more tart.",claude-sonnet
 ancho_chili,Ancho Chili,Urfa Biber,"Use the same amount for a similar dried, mildly hot swap, though it is less smoky, so add a little extra.",claude-haiku
 ancho_chili,Ancho Chili,Pasilla Chile,"Use the same amount for a dark, mild, dried chili with an earthy flavor, though it tastes a bit more herbal.",claude-haiku
 anchovy,Anchovy,Atlantic Herring,"A milder, larger oily fish, so it lacks anchovy's salt and punch; add salt and a little vinegar or lemon to match.",claude-haiku
@@ -146,6 +150,8 @@ apple_juice,Apple Juice,Pineapple Juice,"Tangy and tropical, sharper and sweeter
 apple_juice,Apple Juice,Mango Juice,"Sweet and thick with tropical flavor, so start with half and add water to thin it.",claude-haiku
 apple_juice_concentrate,Apple Juice Concentrate,Apple Jelly,"Thick, sweet, and apple-flavored; thin it with water and use less, since it adds a lot of sugar.",claude-haiku
 apple_juice_concentrate,Apple Juice Concentrate,Strawberry Jam,"A sweet fruit spread that thins with water into a syrup, but its flavor is strawberry, not apple.",claude-haiku
+apple_pie_spice,Apple Pie Spice,Cinnamon,Add a pinch each of ground nutmeg and allspice for every teaspoon of cinnamon.,claude-sonnet
+apple_pie_spice,Apple Pie Spice,Mixed spice,"Use the same amount. Taste first, since mixed spice can be a bit stronger.",claude-sonnet
 applesauce,Applesauce,Fuji Apple,Sweet and crisp when raw; cooked down into a sauce it needs little or no added sugar.,claude-haiku
 applesauce,Applesauce,Gala Apple,"Mild and sweet; it cooks down soft and smooth, so it works well for homemade sauce.",claude-haiku
 applewood_bacon,Applewood Bacon,Thick-Cut Bacon,"Same smoky, salty flavor in a heavier slice; cook it longer and lower so the fat renders fully.",claude-haiku
@@ -205,6 +211,8 @@ atlantic_pollock,Atlantic Pollock,Pacific Rockfish,A mild white fish with a firm
 atlantic_wolffish,Atlantic Wolffish,Ocean Pout,Another cold-water bottom fish with a similar firm texture; use the same gentle cooking method.,claude-haiku
 atlantic_wolffish,Atlantic Wolffish,Flatfish,"A generic flatfish is thinner and flakes sooner, so cut it into thicker pieces and cook it gently.",claude-haiku
 avocado,Avocado,Cashew,"Soaked and blended cashews make a creamy base for dips and dressings, but they taste milder and add a tree nut allergen the avocado does not have.",claude-haiku
+avocado_leaf,Avocado Leaf,Bay leaf,Add a whole leaf to beans. Milder and lacks the anise note.,claude-sonnet
+avocado_leaf,Avocado Leaf,Tarragon,Use a few sprigs for the anise note. No nutty tone.,claude-sonnet
 avocado_oil,Avocado Oil,Safflower Oil,"Mild and neutral, and it tolerates high heat. Use it 1 to 1 for frying or roasting, though it has no avocado taste.",claude-haiku
 avocado_oil,Avocado Oil,Rice Bran Oil,"Neutral and good for high heat. Use it 1 to 1 for frying or searing, but it lacks the green richness of avocado.",claude-haiku
 babaco,Babaco,Feijoa,"Use it cup for cup in fruit salads or purees; feijoa is aromatic and grainy, so strain it for a smoother texture.",claude-haiku
@@ -701,6 +709,8 @@ carrot,Carrot,Beet,"Earthy and sweet, close in roasted dishes, though it stains 
 carrot_juice,Carrot Juice,Carrot,Juice your own for a fresher taste; you get fibrous pulp left over.,claude-sonnet
 carrot_stick,Carrot Stick,Carrot,"It is the same vegetable, so cut a whole carrot into sticks yourself; it is cheaper and stays crisper than pre-cut sticks.",claude-haiku
 carrot_stick,Carrot Stick,Squash,"Mild, watery and crisp when raw, so it gives a similar snack bite; it lacks carrot's sweetness, so pair it with a sweet dip.",claude-haiku
+cascabel_chili,Cascabel Chili,Chile de arbol,Hotter and sharper. Use less.,claude-sonnet
+cascabel_chili,Cascabel Chili,Guajillo chili,Brighter and less nutty. Use 1:1.,claude-sonnet
 cascade_huckleberry,Cascade Huckleberry,Oval-Leaf Huckleberry,"Another western huckleberry with a similar tart, sweet berry, so it works in the same jams and pies.",claude-haiku
 cascade_huckleberry,Cascade Huckleberry,Evergreen Huckleberry,"A close western huckleberry with the same tart-sweet taste; use it one for one, though flavor varies by plant.",claude-haiku
 casein,Casein,Milk Powder,"Also supplies lactose and whey, so it has much less protein and sets differently.",claude-sonnet
@@ -750,6 +760,8 @@ center_cut_bacon,Center Cut Bacon,Thick-Cut Bacon,"Thick-cut bacon keeps the sam
 century_egg,Century Egg,Salted duck egg,"Much saltier, with a firm orange yolk and no jelly white.",claude-sonnet
 chaat_masala,Chaat Masala,Sumac,"Gives the same sour, citrus tang, so use about the same amount, but it lacks the salt and cumin, so add a pinch of salt and some toasted cumin.",claude-haiku
 chaat_masala,Chaat Masala,Lemon Pepper,"Brings citrus and salt, so use a little less salt elsewhere, but it has no cumin or chaat tang, so add a pinch of ground cumin.",claude-haiku
+chai_masala,Chai Masala,Cinnamon,Add a little cardamom and ginger for a similar warmth.,claude-sonnet
+chai_masala,Chai Masala,Ginger,"Use a pinch with cinnamon for a spicy, warm base.",claude-sonnet
 chai_tea,Chai Tea,Black Tea,"Add your own cardamom, ginger, cinnamon and clove.",claude-sonnet
 chai_tea,Chai Tea,Rooibos,"Caffeine-free base with a sweeter, less tannic taste.",claude-sonnet
 challah,Challah,Brioche,"Richer and buttery, so no longer dairy free.",claude-sonnet
@@ -1185,8 +1197,12 @@ crystal_hot_sauce,Crystal Hot Sauce,Tabasco Pepper Sauce,"Sharper vinegar and mo
 cubanelle_pepper,Cubanelle Pepper,Pepperoncini,"Pepperoncini are pickled, so they are tangier and softer than a fresh pepper, and you should drain and chop them before using.",claude-haiku
 cube_steak,Cube Steak,Flat Iron Steak,A tender beef steak with more marbling; skip the pounding and sear it quickly over high heat.,claude-haiku
 cube_steak,Cube Steak,Skirt Steak,"More fibrous and beefier, so pound it to an even thickness and slice it thin across the grain before a quick sear.",claude-haiku
+cubeb,Cubeb,Black pepper,Use it in a similar amount; it lacks the pine note.,claude-sonnet
+cubeb,Cubeb,Allspice,"Add a small pinch for a similar warm, aromatic lift.",claude-sonnet
 cucumber,Cucumber,English Cucumber,"English cucumbers have thin skin and few seeds, so you can skip peeling and use them the same way.",claude-haiku
 cucumber,Cucumber,Persian Cucumber,"Persian cucumbers are small, crisp, and thin-skinned, so use them one for one in salads and pickles.",claude-haiku
+culantro,Culantro,Cilantro,Milder and softer; use a larger amount.,claude-sonnet
+culantro,Culantro,Parsley,"Similar fresh green note without the sharp, cilantro-like bite.",claude-sonnet
 cumin,Cumin,Jeera (Cumin Seed),"Jeera is the same spice under its Indian name, so use it in the same amount.",claude-haiku
 cumin,Cumin,Ground Caraway,"Caraway has a similar earthy, sharp taste with a hint of anise, so use about the same amount.",claude-haiku
 cupuacu,Cupuaçu,Mamey Sapote,"Sweet, creamy, and custardy; use the same amount in smoothies and desserts, though it lacks the tang of cupuacu.",claude-haiku
@@ -1588,8 +1604,12 @@ garlic_paste,Garlic Paste,Garlic,"Crush fresh cloves to a paste with a pinch of 
 garlic_paste,Garlic Paste,Garlic Puree,"It is very close to the paste, so use it one for one.",claude-haiku
 garlic_pepper_seasoning,Garlic Pepper Seasoning,Steak Seasoning,"Steak seasoning usually has garlic, pepper and salt, so it is close, but it adds other herbs and a coarser grind; use the same amount and taste first.",claude-haiku
 garlic_pepper_seasoning,Garlic Pepper Seasoning,Creole Seasoning,"Creole seasoning has garlic, pepper and salt along with paprika and herbs, so it is heavier and more colorful; use a little less.",claude-haiku
+garlic_powder,Garlic Powder,Garlic,Use about 1/8 teaspoon powder per clove.,claude-sonnet
+garlic_powder,Garlic Powder,Onion salt,Adds salt and onion flavor. Cut salt elsewhere in the recipe.,claude-sonnet
 garlic_puree,Garlic Puree,Garlic Juice,"It has the same garlic taste in a thin liquid, so use it in dressings and marinades rather than for frying.",claude-haiku
 garlic_puree,Garlic Puree,Shallot,"It is milder and sweeter than garlic, so use more and add a pinch of garlic if the dish needs it.",claude-haiku
+garlic_salt,Garlic Salt,Fine salt,Use 1 teaspoon fine salt with about 1/4 teaspoon garlic powder for each teaspoon of garlic salt.,claude-sonnet
+garlic_salt,Garlic Salt,Garlic,Mince fresh garlic and add it with plain salt. Use less salt than the recipe calls for.,claude-sonnet
 garlic_sauce,Garlic Sauce,Garlic Chili Sauce,"It adds chili heat along with garlic, so use it only if you want the extra heat.",claude-haiku
 garlic_scape,Garlic Scape,Garlic chives,Softer and grassier.,claude-sonnet
 garlic_scape,Garlic Scape,Scallion,Onion flavor instead of garlic.,claude-sonnet
@@ -1869,6 +1889,8 @@ hatch_chili,Hatch Chili,Anaheim Chili,Very similar shape but usually milder and 
 hatch_chili,Hatch Chili,Poblano Pepper,Darker and earthier with mild heat.,claude-sonnet
 havarti_cheese,Havarti Cheese,Mild Cheddar Cheese,"Melts well and tastes mild, so swap one for one; it is a little sharper and less buttery than Havarti.",claude-haiku
 havarti_cheese,Havarti Cheese,Colby Jack Cheese,"Mild and meltable with a bit more tang, so it works in sandwiches and bakes; expect a slightly firmer texture.",claude-haiku
+hawaij,Hawaij,Garam masala,"Use a similar amount in soups and stews. Blends differ, so taste as you go.",claude-sonnet
+hawaij,Hawaij,Black pepper,Add a pinch for the peppery bite. It lacks the other warm notes.,claude-sonnet
 hawthorn,Hawthorn,European Cranberry,"Also tart and sharp, so cook it with sugar into a similar sauce or jelly.",claude-haiku
 hazelnut,Hazelnut,Pecan,"Swap 1:1 for a softer, sweeter crunch, and note that pecan is also a tree nut, so nut allergies stay the same.",claude-haiku
 hazelnut,Hazelnut,Walnut,"Swap 1:1 for a similar crunch, but walnuts taste more bitter and less round, so toast them to soften that.",claude-haiku
@@ -1910,6 +1932,8 @@ hoagie_roll,Hoagie Roll,Crusty Bread,A crusty loaf with more crust and less soft
 hogplum,Hog Plum,Java Plum,"Also sour and tannic, but smaller and dark purple, so pickle or cook it the same way and expect a different color.",claude-haiku
 hoisin_sauce,Hoisin Sauce,Kecap Manis,"It is a thick, sweet soy sauce with a similar sweet-salty balance, so use it one for one and expect less spice.",claude-haiku
 hoisin_sauce,Hoisin Sauce,Barbecue Sauce,"It is sweet, smoky, and tomato-based instead of soy-based, so use a smaller amount and add a splash of soy sauce for savory depth.",claude-haiku
+hoja_santa,Hoja Santa,Grape leaf,Use for wrapping. Milder and lacks the anise note.,claude-sonnet
+hoja_santa,Hoja Santa,Tarragon,Use a few sprigs for the anise note. Much weaker overall.,claude-sonnet
 hollandaise_sauce,Hollandaise Sauce,Mayonnaise,"It is also an egg and oil emulsion with a lemony tang, so use it in cold dishes and add melted butter and lemon to get closer to hollandaise.",claude-haiku
 hollandaise_sauce,Hollandaise Sauce,Creme Fraiche,"It is rich and tangy, so stir it in cold for richness, but it will not thicken like an egg sauce.",claude-haiku
 holy_basil,Holy Basil,Basil,"Sweet basil is milder and lacks the clove note, so use the same amount and expect a sweeter, softer flavor.",claude-haiku
@@ -1991,6 +2015,8 @@ jaggery,Jaggery,Brown Sugar,"Swap one to one; it is softer and milder, without j
 jalapeno,Jalapeno,Chili Pepper,"Any fresh green chili works, but heat varies a lot, so taste a small piece before adding more.",claude-haiku
 jalapeno,Jalapeno,Padron Pepper,"Mostly mild with the occasional hot one, so it gives a gentler and less reliable heat.",claude-haiku
 jam,Jam,Strawberry Preserve,"Another fruit preserve, so it swaps one for one, but the flavor changes to strawberry.",claude-haiku
+jamaican_curry_powder,Jamaican Curry Powder,Curry powder,Use the same amount. Expect more heat and less sweetness.,claude-sonnet
+jamaican_curry_powder,Jamaican Curry Powder,Turmeric,Add a small pinch with cumin for colour and earthy flavour.,claude-sonnet
 jamaican_rum,Jamaican Rum,Coconut Rum,"Sweeter and flavored with coconut, so cut back on added sugar and expect a coconut note.",claude-haiku
 jamaican_rum,Jamaican Rum,Brandy,"A grape-based spirit without the molasses funk, so add a little dark sugar or molasses if you want the deeper sweetness.",claude-haiku
 japanese_chestnut,Japanese Chestnut,European Chestnut,"Swap 1:1 by weight, since it has a similar sweet, starchy flesh and needs the same scoring and roasting.",claude-haiku
@@ -2047,6 +2073,8 @@ kamaboko,Kamaboko,Imitation Crab Meat,"Similar springy surimi, sweeter and crab-
 kamaboko,Kamaboko,Tofu,"Fish-free but soft, without the springy bite.",claude-sonnet
 kasha,Kasha,Buckwheat,"Raw buckwheat groats are the unroasted form, so cook them a little longer and expect a milder, less toasty flavor than kasha.",claude-haiku
 kasha,Kasha,Brown Rice,"Brown rice is a chewy whole grain without buckwheat's nutty toastiness, and it works as a base for a pilaf or porridge.",claude-haiku
+kashmiri_chili,Kashmiri Chili,Hungarian sweet paprika,"Similar color and mildness. Use 1:1, with less depth.",claude-sonnet
+kashmiri_chili,Kashmiri Chili,Cayenne,Much hotter with less color. Use a small pinch for heat.,claude-sonnet
 kasuri_methi,Kasuri Methi,Fenugreek Leaf,"Fresh leaves are greener and milder, so use several times as much.",claude-sonnet
 kasuri_methi,Kasuri Methi,Fenugreek Seed,"Much more bitter and hard; use a small pinch, toasted and ground.",claude-sonnet
 kataifi,Kataifi,Phyllo,Shred it finely; the texture is flakier and less nest-like.,claude-sonnet
@@ -2064,6 +2092,8 @@ key_lime,Key Lime,Persian Lime,"Use it one for one; it is less sharp and less pe
 key_lime,Key Lime,Calamansi Juice,"Use the juice in the same amount for a tart, small-citrus flavor; it is a bit milder, so taste before adding sugar.",claude-haiku
 key_lime_juice,Key Lime Juice,Calamansi Juice,"Use it in the same amount for tart, small-citrus flavor; it is a little milder, so taste before adding sugar.",claude-haiku
 key_lime_juice,Key Lime Juice,Yuzu Juice,"Use it in the same amount for a tart, aromatic citrus; it is more perfumed and less sharp, so use a little less and taste.",claude-haiku
+khmeli_suneli,Khmeli Suneli,Italian seasoning,Add a pinch of ground fenugreek.,claude-sonnet
+khmeli_suneli,Khmeli Suneli,Coriander,Use with dried dill and parsley.,claude-sonnet
 kidney,Kidney,Beef Kidney,"Stronger in flavor, so soak it before cooking.",claude-sonnet
 kidney,Kidney,Liver,Softer texture and a different mineral taste; cook it more briefly.,claude-sonnet
 kidney_bean,Kidney Bean,Pinto Bean,"Swap 1:1 in chili and stews, though pinto turns softer and creamier once cooked, so the dish will be less firm.",claude-haiku
@@ -2093,6 +2123,8 @@ kohlrabi,Kohlrabi,White Cabbage,"White cabbage gives a similar crisp raw crunch 
 kohlrabi,Kohlrabi,Daikon Radish,"Daikon Radish gives a crisp, peppery bite that is sharper and juicier, so use less if you want a milder taste.",claude-haiku
 koji,Koji,Miso,"Miso is made with koji, so it brings a similar savory, fermented depth, but it is salty and pasty, so use less and thin it with water. Miso is soybean-based, so it adds soy that koji does not bring.",claude-haiku
 koji,Koji,White Miso,"Milder and sweeter than red miso, so it is a gentler stand-in; use a little more to get a similar savory note. It also adds soy.",claude-haiku
+kokum,Kokum,Tamarind,"Also sour, but earthier and sweeter; use less and taste.",claude-sonnet
+kokum,Kokum,Lemon juice,Brighter sourness with no fruity depth; add at the end.,claude-sonnet
 komatsuna,Komatsuna,Garland Chrysanthemum,"Garland chrysanthemum has a similar leafy, slightly bitter taste, though it is more aromatic and stronger.",claude-haiku
 komatsuna,Komatsuna,Romaine Lettuce,"Romaine works best raw in salads, where it is milder and crisper, so it does not match komatsuna once cooked.",claude-haiku
 kombu,Kombu,Kelp,"Fresh kelp can make a similar savory broth, though it is softer and needs a shorter soak.",claude-haiku
@@ -2156,6 +2188,8 @@ lemon_curd,Lemon Curd,Orange Marmalade,"Spread it on toast or use it as a sweet-
 lemon_curd,Lemon Curd,Marmalade,Use it the same way for a bitter-sweet citrus spread; it is less smooth and tangy than curd and is not made with eggs or butter.,claude-haiku
 lemon_extract,Lemon Extract,Orange Extract,"Sweeter and less tart, so add a little fresh lemon juice if the recipe needs the sour bite.",claude-haiku
 lemon_extract,Lemon Extract,Lemon Peel,"Grated fresh zest is brighter and has no alcohol; start with a little, taste, and add more, since zest does not match extract drop for drop.",claude-haiku
+lemon_myrtle,Lemon Myrtle,Lemon zest,"Similar citrus aroma, but adds no green herbal note; use a little.",claude-sonnet
+lemon_myrtle,Lemon Myrtle,Lemongrass,"Lemony and grassy, but fibrous; chop finely or steep.",claude-sonnet
 lemon_peel,Lemon Peel,Lime Peel,"Use it in the same amount for bright citrus zest; it is greener and more floral with a little more bitterness, so use slightly less.",claude-haiku
 lemon_peel,Lemon Peel,Orange Peel,"Use it for zest in baking or syrup; it is sweeter and less sharp, so the flavor will be softer.",claude-haiku
 lemon_pepper,Lemon Pepper,Black Pepper,"Plain black pepper gives the heat but not the citrus, so add lemon zest yourself to match the flavor.",claude-haiku
@@ -2288,6 +2322,8 @@ mackerel_fillet,Mackerel Fillet,Atlantic Mackerel,"Same flavor and oil; cook it 
 mackerel_fillet,Mackerel Fillet,Atlantic Herring,"Equally oily and strong, so swap one for one, but herring has many small bones, so check the fillet with your fingers.",claude-haiku
 madeira_wine,Madeira Wine,Marsala Wine,"The closest match, since both are fortified and cooked-style wines, so use it dry or sweet to suit the dish.",claude-haiku
 madeira_wine,Madeira Wine,Sherry,"Also a fortified, oxidised wine, so a dry sherry works in savory sauces and a sweet one suits desserts.",claude-haiku
+madras_curry_powder,Madras Curry Powder,Curry powder,Use the same amount. Add a little extra chili for the Madras heat.,claude-sonnet
+madras_curry_powder,Madras Curry Powder,Cayenne,Add a small pinch to a mild curry powder for heat.,claude-sonnet
 maggi,Maggi,Japanese Soy Sauce,"Shoyu is a salty, savory, dark soy sauce that gives a similar brown depth, but it is brewed rather than made from hydrolysed protein, so the flavor is not identical, and it contains soy and wheat.",claude-haiku
 maggi,Maggi,MSG (Monosodium Glutamate),"Ajinomoto is a pure glutamate seasoning that gives the savory umami note, but it has no salt or herb flavor, so add salt separately.",claude-haiku
 mahi_mahi,Mahi Mahi,Turbot,"Thick fillets hold together in a hot pan, though the taste is milder, so add lemon and herbs.",claude-haiku
@@ -2341,6 +2377,8 @@ maple_sugar,Maple Sugar,Coconut Sugar,Swap one to one; it is more caramel-like a
 maple_syrup,Maple Syrup,Cane Syrup,Swap one to one; it has a similar pourable texture and a mild cane flavor rather than maple.,claude-haiku
 maple_syrup,Maple Syrup,Brown Sugar,"Dissolve it in a little warm water to make a syrup; it lacks maple flavor, so the result tastes more molasses-like.",claude-haiku
 maraschino_liqueur,Maraschino Liqueur,Cherry Brandy,"Sweeter, red and more jammy.",claude-sonnet
+marash_pepper,Marash Pepper,Aleppo pepper,Similar fruity heat. Use 1:1.,claude-sonnet
+marash_pepper,Marash Pepper,Smoked paprika,Use about half. Smokier and less bright.,claude-sonnet
 margarita_mix,Margarita Mix,Key Lime Juice,Fresh Key lime juice gives the same sour citrus punch; add a little sugar or simple syrup to match the sweetness of the mix.,claude-haiku
 margarita_mix,Margarita Mix,Calamansi Juice,"Calamansi juice is tart and lime-like, so use it in the same amount and sweeten it a little to balance the sourness.",claude-haiku
 marinara_sauce,Marinara Sauce,Tomato Sauce,Plainer; add garlic and herbs.,claude-sonnet
@@ -2365,6 +2403,8 @@ masala,Masala,Mild Curry Powder,"Milder and more uniform than most masalas, so i
 mascarpone,Mascarpone,Cream Cheese,"Use it one-for-one but beat it with a little cream until smooth, since it is tangier and less rich, so the dessert will taste lighter.",claude-haiku
 mascarpone,Mascarpone,Ricotta Cheese,"Use it one-for-one after draining and blending it smooth, though it is grainier and less rich, so add a little cream if the recipe needs richness.",claude-haiku
 mascarpone,Mascarpone,Whipped Cream Cheese,"Use it one-for-one in no-bake fillings, since it is lighter and fluffier, so the filling will be softer.",claude-haiku
+mastic,Mastic,Cardamom,"Warm and sweet, but not piney; start with a small pinch.",claude-sonnet
+mastic,Mastic,Vanilla extract,"Adds sweetness and aroma to the dough, but no resin note.",claude-sonnet
 mate,Mate,Green Tea,Similar grassy bitterness with less smokiness and usually less caffeine.,claude-sonnet
 mate,Mate,Coffee,Comparable caffeine lift with a roasted flavor.,claude-sonnet
 matsutake_mushroom,Matsutake Mushroom,Black Trumpet Mushroom,"Fruity and smoky but darker and thinner, so it adds depth without matsutake's spicy pine note.",claude-haiku
@@ -2466,6 +2506,8 @@ mirin,Mirin,Sake,"A dry rice wine, so it is the closest base; add a pinch of sug
 mirin,Mirin,Sweet Sherry,"Sweet and mellow, so it adds sweetness without the rice taste, and it is not an exact match.",claude-haiku
 miso,Miso,Red Miso,"Stronger and saltier than white miso, so use it where a deeper savory flavor fits; use the same amount.",claude-haiku
 miso,Miso,White Miso,"Milder and sweeter, so it suits gentle dressings or soups; use a little more to get the same depth.",claude-haiku
+mitmita,Mitmita,Cayenne,Use a small pinch and add cardamom and cloves for warmth.,claude-sonnet
+mitmita,Mitmita,Chili powder,Use the same amount and add a little salt.,claude-sonnet
 mitsuba,Mitsuba,Celery Leaf,"Celery leaf has a similar green, slightly bitter note that suits the same soups and salads, so use it in the same amount.",claude-haiku
 mitsuba,Mitsuba,Parsley,"Parsley is milder and lacks the celery-like note, so add a little more and use it as a finishing garnish.",claude-haiku
 mixed_berry,Mixed Berry,Blackberry,"Tart and deep-flavored, so use it for the darker, tangier part of the mix; its seeds are more noticeable than in strawberries.",claude-haiku
@@ -2500,6 +2542,8 @@ monkfish_fillet,Monkfish Fillet,Wild Salmon,"Oilier and flakier than monkfish, s
 monterey_jack_cheese,Monterey Jack Cheese,Colby Jack Cheese,Use it one-for-one; it is a marbled blend that melts similarly and tastes nearly as mild.,claude-haiku
 monterey_jack_cheese,Monterey Jack Cheese,Muenster Cheese,Use it one-for-one for melting; it is also mild and creamy and melts smoothly.,claude-haiku
 monterey_jack_cheese,Monterey Jack Cheese,Mild Cheddar Cheese,"Use it one-for-one for melting; it is firmer and a little tangier, so the melt is less creamy.",claude-haiku
+montreal_steak_seasoning,Montreal Steak Seasoning,Black pepper,Mix with coarse salt and garlic powder for a similar rub.,claude-sonnet
+montreal_steak_seasoning,Montreal Steak Seasoning,Garlic powder,Mix with coarse salt and black pepper for a similar rub.,claude-sonnet
 moong_dal,Moong Dal,Red Lentil,"Swap 1:1, since it is red, mild and cooks to a similar soft, creamy stew, though its color changes the dish.",claude-haiku
 moong_dal,Moong Dal,Yellow Lentil,"Swap 1:1 in soups and dals, though it holds its shape a little better than moong dal.",claude-haiku
 moose,Moose,Venison,"Use it in the same recipes by weight, since venison is similar in taste and leanness, so the swap is close.",claude-haiku
@@ -2528,6 +2572,8 @@ mugwort,Mugwort,Ground Rosemary,"Rosemary is piney and strong with no bitterness
 mugwort,Mugwort,Dried Leaf Thyme,"Thyme is milder and earthier with a little less bitterness, so use it in similar amounts for fatty meats or fish.",claude-haiku
 muhammara,Muhammara,Romesco Sauce,"Spanish pepper and nut sauce, sharper with vinegar.",claude-sonnet
 muhammara,Muhammara,Hummus,"Creamier and milder, without tree nuts.",claude-sonnet
+mulato_chili,Mulato Chili,Ancho chili,Closest match. Use 1:1 in mole and sauces.,claude-sonnet
+mulato_chili,Mulato Chili,Pasilla chili,Similar dark fruit and raisin notes. Use 1:1.,claude-sonnet
 mulberry,Mulberry,Sweet Cherry,"Sweet and juicy with a similar soft flesh, so use it in pies and syrups, though cherries have pits to remove.",claude-haiku
 mulberry,Mulberry,Grape,"Sweet and juicy, a plain swap in fresh fruit or jams, though it lacks the mulberry's gentle, rich flavor.",claude-haiku
 mule_deer,Mule Deer,Elk,"Elk is a close relative with lean red meat and a similar taste, so use it cup for cup with the same cook times.",claude-haiku
@@ -2549,6 +2595,8 @@ mushroom,Mushroom,Oyster Mushroom,"Softer and more delicate, so cook it briefly 
 mushroom,Mushroom,Shiitake,"Stronger and woodier, so discard the tough stems and use the caps.",claude-haiku
 mushroom_cap,Mushroom Cap,Cremini Mushroom,"Usually the same brown cap, so use it whole or sliced as the recipe asks.",claude-haiku
 mushroom_cap,Mushroom Cap,Shiitake,"Its cap is the part most often used in cooking, so it swaps in directly with a stronger, woodier taste.",claude-haiku
+mushroom_powder,Mushroom Powder,Dried porcini,Grind the dried mushrooms very fine in a spice grinder. Use about the same amount.,claude-sonnet
+mushroom_powder,Mushroom Powder,Soy sauce,Adds salt and savory depth. Use less salt elsewhere in the dish.,claude-sonnet
 mushroom_soy_sauce,Mushroom Soy Sauce,Soy Sauce,Plainer and lighter in color; add a pinch of mushroom powder or dried shiitake to bring back the earthy note.,claude-haiku
 mushroom_soy_sauce,Mushroom Soy Sauce,Tamari Soy Sauce,"Usually made with little or no wheat and thicker, so it fits well, though the mushroom note will be missing.",claude-haiku
 muskmelon,Muskmelon,White Peach,"White peach is juicy and floral-sweet and works in fruit salads, but it lacks the musky melon aroma.",claude-haiku
@@ -2691,6 +2739,8 @@ onion,Onion,Shallot,"Use about the same amount, a little less if it is large; it
 onion,Onion,Red Onion,"Use the same amount; it is sharper and more colorful, so it is best raw in salads and salsas rather than in long cooking.",claude-haiku
 onion_flake,Onion Flake,Shallot,"Use finely chopped fresh shallot, sautéed first, in a bit more than the flakes called for, since flakes are dried and concentrated; the result is milder and sweeter.",claude-haiku
 onion_flake,Onion Flake,Yellow Onion,"Use finely chopped fresh onion, sautéed first, in a larger amount than the flakes; it adds moisture and a sharper flavor.",claude-haiku
+onion_powder,Onion Powder,Onion,Use about 1 tablespoon finely minced fresh onion for each teaspoon of powder. Add it early so it softens.,claude-sonnet
+onion_powder,Onion Powder,Dried minced onion,Use the same amount and soak in a little water first if the dish is wet.,claude-sonnet
 onion_ring,Onion Ring,Sunburst Squash,"Slice into rings, batter the same way and fry; it is milder and more tender, so fry it for a shorter time to keep it from going soft.",claude-haiku
 onion_ring,Onion Ring,Taro,Slice thin and fry in batter; it is starchier and softer inside than onion and will not taste like onion.,claude-haiku
 onion_salt,Onion Salt,Seasoning Salt,"Seasoning salt is already salt with other spices in it, so use it in the same amount and taste for extra onion flavour.",claude-haiku
@@ -3123,6 +3173,8 @@ pumpernickel_bread,Pumpernickel Bread,Rye Bread,"The same sour, earthy rye flavo
 pumpernickel_bread,Pumpernickel Bread,Multigrain Bread,"Mixed grains and seeds give a hearty bite, but the flavor lacks the deep, dark rye taste of pumpernickel.",claude-haiku
 pumpkin,Pumpkin,Squash,"Dense orange flesh that roasts and purees the same way, so it is a close swap in soups and pies.",claude-haiku
 pumpkin,Pumpkin,Kabocha Squash,"Drier and sweeter, so it needs less liquid in soups and purees.",claude-haiku
+pumpkin_pie_spice,Pumpkin Pie Spice,Mixed spice,Use the same amount. Add a little extra ginger if you like a sharper taste.,claude-sonnet
+pumpkin_pie_spice,Pumpkin Pie Spice,Cinnamon,"Add a pinch each of ground ginger, nutmeg and clove for every teaspoon of cinnamon.",claude-sonnet
 pumpkin_puree,Pumpkin Puree,Sweet Potato,"Cook and mash until smooth; it gives similar color and sweetness but a different flavor, so add a little spice.",claude-haiku
 pumpkin_seed,Pumpkin Seed,Sunflower Seed,"Similar crunch and a mild nutty taste; sunflower is a different allergen, so check with anyone who has allergies.",claude-haiku
 pumpkin_seed,Pumpkin Seed,Sesame Seed,"Small and nutty, so it works as a topping; lightly toast it first. Sesame is a common allergen that pumpkin seed does not contain.",claude-haiku
@@ -3193,6 +3245,8 @@ rapid_rise_yeast,Rapid Rise Yeast,Dry Yeast,"Works in the same amount, but it ri
 ras_el_hanout,Ras el Hanout,Garam Masala,"Warm and aromatic, but it leans toward cumin and coriander and lacks the floral notes, so use a little less.",claude-haiku
 ras_el_hanout,Ras el Hanout,Allspice,"Adds warmth and sweetness without the floral and cumin layers, so add a pinch of ground cumin.",claude-haiku
 ras_el_hanout,Ras el Hanout,Quatre Epices,"Warm and sweet like this blend, but without the chili heat or floral notes, so add a small pinch of cayenne.",claude-haiku
+rasam_powder,Rasam Powder,Black pepper,Use with cumin and coriander for the peppery base.,claude-sonnet
+rasam_powder,Rasam Powder,Chili powder,Add a pinch of cumin and coriander to match the earthy notes.,claude-sonnet
 raspberry,Raspberry,Loganberry,A raspberry-blackberry cross with a similar tart-sweet flavor and soft seeds; it swaps well in jams and desserts.,claude-haiku
 raspberry,Raspberry,Blackberry,"Similar seedy texture and tart-sweet taste, but darker and deeper, so it works well in cooked dishes or fruit mixes.",claude-haiku
 raspberry_brandy,Raspberry Brandy,Blackberry Brandy,"Another berry brandy with a similar deep fruit taste, though a little darker and less bright.",claude-haiku
@@ -3448,6 +3502,8 @@ saltine,Saltine,Pita Chip,"Also crisp and salted, but baked pita is thinner and 
 saltine,Saltine,Crouton,"Crunchy bread pieces with a softer bite; it is less salty, so add a pinch of salt.",claude-haiku
 sambal_ulek,Sambal Ulek,Sriracha,"Use about three quarters as much; it is thinner, sweeter and has garlic, so it adds a flavor sambal ulek does not have.",claude-haiku
 sambal_ulek,Sambal Ulek,Thai Chili Paste,"Use one to one; it is a close chili paste, though some brands add garlic or sugar, so taste before adding more.",claude-haiku
+sambar_powder,Sambar Powder,Garam masala,Use less heat and add a little chile powder for the earthy base.,claude-sonnet
+sambar_powder,Sambar Powder,Coriander,Add with chile and a pinch of cumin for a rough match.,claude-sonnet
 san_marzano_tomato,San Marzano Tomato,Italian Plum Tomato,"Another meaty plum type for sauce; use the same amount, though it may be less sweet depending on the variety.",claude-haiku
 san_marzano_tomato,San Marzano Tomato,Tomato,"A general tomato works in sauce but is juicier, so simmer it longer to thicken.",claude-haiku
 sansho_pepper,Sansho Pepper,Sichuan Peppercorn,"Citrusy and tingling, but its numbing buzz is stronger, so use less and taste as you go.",claude-haiku
@@ -3472,6 +3528,8 @@ savory,Savory,Summer Savory,"The same herb in its common form, so swap one for o
 savory,Savory,Herbes de Provence,"A blend that often includes savory with thyme and other herbs, so use a little less and expect a broader taste.",claude-haiku
 savoy_cabbage,Savoy Cabbage,Green Cabbage,"Firmer and smoother-leaved, with a bit more crunch and less tender crinkle; use it in slaws and braises the same way.",claude-haiku
 savoy_cabbage,Savoy Cabbage,Cavolo Nero,Also crinkled and tender but deeper and more bitter; cook it briefly in sautes to keep it mild.,claude-haiku
+sazon_seasoning,Sazón Seasoning,Garlic powder,Mix with cumin and oregano for a similar savory base.,claude-sonnet
+sazon_seasoning,Sazón Seasoning,Taco seasoning,Use a similar amount in beans and rice. It has more chili.,claude-sonnet
 scallion_green,Scallion Greens,Green Onion,"Same bright, mild bite; use the green tops only, or the whole plant if the recipe allows it.",claude-haiku
 scallion_green,Scallion Greens,Leek,"Its green tops are milder and sweeter, so slice them thin as a garnish; the taste is softer.",claude-haiku
 scallop,Scallop,King Prawn,"King prawn has sweet, firm flesh that sears well, though it cooks faster, so watch the color closely.",claude-haiku
@@ -3729,6 +3787,8 @@ spearmint,Spearmint,Scotch Spearmint,"A close cousin with a similar sweet mint f
 spearmint,Spearmint,Shiso,"Mint and basil flavored with a citrus lift, so use a similar amount and add it at the end.",claude-haiku
 speck,Speck,Prosciutto,Sweeter and unsmoked.,claude-sonnet
 speck,Speck,Bacon,Smokier and fattier; must be cooked.,claude-sonnet
+speculaas_spice,Speculaas Spice,Mixed spice,"A similar warm, sweet blend. Use it in equal amounts.",claude-sonnet
+speculaas_spice,Speculaas Spice,Cinnamon,Add a pinch of nutmeg and clove for a closer match.,claude-sonnet
 speculoos_cookie,Speculoos Cookie,Gingersnap,Sharper with more ginger.,claude-sonnet
 speculoos_cookie,Speculoos Cookie,Graham cracker,Milder and less sweet.,claude-sonnet
 spelt,Spelt,Hard Wheat,"Hard wheat berries are the closest swap, since both are wheat grains with gluten and a chewy bite, though spelt has a more nutty taste.",claude-haiku
@@ -4044,6 +4104,8 @@ tomato_juice,Tomato Juice,Tomato Puree,"Thicker and more concentrated, so thin i
 tomato_juice,Tomato Juice,Tomatoes in Juice,"Blend the tomatoes with their liquid and strain them for a smooth, thin result that is close to juice.",claude-haiku
 tomato_paste,Tomato Paste,Passata,"Thinner and smoother, so cook it longer to thicken it and deepen the flavor.",claude-haiku
 tomato_paste,Tomato Paste,Ketchup,"Sweeter and thinner with vinegar and sugar, so use a little and cut back on any added sugar.",claude-haiku
+tomato_powder,Tomato Powder,Tomato paste,Use about 1 tablespoon paste thinned with water for each teaspoon of powder. Taste as you go.,claude-sonnet
+tomato_powder,Tomato Powder,Sun-dried tomato,Chop finely and soak in warm water. Blend into the dish for a similar taste.,claude-sonnet
 tomato_puree,Tomato Puree,Tomatoes in Juice,"Blend the tomatoes until smooth, then simmer them down to match the puree's thickness; the taste is less concentrated.",claude-haiku
 tomato_puree,Tomato Puree,Tomato,"Blend fresh tomatoes and cook them down for a thick, fresher-tasting puree; it takes longer to thicken.",claude-haiku
 tomato_sauce,Tomato Sauce,Tomato Puree,"Thicker and more concentrated, so thin it with a little water or stock to reach a sauce's spoonable body.",claude-haiku
@@ -4098,6 +4160,8 @@ truffle,Truffle,Porcini Mushroom,"Nutty and earthy but without the truffle aroma
 truffle_oil,Truffle Oil,White Truffle Oil,"Gives the same finishing use with a white truffle scent, so the flavor shifts a little; add it at the end.",claude-haiku
 truffle_oil,Truffle Oil,Garlic Oil,"Adds a savory garlic note for finishing, but it has no truffle aroma, so pair it with mushrooms for earthiness.",claude-haiku
 truffle_oil,Truffle Oil,Walnut Oil,"Gives a nutty, earthy finish, but it adds tree nuts that truffle oil does not contain.",claude-haiku
+truffle_salt,Truffle Salt,Sea salt,Finish with a light pinch of sea salt and a few drops of truffle oil. Use the oil sparingly.,claude-sonnet
+truffle_salt,Truffle Salt,Mushroom,Add finely chopped dried mushroom and a little sea salt. The taste is earthy but lacks the truffle note.,claude-sonnet
 tteok,Tteok,Mochi,Softer and stretchier; can break down in sauce.,claude-sonnet
 tubetti,Tubetti,Cavatelli,"Cavatelli is a small, shaped pasta that works in soups and salads like tubetti, though it is not a tube and holds sauce differently.",claude-haiku
 tuna,Tuna,Sturgeon,"Firm and meaty, so it holds its shape when seared, though it has a milder, less bloody flavor than tuna.",claude-haiku
@@ -4154,6 +4218,8 @@ urad_dal,Urad Dal,Moong Dal,"It is mild and quick to soften, so it makes a light
 urad_dal,Urad Dal,Red Lentil,"It breaks down to a soft, thick mash in a creamy dal, with a milder, less earthy taste than urad dal.",claude-haiku
 urfa_biber,Urfa Biber,Aleppo Pepper,"It is a similar oily, fruity chili flake with moderate heat, so use the same amount, though it is a bit less smoky.",claude-haiku
 urfa_biber,Urfa Biber,Ancho Chili,"It adds a smoky, raisin-like sweetness, but it is milder and lacks the salty bite, so add a little more to reach the same heat.",claude-haiku
+vadouvan,Vadouvan,Curry powder,A similar warm base. Add a little extra onion powder.,claude-sonnet
+vadouvan,Vadouvan,Onion powder,Bloom in butter with a pinch of cumin and fenugreek.,claude-sonnet
 vanilla,Vanilla,Vanilla Extract,"Use it in similar amounts for most sweet dishes; it contains alcohol, so people who avoid alcohol should skip it.",claude-haiku
 vanilla,Vanilla,Vanilla Powder,"It is dry, so it will not change the wetness of a batter, and it gives the same vanilla flavor in a smaller amount.",claude-haiku
 vanilla_bean_paste,Vanilla Bean Paste,Vanilla Extract,"Gives the same vanilla flavor with no seed specks and less thickness, so use the same amount; extract is alcohol-based.",claude-haiku
@@ -4262,6 +4328,8 @@ watermelon,Watermelon,Cantaloupe,"Another sweet, juicy melon, but softer and den
 watermelon,Watermelon,Anjou Pear,"Crisp and juicy with a mild sweetness, lighter and less perfumed, so it suits fruit salads and drinks.",claude-haiku
 watermelon_radish,Watermelon Radish,Daikon Radish,Similar flavor but white throughout.,claude-sonnet
 watermelon_radish,Watermelon Radish,Red Radish,Sharper and smaller.,claude-sonnet
+wattleseed,Wattleseed,"Toasted hazelnut, ground","Similar roasted nut flavor, but lacks the coffee note.",claude-sonnet
+wattleseed,Wattleseed,Cocoa powder,Adds the chocolate note; use less and add a little ground nut.,claude-sonnet
 wax_apple,Wax Apple,Roseapple,"It is in the same family and similarly crisp and mild with a light floral taste, so swap one for one.",claude-haiku
 wax_apple,Wax Apple,Malay Apple,"It is in the same family and crisp and juicy, so use it one for one.",claude-haiku
 wax_bean,Wax Bean,Green Bean,"It is a green-pod version with the same crisp snap, a little greener and less sweet, so swap one for one.",claude-haiku

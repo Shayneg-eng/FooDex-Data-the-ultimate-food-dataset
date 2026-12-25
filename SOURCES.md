@@ -16,7 +16,7 @@ FooDex Data combines several public sources with model-generated content. **This
 | Recipe co-occurrence and recipe counts | Yummly "What's Cooking" (Kaggle) and Epicurious (Kaggle upload of a site scrape) | unclear: no license stated; only counts, no recipe text |
 | Nutrition and portion weights (`food_nutrition_per_100g.csv`, `food_portions.csv`) | USDA FoodData Central, SR Legacy (April 2018) | public domain, CC0 1.0 |
 | Kitchen notes, substitutes, other names, season months, and the food-to-USDA matching | generated with Claude models | ours |
-| Pairing review, food hierarchy, the 176 newest foods | generated with Claude models | ours |
+| Pairing review, food hierarchy, the 210 newest foods | generated with Claude models | ours |
 | Tags, origins, cuisines, flavor profiles, pair labels | generated with DeepSeek models, plus about 3,900 hand-made pair labels | ours |
 
 Credit to give when you use this dataset: FooDex Data, built on FooDB, FlavorDB, FlavorGraph, ChemTastesDB, USDA FoodData Central, Wikidata and Wikipedia.

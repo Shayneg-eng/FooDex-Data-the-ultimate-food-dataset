@@ -56,7 +56,7 @@ def new_fig(W, H, title, take, sub):
     fig.add_artist(Line2D([0.55 / W, 1 - 0.55 / W], [1 - (HDR - 0.02) / H] * 2, color=RULE, lw=1))
     fig.text(0.55 / W, 0.32 / H, "FooDex Data", fontproperties=title_fp(11), color=INK, va="center")
     fig.text(1.95 / W, 0.32 / H, f"{REPO}  ·  CC BY-NC-SA 4.0", fontsize=8.8, color=MUTE, va="center")
-    fig.text(1 - 0.55 / W, 0.32 / H, "2,415 foods  ·  2.9 million pair scores", fontsize=8.8, color=MUTE, va="center", ha="right")
+    fig.text(1 - 0.55 / W, 0.32 / H, "2,449 foods  ·  3.0 million pair scores", fontsize=8.8, color=MUTE, va="center", ha="right")
     return fig
 
 
@@ -191,11 +191,11 @@ def pairing_map(k, name, title, take, sub, cat_keep, n_food, guide_l=0.7):
 CATS1 = ["fruit", "beverage_alcohol", "dairy_egg", "meat_poultry", "seafood", "vegetable", "herb_spice", "grain_pasta_bread"]
 pairing_map(1, "01_pairing_map.png", "Foods that go well together sit close",
             "Sweet and savory foods settle into separate continents, and seafood sits on an island of its own.",
-            "A map of all 2,415 foods built only from how well they pair with each other (UMAP on 2.9 million pair scores). Closer dots are better partners.\nNothing about colour or food group was given to the map. Darker ground means more foods packed together.",
+            "A map of all 2,449 foods built only from how well they pair with each other (UMAP on 3.0 million pair scores). Closer dots are better partners.\nNothing about colour or food group was given to the map. Darker ground means more foods packed together.",
             CATS1, 55, guide_l=10.4)
 pairing_map(2, "02_pairing_map_habits.png", "Foods with the same pairing habits sit close",
             "Laid out by who they pair with, meat, seafood and sweet foods each pull into clusters of their own.",
-            "The same 2,415 foods, placed by how similar their whole pairing profile is rather than by whether two foods pair with each other.\nFoods that behave alike land together. Charts 09 and 10 zoom in on the neighbourhoods around familiar foods.",
+            "The same 2,449 foods, placed by how similar their whole pairing profile is rather than by whether two foods pair with each other.\nFoods that behave alike land together. Charts 09 and 10 zoom in on the neighbourhoods around familiar foods.",
             ["seafood", "fruit", "meat_poultry", "grain_pasta_bread", "dairy_egg", "vegetable"], 50, guide_l=10.4)
 
 # ------------------------------------------------------------------ 3: food groups on the map
@@ -228,7 +228,7 @@ blk = [order_idx[i * b_:(i + 1) * b_] for i in range(K)]
 blk_ss = np.array([ss[ix].mean() for ix in blk])
 blk_cat = [max(set(cats[ix]), key=list(cats[ix]).count) for ix in blk]
 W, H = 14.2, 15.9
-fig = new_fig(W, H, "All 2.9 million pairs in one picture",
+fig = new_fig(W, H, "All 3.0 million pairs in one picture",
               "Seafood against sweeteners, cocoa and fruit is the clearest clash. Nearly everything savory goes with everything savory.",
               "Foods are sorted so similar foods sit together. Blue means a good pairing, raspberry a clash. The big raspberry blocks are sweet foods against seafood and meat.\nThe strips on the top and left edge show how sweet (orange) or savory (teal) each food is.")
 S_ = 11.4
@@ -300,7 +300,7 @@ fe = sorted(D["feat"], key=lambda e: e["sim"])
 W, H = 16.6, 11.2
 fig = new_fig(W, H, "What makes a pair work?",
               "Like goes with like: two foods that match in sweetness are far more likely to pair well (correlation +0.54).",
-              "Left and middle: correlation of each flavor feature with the pairing score across all 2.9 million pairs. Middle: when both foods are strong in it,\nthe score drops for sweet, fruity and briny and rises for earthy and umami. Right: the more different two flavor profiles are, the worse the pair.")
+              "Left and middle: correlation of each flavor feature with the pairing score across all 3.0 million pairs. Middle: when both foods are strong in it,\nthe score drops for sweet, fruity and briny and rises for earthy and umami. Right: the more different two flavor profiles are, the worse the pair.")
 
 
 def bars(ax, key, show_names, note):
@@ -343,7 +343,7 @@ nz = int(((sp == 0) & (cl == 0)).sum())
 W, H = 15.4, 11.2
 fig = new_fig(W, H, "Friendly foods and picky foods",
               "Stocks, beef and lamb go with a large share of the pantry. Chocolate and cream desserts clash with half of it.",
-              "Right means a food pairs strongly with many other foods. Up means it clashes with many. Most of the 2,415 foods sit in the bottom-left corner, agreeable but not special.")
+              "Right means a food pairs strongly with many other foods. Up means it clashes with many. Most of the 2,449 foods sit in the bottom-left corner, agreeable but not special.")
 ax = ax_in(fig, W, H, 1.2, 1.2, W - 1.9, H - HDR - 1.45)
 ax.scatter(sp, cl, s=15, c=DOT_OFF, linewidths=0, alpha=0.95, zorder=2)
 ax.scatter(sp[friendly], cl[friendly], s=80, c=INDIGO, edgecolors=PAPER, linewidths=1.3, zorder=5)
@@ -427,6 +427,6 @@ neighbourhoods(2, "09_look_alikes_sit_together.png", "Look-alikes sit together",
                ["Strawberry", "Salmon", "Beef", "Cheddar Cheese", "Rice", "Lemon", "Chocolate", "Soy Sauce"])
 neighbourhoods(1, "10_partners_sit_together.png", "Partners sit together",
                "On the partner map, a food's neighbours are the foods that pair best with it.",
-               "Same close-up idea, on the first map. Here close does not mean alike, it means a good pairing: wine lands by the roast, lamb by its spices,\nvanilla by the white chocolate. Nothing here was fed in by hand, it all falls out of the 2.9 million pair scores.",
+               "Same close-up idea, on the first map. Here close does not mean alike, it means a good pairing: wine lands by the roast, lamb by its spices,\nvanilla by the white chocolate. Nothing here was fed in by hand, it all falls out of the 3.0 million pair scores.",
                ["Red Wine", "Lamb", "Peanut Butter", "Honey", "Cumin", "Vanilla", "Strawberry", "Shrimp"],
                note=lambda i, nb, same: "its 12 closest foods on the map")

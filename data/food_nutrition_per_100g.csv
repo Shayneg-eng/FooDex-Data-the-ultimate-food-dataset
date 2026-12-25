@@ -786,6 +786,7 @@ jackfruit,Jackfruit,174687,"Jackfruit, raw",usda_match,95.0,1.72,0.64,23.25,1.5,
 jaggery,Jaggery,169655,"Sugars, granulated",from_parent:sugar,387.0,0.0,0.0,99.98,0.0,99.8,0.0,0.0,1.0,2.0,1.0,0.05,0.0,0.0
 jalapeno,Jalapeno,168576,"Peppers, jalapeno, raw",usda_match,29.0,0.91,0.37,6.5,2.8,4.12,0.09,0.0,3.0,248.0,12.0,0.25,118.6,54.0
 jam,Jam,169641,Jams and preserves,usda_match,278.0,0.37,0.07,68.86,1.1,48.5,0.01,0.0,32.0,77.0,20.0,0.49,8.8,0.0
+jamaican_curry_powder,Jamaican Curry Powder,170924,"Spices, curry powder",from_parent:curry_powder,325.0,14.29,14.01,55.83,53.2,2.76,1.65,0.0,52.0,1170.0,525.0,19.1,0.7,1.0
 jamaican_rum,Jamaican Rum,174817,"Alcoholic beverage, distilled, rum, 80 proof",usda_match,231.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,0.0,0.12,0.0,0.0
 japanese_chestnut,Japanese Chestnut,169413,"Nuts, chestnuts, japanese, raw",usda_match,154.0,2.25,0.53,34.91,,,0.08,0.0,14.0,329.0,31.0,1.45,26.3,2.0
 japanese_cucumber,Japanese Cucumber,168409,"Cucumber, with peel, raw",usda_match,15.0,0.65,0.11,3.63,0.5,1.67,0.04,0.0,2.0,147.0,16.0,0.28,2.8,5.0
@@ -908,6 +909,7 @@ macaroni,Macaroni,169736,"Pasta, dry, enriched",usda_match,371.0,13.04,1.51,74.6
 mace,Mace,170927,"Spices, mace, ground",usda_match,475.0,6.71,32.38,50.5,20.2,,9.51,0.0,80.0,463.0,252.0,13.9,21.0,40.0
 mackerel,Mackerel,175119,"Fish, mackerel, Atlantic, raw",usda_match,205.0,18.6,13.89,0.0,0.0,0.0,3.26,70.0,90.0,314.0,12.0,1.63,0.4,50.0
 mackerel_fillet,Mackerel Fillet,175119,"Fish, mackerel, Atlantic, raw",usda_match,205.0,18.6,13.89,0.0,0.0,0.0,3.26,70.0,90.0,314.0,12.0,1.63,0.4,50.0
+madras_curry_powder,Madras Curry Powder,170924,"Spices, curry powder",from_parent:curry_powder,325.0,14.29,14.01,55.83,53.2,2.76,1.65,0.0,52.0,1170.0,525.0,19.1,0.7,1.0
 mahi_mahi,Mahi Mahi,171959,"Fish, mahimahi, raw",usda_match,85.0,18.5,0.7,0.0,0.0,,0.19,73.0,88.0,416.0,15.0,1.13,0.0,54.0
 mahi_mahi_fillet,Mahi Mahi Fillet,171959,"Fish, mahimahi, raw",usda_match,85.0,18.5,0.7,0.0,0.0,,0.19,73.0,88.0,416.0,15.0,1.13,0.0,54.0
 maida_flour,Maida Flour,169761,"Wheat flour, white, all-purpose, unenriched",usda_match,364.0,10.33,0.98,76.31,2.7,0.27,0.15,0.0,2.0,107.0,15.0,1.17,0.0,0.0
@@ -925,6 +927,7 @@ mango_salsa,Mango Salsa,174524,"Sauce, salsa, ready-to-serve",from_parent:salsa,
 manicotti_shell,Manicotti Shells,169736,"Pasta, dry, enriched",usda_match,371.0,13.04,1.51,74.67,3.2,2.67,0.28,0.0,6.0,223.0,21.0,3.3,0.0,0.0
 maple_sugar,Maple Sugar,169658,"Sugars, maple",usda_match,354.0,0.1,0.2,90.9,0.0,84.87,0.04,0.0,11.0,274.0,90.0,1.61,0.0,0.0
 maple_syrup,Maple Syrup,169661,"Syrups, maple",usda_match,260.0,0.04,0.06,67.04,0.0,60.46,0.01,0.0,12.0,212.0,102.0,0.11,0.0,0.0
+marash_pepper,Marash Pepper,170932,"Spices, pepper, red or cayenne",from_parent:chili_flake,318.0,12.01,17.27,56.63,27.2,10.34,3.26,0.0,30.0,2014.0,148.0,7.8,76.4,2081.0
 marinara_sauce,Marinara Sauce,171192,"Sauce, pasta, spaghetti/marinara, ready-to-serve",usda_match,50.0,1.39,1.61,7.43,1.8,4.91,0.22,2.0,437.0,320.0,26.0,0.73,2.0,31.0
 marjoram,Marjoram,170928,"Spices, marjoram, dried",usda_match,271.0,12.66,7.04,60.56,40.3,4.09,0.53,0.0,77.0,1522.0,1990.0,82.71,51.4,403.0
 marmalade,Marmalade,168819,"Marmalade, orange",usda_match,246.0,0.3,0.0,66.3,0.7,60.0,0.0,0.0,56.0,37.0,38.0,0.15,4.8,3.0
@@ -986,6 +989,7 @@ mountain_papaya,Mountain Papaya,169926,"Papayas, raw",from_parent:papaya,43.0,0.
 mountain_yam,Mountain Yam,168432,"Mountain yam, hawaii, raw",usda_match,67.0,1.34,0.1,16.3,2.5,0.31,0.02,0.0,13.0,418.0,26.0,0.44,2.6,
 mozzarella_cheese,Mozzarella Cheese,170845,"Cheese, mozzarella, whole milk",usda_match,299.0,22.17,22.14,2.4,0.0,0.0,13.9,79.0,486.0,76.0,505.0,0.44,0.0,179.0
 muenster_cheese,Muenster Cheese,171245,"Cheese, muenster",usda_match,368.0,23.41,30.04,1.12,0.0,1.12,19.11,96.0,628.0,134.0,717.0,0.41,0.0,298.0
+mulato_chili,Mulato Chili,169396,"Peppers, ancho, dried",from_parent:ancho_chili,281.0,11.86,8.2,51.42,21.6,,0.82,0.0,43.0,2411.0,61.0,10.93,2.0,1022.0
 mulberry,Mulberry,169913,"Mulberries, raw",usda_match,43.0,1.44,0.39,9.8,1.7,8.1,0.03,0.0,10.0,194.0,39.0,1.85,36.4,1.0
 mule_deer,Mule Deer,173855,"Game meat, deer, raw",usda_match,120.0,22.96,2.42,0.0,0.0,0.0,0.95,85.0,51.0,318.0,5.0,3.4,0.0,0.0
 mullet,Mullet,175123,"Fish, mullet, striped, raw",usda_match,117.0,19.35,3.79,0.0,0.0,0.0,1.12,49.0,65.0,357.0,41.0,1.02,1.2,37.0
