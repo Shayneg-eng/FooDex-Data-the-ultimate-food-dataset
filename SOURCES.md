@@ -14,6 +14,8 @@ FooDex Data combines several public sources with model-generated content. **This
 | Descriptions, a few | CooksInfo, Sporked, Healthline | paraphrased only (see `blurb_match`); original texts are not licensed to us |
 | Descriptions, the rest | model-written | CC BY-SA 4.0 (our own) |
 | Recipe co-occurrence and recipe counts | Yummly "What's Cooking" (Kaggle) and Epicurious (Kaggle upload of a site scrape) | unclear: no license stated; only counts, no recipe text |
+| Nutrition and portion weights (`food_nutrition_per_100g.csv`, `food_portions.csv`) | USDA FoodData Central, SR Legacy (April 2018) | public domain, CC0 1.0 |
+| Kitchen notes, substitutes, other names, season months, and the food-to-USDA matching | generated with Claude Haiku | ours |
 | Tags, origins, cuisines, flavor profiles, pair labels | generated with DeepSeek models, plus 4,012 hand-made pair labels | ours |
 
 Credit to give when you use this dataset: FooDex Data, built on FooDB, FlavorDB, FlavorGraph, ChemTastesDB, USDA FoodData Central, Wikidata and Wikipedia.
