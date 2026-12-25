@@ -1,0 +1,210 @@
+ingredient_id,change,before,after
+agar,category,vegetable,other
+arrowroot,category,vegetable,grain_pasta_bread
+bottlegourd,name,Bottlegourd,Bottle Gourd
+carob,category,vegetable,fruit
+chive,category,vegetable,herb_spice
+collard_green,name,Collard Green,Collard Greens
+corn_tortilla,category,vegetable,grain_pasta_bread
+groundcherry,category,vegetable,fruit
+jute,name,Jute,Jute Leaves
+kernel_corn_drain,name,Kernel Corn Drain,Drained Canned Corn
+mustard_green,name,Mustard Green,Mustard Greens
+pickle_juice,category,vegetable,condiment_sauce
+pickle_relish,category,vegetable,condiment_sauce
+potato_flour,category,vegetable,grain_pasta_bread
+potato_starch,category,vegetable,grain_pasta_bread
+sweet_pickle_relish,category,vegetable,condiment_sauce
+tomato_juice,category,vegetable,beverage_alcohol
+tomato_sauce,category,vegetable,condiment_sauce
+turnip_green,name,Turnip Green,Turnip Greens
+white_corn_tortilla,category,vegetable,grain_pasta_bread
+banana_leaf,category,fruit,vegetable
+coconut_flour,category,fruit,grain_pasta_bread
+cranberry_sauce,category,fruit,condiment_sauce
+elliott_s_blueberry,name,Elliott S Blueberry,Elliott Blueberry
+evaporated_cane_juice,category,fruit,sweetener
+grape_leaf,category,fruit,vegetable
+hogplum,name,Hogplum,Hog Plum
+lemonade,category,fruit,beverage_alcohol
+lemonade_concentrate,category,fruit,beverage_alcohol
+limeade,category,fruit,beverage_alcohol
+limeade_concentrate,category,fruit,beverage_alcohol
+mango_chutney,category,fruit,condiment_sauce
+preserved_lemon,category,fruit,condiment_sauce
+raspberry_sauce,category,fruit,condiment_sauce
+roseapple,name,Roseapple,Rose Apple
+capers,category,herb_spice,condiment_sauce
+dock,category,herb_spice,vegetable
+mate,category,herb_spice,cocoa_coffee_tea
+red_chili,category,herb_spice,vegetable
+rose_hip,category,herb_spice,fruit
+white_mulberry,category,herb_spice,fruit
+spring_roll,category,grain_pasta_bread,other
+marzipan,category,sweetener,other
+chocolate_wafer_cooky,category,cocoa_coffee_tea,other
+cocoa_liquor,name,Cocoa liquor (chocolate liquor),Cocoa Liquor
+coffee_granule,name,Coffee granule (instant coffee),Instant Coffee
+coffee_mocha,name,Coffee mocha (caffe mocha),Caffe Mocha
+espresso_powder,name,Espresso powder (instant espresso),Espresso Powder
+green_tea_powder,name,Green tea powder (matcha),Matcha
+oil_black_olive,name,Oil- Black Olive,Black Olive Oil
+oil_seed_camellia,name,Oil-Seed Camellia,Camellia Seed Oil
+bacon_fat,category,meat_poultry,fat_oil
+beef_base,category,meat_poultry,condiment_sauce
+beef_consomme,category,meat_poultry,condiment_sauce
+beef_dripping,category,meat_poultry,fat_oil
+beef_gravy,category,meat_poultry,condiment_sauce
+beef_processed,name,Beef Processed,Processed Beef
+bone_in_ham,name,Bone in Ham,Bone-In Ham
+chicken_base,category,meat_poultry,condiment_sauce
+chicken_bouillon,category,meat_poultry,condiment_sauce
+chicken_bouillon_granule,category,meat_poultry,condiment_sauce
+duck_fat,category,meat_poultry,fat_oil
+goose_fat,category,meat_poultry,fat_oil
+meat_sauce,category,meat_poultry,condiment_sauce
+nuoc_cham,category,meat_poultry,condiment_sauce
+pork_fat,category,meat_poultry,fat_oil
+pork_and_bean,category,meat_poultry,other
+pork_and_bean,name,Pork and Bean,Pork and Beans
+sukiyaki,category,meat_poultry,other
+amaretti,category,other,grain_pasta_bread
+bawang_goreng,category,other,vegetable
+biscotti,category,other,grain_pasta_bread
+bloody_mary_mix,category,other,beverage_alcohol
+candied_fruit,category,other,fruit
+candied_peel,category,other,fruit
+cannoli_shell,category,other,grain_pasta_bread
+caramel,category,other,sweetener
+cooky,category,other,grain_pasta_bread
+cooky,name,Cooky,Cookie
+crepe,category,other,grain_pasta_bread
+crostini,category,other,grain_pasta_bread
+dorito,category,other,grain_pasta_bread
+french_fry,category,other,vegetable
+frosting,category,other,sweetener
+ganache,category,other,sweetener
+granola,category,other,grain_pasta_bread
+guacamole,category,other,condiment_sauce
+hash_brown,category,other,vegetable
+jelly,category,other,fruit
+konnyaku,category,other,vegetable
+ladyfinger,category,other,grain_pasta_bread
+lily_bud,category,other,vegetable
+liquid_smoke,category,other,herb_spice
+maggi,category,other,condiment_sauce
+margarita_mix,category,other,beverage_alcohol
+nutella,category,other,condiment_sauce
+oleo,category,other,fat_oil
+oleo,name,Oleo,Margarine
+oreo_cooky,category,other,grain_pasta_bread
+panettone,category,other,grain_pasta_bread
+pappadam,category,other,grain_pasta_bread
+pastry_shell,category,other,grain_pasta_bread
+pico_de_gallo,category,other,condiment_sauce
+rose_petal,category,other,herb_spice
+sofrito,category,other,condiment_sauce
+sprinkle,category,other,sweetener
+tart_shell,category,other,grain_pasta_bread
+tater_tot,category,other,vegetable
+toast,category,other,grain_pasta_bread
+vegan_cheese,category,other,dairy_egg
+vegan_parmesan_cheese,category,other,dairy_egg
+vegan_sour_cream,category,other,dairy_egg
+verjus,category,other,fruit
+wafer,category,other,grain_pasta_bread
+white_frosting,category,other,sweetener
+oyster_sauce,category,seafood,condiment_sauce
+snail,category,seafood,meat_poultry
+soft_shelled_crab,name,Soft Shelled Crab,Soft-Shell Crab
+true_sole,name,True Sole,Dover Sole
+almond_paste,category,condiment_sauce,other
+chocolate_glaze,category,condiment_sauce,sweetener
+dry_mustard,category,condiment_sauce,herb_spice
+hedge_mustard,category,condiment_sauce,vegetable
+koji,category,condiment_sauce,fungus
+thai_chili,category,condiment_sauce,vegetable
+vanilla_bean_paste,category,condiment_sauce,herb_spice
+almond_milk,category,legume_nut_seed,dairy_egg
+annatto_seed,category,legume_nut_seed,herb_spice
+bean_dip,category,legume_nut_seed,condiment_sauce
+black_bean_sauce,category,legume_nut_seed,condiment_sauce
+chop_fine_pecan,name,Chopped Fine Pecan,Finely Chopped Pecan
+coffee_bean,category,legume_nut_seed,cocoa_coffee_tea
+green_bean,category,legume_nut_seed,vegetable
+green_pea,category,legume_nut_seed,vegetable
+nigella_seed,category,legume_nut_seed,herb_spice
+pea,category,legume_nut_seed,vegetable
+soy_cream,category,legume_nut_seed,dairy_egg
+soy_milk,category,legume_nut_seed,dairy_egg
+soy_yogurt,category,legume_nut_seed,dairy_egg
+wax_bean,category,legume_nut_seed,vegetable
+winged_bean,category,legume_nut_seed,vegetable
+yardlong_bean,category,legume_nut_seed,vegetable
+yellow_bean_sauce,category,legume_nut_seed,condiment_sauce
+angostura_bitter,name,Angostura Bitter,Angostura Bitters
+coffee,category,beverage_alcohol,cocoa_coffee_tea
+buttercream_frosting,category,dairy_egg,other
+cheese_sauce,category,dairy_egg,condiment_sauce
+comte,name,Comte Cheese,Comté Cheese
+cream_cheese_frosting,category,dairy_egg,other
+almond_extract,allergens,contains-tree-nut,contains-alcohol|contains-tree-nut
+amaretti,allergens,contains-egg|contains-milk|contains-tree-nut,contains-egg|contains-tree-nut
+anise_extract,allergens,,contains-alcohol
+asafoetida,allergens,,contains-gluten
+biscuit,allergens,contains-gluten,contains-gluten|contains-milk
+biscuit_dough,allergens,contains-egg|contains-gluten|contains-milk,contains-gluten|contains-milk
+bittersweet_chocolate,allergens,,contains-soy
+bouillon_cube,allergens,,contains-gluten
+bourbon_whiskey,allergens,contains-alcohol,contains-alcohol|contains-gluten
+chicken_strip,allergens,contains-gluten,contains-egg|contains-gluten
+chinese_egg_noodle,allergens,contains-egg|contains-gluten|contains-milk,contains-egg|contains-gluten
+chinese_sausage,allergens,contains-gluten|contains-soy,contains-alcohol|contains-gluten|contains-soy
+chocolate_spread,allergens,contains-milk|contains-soy,contains-milk|contains-soy|contains-tree-nut
+coconut_amino,allergens,,contains-tree-nut
+coconut_extract,allergens,,contains-alcohol|contains-tree-nut
+coconut_oil,allergens,,contains-tree-nut
+coconut_rum,allergens,contains-alcohol,contains-alcohol|contains-tree-nut
+coconut_sugar,allergens,,contains-tree-nut
+crisco,allergens,,contains-soy
+digestive_biscuit,allergens,contains-gluten,contains-gluten|contains-milk
+drambuie,allergens,contains-alcohol,contains-alcohol|contains-gluten
+egg_noodle,allergens,contains-egg|contains-gluten|contains-milk,contains-egg|contains-gluten
+english_mustard,allergens,,contains-gluten
+gingersnap_crumb,allergens,contains-gluten,contains-egg|contains-gluten|contains-milk
+gnocchi,allergens,contains-egg|contains-gluten|contains-milk,contains-egg|contains-gluten
+gochujang,allergens,contains-soy,contains-gluten|contains-soy
+grana_padano,allergens,contains-milk,contains-egg|contains-milk
+green_curry_paste,allergens,,contains-shellfish
+irish_cream_liqueur,allergens,contains-alcohol|contains-milk,contains-alcohol|contains-gluten|contains-milk
+irish_whiskey,allergens,contains-alcohol,contains-alcohol|contains-gluten
+italian_seasoned_breadcrumb,allergens,contains-gluten,contains-gluten|contains-milk
+jellyfish,allergens,contains-fish,
+kimchi,allergens,,contains-fish|contains-shellfish
+mexican_chocolate,allergens,contains-milk|contains-tree-nut,contains-soy|contains-tree-nut
+mincemeat,allergens,contains-gluten|contains-milk,contains-alcohol|contains-gluten
+oleo,allergens,,contains-milk|contains-soy
+oyster_sauce,allergens,contains-shellfish,contains-gluten|contains-shellfish|contains-soy
+panang_curry_paste,allergens,,contains-shellfish
+pappardelle,allergens,contains-egg|contains-gluten|contains-milk,contains-egg|contains-gluten
+peanut_sauce,allergens,contains-peanut,contains-peanut|contains-soy
+peppermint_extract,allergens,,contains-alcohol
+ponzu,allergens,contains-gluten|contains-soy,contains-fish|contains-gluten|contains-soy
+potato_gnocchi,allergens,contains-gluten,contains-egg|contains-gluten
+puff_pastry,allergens,contains-egg|contains-gluten|contains-milk,contains-gluten|contains-milk
+red_curry_paste,allergens,,contains-shellfish
+refrigerated_piecrust,allergens,contains-egg|contains-gluten|contains-milk,contains-gluten
+sea_cucumber,allergens,contains-fish,
+spring_roll,allergens,contains-egg|contains-gluten|contains-milk,contains-egg|contains-gluten
+stone_ground_mustard,allergens,contains-gluten,
+sukiyaki,allergens,contains-gluten|contains-soy,contains-alcohol|contains-gluten|contains-soy
+tapenade,allergens,,contains-fish
+thai_chili_paste,allergens,,contains-shellfish
+tonkatsu_sauce,allergens,contains-gluten,contains-gluten|contains-soy
+vanilla_wafer,allergens,contains-gluten,contains-egg|contains-gluten|contains-milk
+white_frosting,allergens,contains-egg|contains-gluten|contains-milk,contains-egg|contains-milk
+wide_egg_noodle,allergens,contains-egg|contains-gluten|contains-milk,contains-egg|contains-gluten
+wonton_wrapper,allergens,contains-egg|contains-gluten|contains-milk,contains-egg|contains-gluten
+yellow_bean_sauce,allergens,contains-soy,contains-gluten|contains-soy
+yellow_curry_paste,allergens,,contains-shellfish
+coconut_water,allergens,,contains-tree-nut

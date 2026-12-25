@@ -1,0 +1,205 @@
+removed_id,removed_name,kept_id,kept_name
+chestnut_mushroom,Chestnut Mushroom,cremini_mushroom,Cremini Mushroom
+chinese_black_mushroom,Chinese Black Mushroom,shiitake,Shiitake
+ashgourd,Ash Gourd,wax_gourd,Wax Gourd
+asparagus_spear,Asparagus Spear,asparagus,Asparagus
+beetroot,Beetroot,beet,Beet
+bitter_gourd,Bitter Gourd,bitter_melon,Bitter Melon
+black_cabbage,Black Cabbage,cavolo_nero,Cavolo Nero
+boiling_potato,Boiling Potato,waxy_potato,Waxy Potato
+celery_root,Celery Root,celeriac,Celeriac
+chinese_cabbage,Chinese Cabbage,napa_cabbage,Napa Cabbage
+colocasia,Colocasia,taro,Taro
+cress,Cress,garden_cress,Garden Cress
+gai_lan,Gai Lan,chinese_broccoli,Chinese Broccoli
+garden_pea,Garden Pea,green_pea,Green Pea
+globe_artichoke,Globe Artichoke,artichoke,Artichoke
+hothouse_cucumber,Hothouse Cucumber,english_cucumber,English Cucumber
+idaho_potato,Idaho Potato,russet_potato,Russet Potato
+japanese_pumpkin,Japanese Pumpkin,kabocha_squash,Kabocha Squash
+kai_lan,Kai Lan,chinese_broccoli,Chinese Broccoli
+macroalgae,Macroalgae,seaweed,Seaweed
+mexican_groundcherry,Mexican Groundcherry,tomatillo,Tomatillo
+mirliton,Mirliton,chayote,Chayote
+mustard_spinach,Mustard Spinach,komatsuna,Komatsuna
+pasilla_pepper,Pasilla Pepper,pasilla_chili,Pasilla Chile
+rapini,Rapini,broccoli_rabe,Broccoli Rabe
+red_capsicum,Red Capsicum,red_bell_pepper,Red Bell Pepper
+red_chile_pepper,Red Chile Pepper,red_chili,Red Chili
+redskin_onion,Redskin Onion,red_onion,Red Onion
+ripe_olive,Ripe Olive,black_olive,Black Olive
+romaine_lettuce_heart,Romaine Lettuce Heart,hearts_of_romaine,Romaine Hearts
+sacred_lotus,Sacred Lotus,lotus,Lotus
+seedless_cucumber,Seedless Cucumber,english_cucumber,English Cucumber
+solid_pack_pumpkin,Solid-Pack Pumpkin,pumpkin_puree,Pumpkin Puree
+swede,Swede,rutabaga,Rutabaga
+sweet_pea,Sweet Pea,green_pea,Green Pea
+wild_leek,Wild Leek,ramp,Ramp
+alaska_blueberry,Alaska Blueberry,oval_leaf_huckleberry,Oval-Leaf Huckleberry
+baking_apple,Baking Apple,cooking_apple,Cooking Apple
+cantaloupe_melon,Cantaloupe Melon,cantaloupe,Cantaloupe
+dry_coconut,Dry Coconut,coconut_flake,Coconut Flake
+flaked_coconut,Flaked Coconut,coconut_flake,Coconut Flake
+glace_cherry,Glace Cherry,candied_cherry,Candied Cherry
+lemon_rind,Lemon Rind,lemon_peel,Lemon Peel
+lime_rind,Lime Rind,lime_peel,Lime Peel
+malabar_plum,Malabar Plum,roseapple,Rose Apple
+mikan,Mikan,satsuma_orange,Satsuma Orange
+musk_melon,Musk Melon,muskmelon,Muskmelon
+orange_rind,Orange Rind,orange_peel,Orange Peel
+sour_cherry,Sour Cherry,tart_cherry,Tart Cherry
+sour_orange,Sour Orange,orange_bitter,Bitter Orange
+achiote,Achiote,annatto_seed,Annatto Seed
+anise_seed,Anise Seed,anise,Anise
+brown_cardamom,Brown Cardamom,black_cardamom_pod,Black Cardamom Pod
+canning_salt,Canning Salt,pickling_salt,Pickling Salt
+carom_seed,Carom Seed,ajwain,Ajwain
+chili_pepper_flake,Chili Pepper Flake,chili_flake,Chili Flake
+chinese_chives,Chinese Chives,garlic_chives,Garlic Chives
+crystallized_ginger,Crystallized Ginger,candied_ginger,Candied Ginger
+dill_tip,Dill Tip,dill,Dill
+dill_weed,Dill Weed,dill,Dill
+green_cardamom_pod,Green Cardamom Pod,green_cardamom,Green Cardamom
+horseradish_root,Horseradish Root,horseradish,Horseradish
+jamaican_jerk_spice,Jamaican Jerk Spice,caribbean_jerk_seasoning,Jerk Seasoning
+juniperus_communis,Juniperus Communis,juniper_berry,Juniper Berry
+laurel,Laurel,bay_leaf,Bay Leaf
+lavender_blossom,Lavender Blossoms,lavender,Lavender
+lemon_pepper_seasoning,Lemon Pepper Seasoning,lemon_pepper,Lemon Pepper
+mentha,Mentha,mint,Mint
+methi,Methi,fenugreek,Fenugreek
+sweet_bay,Sweet Bay,bay_leaf,Bay Leaf
+szechwan_peppercorn,Szechwan Peppercorn,sichuan_peppercorn,Sichuan Peppercorn
+vanilla_essence,Vanilla Essence,vanilla_extract,Vanilla Extract
+annual_wild_rice,Annual Wild Rice,wild_rice,Wild Rice
+besan,Besan,chickpea_flour,Chickpea Flour
+buckwheat_noodle,Buckwheat Noodle,soba,Soba
+capellini,Capellini,angel_hair,Angel Hair
+converted_rice,Converted Rice,parboiled_rice,Parboiled Rice
+corn_bread,Corn Bread,cornbread,Cornbread
+crisp_bread,Crisp Bread,crispbread,Crispbread
+flour_for_dusting,Flour for Dusting,wheat_flour,Wheat Flour
+gram_flour,Gram Flour,chickpea_flour,Chickpea Flour
+lumpia_skin,Lumpia Skins,lumpia_wrapper,Lumpia Wrapper
+perciatelli,Perciatelli,bucatini,Bucatini
+phyllo_dough,Phyllo Dough,phyllo,Phyllo
+sticky_rice,Sticky Rice,glutinous_rice,Glutinous Rice
+sweet_rice,Sweet Rice,glutinous_rice,Glutinous Rice
+sweet_rice_flour,Sweet Rice Flour,glutinous_rice_flour,Glutinous Rice Flour
+sweetcorn,Sweetcorn,sweet_corn,Sweet Corn
+thin_spaghetti,Thin Spaghetti,spaghettini,Spaghettini
+unseasoned_breadcrumb,Unseasoned Breadcrumb,bread_crumb,Bread Crumb
+vermicelli_noodle,Vermicelli Noodle,rice_vermicelli,Rice Vermicelli
+wheat_couscous,Wheat Couscous,couscous,Couscous
+wheat_tortilla,Wheat Tortilla,flour_tortilla,Flour Tortilla
+wonton_skin,Wonton Skin,wonton_wrapper,Wonton Wrapper
+black_treacle,Black Treacle,treacle,Treacle
+clear_honey,Clear Honey,honey,Honey
+icing,Icing,frosting,Frosting
+liquid_honey,Liquid Honey,honey,Honey
+sugar_syrup,Sugar Syrup,simple_syrup,Simple Syrup
+white_corn_syrup,White Corn Syrup,light_corn_syrup,Light Corn Syrup
+brewed_coffee,Brewed Coffee,coffee,Coffee
+brewed_tea,Brewed Tea,tea,Tea
+chocolate_morsel,Chocolate Morsel,chocolate_chip,Chocolate Chip
+red_tea,Red tea (black tea),black_tea,Black Tea
+bacon_dripping,Bacon Dripping,bacon_fat,Bacon Fat
+bacon_slice,Bacon Slice,bacon,Bacon
+beef_tenderloin_steak,Beef Tenderloin Steak,filet_mignon,Filet Mignon
+chicken_breast_tender,Chicken Breast Tender,chicken_tenderloin,Chicken Tenderloin
+chicken_finger,Chicken Finger,chicken_strip,Chicken Strip
+chicken_part,Chicken Part,chicken_piece,Chicken Piece
+chorizo_sausage,Chorizo Sausage,chorizo,Chorizo
+deer,Deer,venison,Venison
+filet,Filet,filet_mignon,Filet Mignon
+filet_mignon_steak,Filet Mignon Steak,filet_mignon,Filet Mignon
+ground_sausage,Ground Sausage,sausage_meat,Sausage Meat
+polish_sausage,Polish Sausage,kielbasa,Kielbasa
+pork_shoulder_butt,Pork Shoulder Butt,boston_butt,Boston Butt
+short_rib,Short Rib,beef_short_rib,Beef Short Rib
+turkey_meat,Turkey Meat,turkey,Turkey
+ajinomoto,Ajinomoto,msg,MSG (Monosodium Glutamate)
+candy_sprinkle,Candy Sprinkle,sprinkle,Sprinkle
+mixed_peel,Mixed Peel,candied_peel,Candied Peel
+slaw,Slaw,coleslaw,Coleslaw
+black_cod,Black Cod,sablefish,Sablefish
+calamari,Calamari,squid,Squid
+coalfish_pollock,Coalfish (Pollock),atlantic_pollock,Atlantic Pollock
+codfish,Codfish,cod,Cod
+common_tuna,Common Tuna,tuna,Tuna
+crawfish,Crawfish,crayfish,Crayfish
+marine_mussel,Marine Mussel,mussel,Mussel
+trassi,Trassi,shrimp_paste,Shrimp Paste
+true_oyster,True Oyster,oyster,Oyster
+shrimp_uncook,Uncooked Shrimp,shrimp,Shrimp
+bbq_sauce,BBQ Sauce,barbecue_sauce,Barbecue Sauce
+bean_paste,Bean Paste,soybean_paste,Soybean Paste
+bouillon,Bouillon,broth,Broth
+catsup,Catsup (Ketchup),ketchup,Ketchup
+chili_bean_paste,Chili Bean Paste,doubanjiang,Doubanjiang
+chinese_black_vinegar,Chinese Black Vinegar,black_vinegar,Black Vinegar
+dashi_kombu,Dashi Kombu,kombu,Kombu
+dijon_style_mustard,Dijon Style Mustard,dijon_mustard,Dijon Mustard
+distilled_vinegar,Distilled Vinegar,white_vinegar,White Vinegar
+fish_broth,Fish Broth,fish_stock,Fish Stock
+homemade_beef_stock,Homemade Beef Stock,beef_stock,Beef Stock
+homemade_chicken_broth,Homemade Chicken Broth,chicken_stock,Chicken Stock
+homemade_chicken_stock,Homemade Chicken Stock,chicken_stock,Chicken Stock
+kikkoman_soy_sauce,Kikkoman Soy Sauce,soy_sauce,Soy Sauce
+low_fat_mayonnaise,Low-Fat Mayonnaise,light_mayonnaise,Light Mayonnaise
+nam_pla,Nam Pla,thai_fish_sauce,Thai Fish Sauce
+nonfat_chicken_broth,Nonfat Chicken Broth,fat_free_chicken_broth,Fat-Free Chicken Broth
+nuoc_mam,Nuoc Mam,vietnamese_fish_sauce,Vietnamese Fish Sauce
+pace_picante_sauce,Pace Picante Sauce,picante_sauce,Picante Sauce
+sesame_paste,Sesame Paste,tahini,Tahini
+shiro_miso,Shiro Miso,white_miso,White Miso
+shoyu,Shoyu,japanese_soy_sauce,Japanese Soy Sauce
+swanson_chicken_broth,Swanson Chicken Broth,chicken_stock,Chicken Stock
+sweet_relish,Sweet Relish,sweet_pickle_relish,Sweet Pickle Relish
+sweet_soy_sauce,Sweet Soy Sauce,kecap_manis,Kecap Manis
+tomatillo_salsa,Tomatillo Salsa,salsa_verde,Salsa Verde
+tomato_salsa,Tomato Salsa,salsa,Salsa
+turkey_broth,Turkey Broth,turkey_stock,Turkey Stock
+vegetable_stock_powder,Vegetable Stock Powder,vegetable_bouillon,Vegetable Bouillon
+white_mustard,White Mustard,yellow_mustard_seed,Yellow Mustard Seed
+bean_curd,Bean Curd,tofu,Tofu
+bean_sauce,Bean Sauce,yellow_bean_sauce,Yellow Bean Sauce
+bean_thread,Bean Thread,glass_noodle,Glass Noodle
+broad_bean,Broad Bean,fava_bean,Fava Bean
+caraway_seed,Caraway Seed,caraway,Caraway
+chili_bean_sauce,Chili Bean Sauce,doubanjiang,Doubanjiang
+cocoa,Cocoa,cocoa_powder,Cocoa Powder
+cranberry_bean,Cranberry Bean,borlotti_bean,Borlotti Bean
+filbert,Filbert,hazelnut,Hazelnut
+gram_bean,Gram Bean,chickpea,Chickpea
+long_bean,Long Bean,yardlong_bean,Yardlong Bean
+masoor_dal,Masoor Dal,red_lentil,Red Lentil
+pepitas,Pepitas,pumpkin_seed,Pumpkin Seed
+salted_roast_peanut,Salted Roast Peanut,salted_peanut,Salted Peanut
+soybean_sauce,Soybean Sauce,soy_sauce,Soy Sauce
+string_bean,String Bean,green_bean,Green Bean
+white_kidney_bean,White Kidney Bean,cannellini_bean,Cannellini Bean
+almond_liqueur,Almond Liqueur,amaretto,Amaretto
+light_rum,Light Rum,white_rum,White Rum
+white_champagne,White Champagne,champagne,Champagne
+butter_oil,Butter Oil,clarified_butter,Clarified Butter
+chevre,Chèvre,goat_cheese,Goat Cheese
+cream_cheese_soften,Cream Cheese Soften,cream_cheese,Cream Cheese
+cream_sweeten_whip,Cream Sweeten Whip,whipped_cream,Whipped Cream
+fat_free_cottage_cheese,Fat-Free Cottage Cheese,nonfat_cottage_cheese,Nonfat Cottage Cheese
+chees_fresco_queso,Fresco Queso Cheese,queso_fresco,Queso Fresco
+low_fat_plain_yogurt,Low-Fat Plain Yogurt,low_fat_yogurt,Low-Fat Yogurt
+milk_fat,Milk Fat,butterfat,Butterfat
+milk_ricotta_cheese,Milk Ricotta Cheese,ricotta_cheese,Ricotta Cheese
+milk_yoghurt,Milk Yoghurt,yogurt,Yogurt
+mozzarella_ball,Mozzarella Ball,mozzarella_cheese,Mozzarella Cheese
+natural_yogurt,Natural Yogurt,yogurt,Yogurt
+nonfat_evaporated_milk,Nonfat Evaporated Milk,evaporated_skim_milk,Evaporated Skim Milk
+nonfat_milk,Nonfat Milk,skim_milk,Skim Milk
+pepper_jack_cheese,Pepper Jack Cheese,pepper_jack,Pepper Jack
+skimmed_milk,Skimmed Milk,skim_milk,Skim Milk
+table_cream,Table Cream,light_cream,Light Cream
+mung_bean_noodle,Mung Bean Noodle,glass_noodle,Glass Noodle
+honeydew,Honeydew Honey,honeydew_melon,Honeydew Melon
+semi_sweet_chocolate_morsel,Semi-sweet Chocolate Morsel,chocolate_chip,Chocolate Chip
+tostadas,Tostadas,tostada_shell,Tostada Shell
